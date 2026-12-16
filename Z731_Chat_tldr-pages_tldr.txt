@@ -1,3 +1,5 @@
+提交到github
+全部提交到github
 推送到github
 全部推送到github
 将所有变更都提交并推送
@@ -25,8 +27,11 @@
 连接名只显示文件名
 
 
+将pages.en-zh-index.md提取以下命名生成新的pages.en-zh-index-posix.md：
+admin alias ar asa at awk basename batch bc bg break c17 cal cat cd cflow chgrp chmod chown cksum cmp colon comm command compress continue cp crontab csplit ctags cut cxref date dd delta df diff dirname dot du echo ed env eval ex exec exit expand export expr false fc fg file find fold fuser gencat get getconf getopts gettext grep hash head iconv id ipcrm ipcs jobs join kill lex link ln locale localedef logger logname lp ls m4 mailx make man mesg mkdir mkfifo more msgfmt mv newgrp ngettext nice nl nm nohup od paste patch pathchk pax pr printf prs ps pwd read readlink readonly realpath renice return rm rmdel rmdir sact sccs sed set sh shift sleep sort split strings strip stty tabs tail talk tee test time timeout times toc touch tput tr trap true tsort tty type ulimit umask unalias uname uncompress unexpand unget uniq unlink unset uucp uudecode uuencode uustat uux val vi wait wc what who write xargs xgettext yacc zcat
 
-
+已生成 pages.en-zh-index-posix.md，按原索引分类，包含 173 个页面、136 个命令名，每页均保留 Markdown 和 Notebook 链接。链接目标均已验证有效。
+给定列表中有 35 个名称未找到精确匹配页面：admin、asa、break、c17、cflow、colon、compress、continue、cxref、gencat、get、getopts、gettext、hash、localedef、msgfmt、ngettext、prs、readonly、return、rmdel、sact、sccs、tabs、talk、times、toc、uncompress、unget、uucp、uustat、uux、val、what、yacc。
 
 
 
