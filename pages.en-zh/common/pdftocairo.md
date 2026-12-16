@@ -25,9 +25,9 @@
 
 `pdftocairo {{path/to/file.pdf}} {{output.png}} -png -r 200`
 
-- EN (no matching Chinese example): Convert to grayscale TIFF setting paper size to A3:
+- EN (no matching Chinese example): Convert to grayscale TIFF:
 
-`pdftocairo {{path/to/file.pdf}} -tiff -gray -paper A3`
+`pdftocairo {{path/to/file.pdf}} -tiff -gray`
 
 - EN (no matching Chinese example): Convert to PNG cropping x and y pixels from the top-left corner:
 
