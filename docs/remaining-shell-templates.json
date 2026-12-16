@@ -2260,56 +2260,6 @@
     "source": "apropos {{regular_expression_1}} -a {{regular_expression_2}} -a {{regular_expression_3}}"
   },
   {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "12d87d12",
-    "source": "ar x {{path/to/file.a}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "43bf9cb1",
-    "source": "ar -x {{a 文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "c023960e",
-    "source": "ar t {{path/to/file.ar}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "69426ac3",
-    "source": "ar -t {{a 文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "7d1296cf",
-    "source": "ar r {{path/to/file.deb}} {{path/to/debian-binary path/to/control.tar.gz path/to/data.tar.xz ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "41ff8bf8",
-    "source": "ar -r {{要被添加内容的 a 文件}} {{o 文件 1}} {{o 文件 2}} {{o 文件 3}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "84a49a1e",
-    "source": "ar s {{path/to/file.a}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "7e4d9c6a",
-    "source": "ar -s {{a 文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "c1725981",
-    "source": "ar rs {{path/to/file.a}} {{path/to/file1.o path/to/file2.o ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/ar.md.ipynb",
-    "cellId": "210a4861",
-    "source": "ar -rs {{a 文件}} {{o 文件 1}} {{o 文件 2}} {{o 文件 3}}"
-  },
-  {
     "file": "pages.en-zh/common/arduino-builder.md.ipynb",
     "cellId": "9aed4460",
     "source": "arduino-builder -compile {{path/to/sketch.ino}}"
@@ -6720,31 +6670,6 @@
     "source": "clamscan --move {{path/to/quarantine_directory}}"
   },
   {
-    "file": "pages.en-zh/common/clang++.md.ipynb",
-    "cellId": "5f0d1bd9",
-    "source": "clang++ {{path/to/source.cpp}} -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang++.md.ipynb",
-    "cellId": "1b7bed65",
-    "source": "clang++ {{path/to/source.cpp}} -Wall -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang++.md.ipynb",
-    "cellId": "e432a580",
-    "source": "clang++ {{path/to/source.cpp}} -std={{c++20}} -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang++.md.ipynb",
-    "cellId": "a7995fa4",
-    "source": "clang++ {{path/to/source.cpp}} -o {{path/to/output_executable}} -I{{path/to/header_path}} -L{{path/to/library_path}} -l{{path/to/library_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang++.md.ipynb",
-    "cellId": "c4bb3a00",
-    "source": "clang++ -S -emit-llvm {{path/to/source.cpp}} -o {{path/to/output.ll}}"
-  },
-  {
     "file": "pages.en-zh/common/clang-format.md.ipynb",
     "cellId": "65f62c8e",
     "source": "clang-format {{path/to/file}}"
@@ -6788,31 +6713,6 @@
     "file": "pages.en-zh/common/clang-tidy.md.ipynb",
     "cellId": "f1587796",
     "source": "clang-tidy {{path/to/file.cpp}} -- -I{{my_project/include}} -D{{definitions}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang.md.ipynb",
-    "cellId": "4357165d",
-    "source": "clang {{input_source.c}} -o {{output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang.md.ipynb",
-    "cellId": "8f3bc29f",
-    "source": "clang {{input_source.c}} -Wall -o {{output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang.md.ipynb",
-    "cellId": "960efa89",
-    "source": "clang {{input_source.c}} -o {{output_executable}} -I{{header_path}} -L{{library_path}} -l{{library_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang.md.ipynb",
-    "cellId": "3084c55e",
-    "source": "clang -S -emit-llvm {{file.c}} -o {{file.ll}}"
-  },
-  {
-    "file": "pages.en-zh/common/clang.md.ipynb",
-    "cellId": "d4b5c66c",
-    "source": "clang -c {{input_source.c}}"
   },
   {
     "file": "pages.en-zh/common/clear.md.ipynb",
@@ -8308,86 +8208,6 @@
     "file": "pages.en-zh/common/cupsd.md.ipynb",
     "cellId": "7473378b",
     "source": "cupsd -t -s {{path/to/cups-files.conf}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "6e9506f7",
-    "source": "curl {{https://example.com}} --output {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "e6ab2c02",
-    "source": "curl {{https://example.com}} --output {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "61467ca5",
-    "source": "curl --remote-name {{https://example.com/filename}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "a9cddacc",
-    "source": "curl --remote-name {{https://example.com/filename}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "12803d07",
-    "source": "curl --fail --remote-name --location --continue-at - {{https://example.com/filename}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "b5c04061",
-    "source": "curl --remote-name --location --continue-at - {{https://example.com/filename}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "7f12ab56",
-    "source": "curl --data {{'name=bob'}} {{https://example.com/form}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "f496f7a1",
-    "source": "curl --data {{'name=bob'}} {{https://example.com/form}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "b11de2ac",
-    "source": "curl --header {{'X-My-Header: 123'}} --request {{PUT}} {{https://example.com}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "a433a36e",
-    "source": "curl --header {{'X-My-Header: 123'}} --request {{PUT}} {{https://example.com}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "91f3080e",
-    "source": "curl --data {{'{\"name\":\"bob\"}'}} --header {{'Content-Type: application/json'}} {{https://example.com/users/1234}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "957a0768",
-    "source": "curl --data {{'{\"name\":\"bob\"}'}} --header {{'Content-Type: application/json'}} {{https://example.com/users/1234}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "ad5f6942",
-    "source": "curl --user myusername:mypassword {{https://example.com}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "8f4c0702",
-    "source": "curl --user myusername:mypassword {{https://example.com}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "c67aed9a",
-    "source": "curl --cert {{client.pem}} --key {{key.pem}} --insecure {{https://example.com}}"
-  },
-  {
-    "file": "pages.en-zh/common/curl.md.ipynb",
-    "cellId": "7baef76f",
-    "source": "curl --cert {{client.pem}} --key {{key.pem}} --insecure {{https://example.com}}"
   },
   {
     "file": "pages.en-zh/common/cut.md.ipynb",
@@ -12850,31 +12670,6 @@
     "source": "gcalcli --calendar \"{{calendar_name}}\" add"
   },
   {
-    "file": "pages.en-zh/common/gcc.md.ipynb",
-    "cellId": "7f329187",
-    "source": "gcc {{path/to/source1.c path/to/source2.c ...}} -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/gcc.md.ipynb",
-    "cellId": "a1aebb33",
-    "source": "gcc {{path/to/source.c}} -Wall -g -Og -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/gcc.md.ipynb",
-    "cellId": "f08649c9",
-    "source": "gcc {{path/to/source.c}} -o {{path/to/output_executable}} -I{{path/to/header}} -L{{path/to/library}} -l{{library_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/gcc.md.ipynb",
-    "cellId": "481a0c56",
-    "source": "gcc -S {{path/to/source.c}}"
-  },
-  {
-    "file": "pages.en-zh/common/gcc.md.ipynb",
-    "cellId": "f3701d03",
-    "source": "gcc -c {{path/to/source.c}}"
-  },
-  {
     "file": "pages.en-zh/common/gcloud.md.ipynb",
     "cellId": "26a7e8c1",
     "source": "gcloud config set project {{project_name}}"
@@ -13950,36 +13745,6 @@
     "source": "git annotate -e {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "b55c51b7",
-    "source": "git apply --verbose {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "291db495",
-    "source": "git apply --index {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "9df672d4",
-    "source": "curl {{https://example.com/file.patch}} | git apply"
-  },
-  {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "eeef4447",
-    "source": "git apply --stat --apply {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "fe94a800",
-    "source": "git apply --reverse {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-apply.md.ipynb",
-    "cellId": "889f8a16",
-    "source": "git apply --cache {{path/to/file}}"
-  },
-  {
     "file": "pages.en-zh/common/git-bisect.md.ipynb",
     "cellId": "1ab6572f",
     "source": "git bisect start {{bad_commit}} {{good_commit}}"
@@ -14113,21 +13878,6 @@
     "file": "pages.en-zh/common/git-changelog.md.ipynb",
     "cellId": "5bd0edef",
     "source": "git changelog {{CHANGELOG.md}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
-    "cellId": "dbdd6c17",
-    "source": "git check-ignore --stdin < {{path/to/file_list}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-mailmap.md.ipynb",
-    "cellId": "671a37a2",
-    "source": "git check-mailmap \"<{{email@example.com}}>\""
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout-index.md.ipynb",
-    "cellId": "3595cfc6",
-    "source": "git checkout-index --all --force --prefix={{path/to/export_directory/}}"
   },
   {
     "file": "pages.en-zh/common/git-checkout.md.ipynb",
@@ -14575,11 +14325,6 @@
     "source": "git grep {{search_string}} $(git rev-list --all)"
   },
   {
-    "file": "pages.en-zh/common/git-hash-object.md.ipynb",
-    "cellId": "da2df580",
-    "source": "git hash-object -t {{blob|commit|tag|tree}} {{path/to/file}}"
-  },
-  {
     "file": "pages.en-zh/common/git-help.md.ipynb",
     "cellId": "8f40aeff",
     "source": "git help {{subcommand}}"
@@ -14693,21 +14438,6 @@
     "file": "pages.en-zh/common/git-maintenance.md.ipynb",
     "cellId": "880c834c",
     "source": "git maintenance run --task={{commit-graph|gc|incremental-repack|loose-objects|pack-refs|prefetch}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-merge-base.md.ipynb",
-    "cellId": "bdd6a671",
-    "source": "git merge-base {{commit_1}} {{commit_2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-merge-base.md.ipynb",
-    "cellId": "0e4108e2",
-    "source": "git merge-base --all {{commit_1}} {{commit_2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-merge-base.md.ipynb",
-    "cellId": "7c7e569e",
-    "source": "git merge-base --is-ancestor {{ancestor_commit}} {{commit}}"
   },
   {
     "file": "pages.en-zh/common/git-merge-into.md.ipynb",
@@ -15295,31 +15025,6 @@
     "source": "git svn clone -r{{1234}}:HEAD {{https://svn.example.net/subversion/repo}} {{local_dir}}"
   },
   {
-    "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
-    "cellId": "6786b0a1",
-    "source": "git symbolic-ref refs/{{name}} {{ref}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
-    "cellId": "2ba87191",
-    "source": "git symbolic-ref -m \"{{message}}\" refs/{{name}} refs/heads/{{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
-    "cellId": "603347d2",
-    "source": "git symbolic-ref refs/{{name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
-    "cellId": "2381d985",
-    "source": "git symbolic-ref --delete refs/{{name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
-    "cellId": "b19aba02",
-    "source": "git symbolic-ref --quiet --short refs/{{name}}"
-  },
-  {
     "file": "pages.en-zh/common/git-sync.md.ipynb",
     "cellId": "d6b6c42d",
     "source": "git sync -s {{remote_name}} {{branch_name}}"
@@ -15340,24 +15045,9 @@
     "source": "git unlock {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/git-unpack-file.md.ipynb",
-    "cellId": "94af54a4",
-    "source": "git unpack-file {{blob_id}}"
-  },
-  {
     "file": "pages.en-zh/common/git-update-index.md.ipynb",
     "cellId": "428118be",
     "source": "git update-index --skip-worktree {{path/to/modified_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-update-ref.md.ipynb",
-    "cellId": "94de6449",
-    "source": "git update-ref -d {{HEAD}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-update-ref.md.ipynb",
-    "cellId": "72c93744",
-    "source": "git update-ref -m {{message}} {{HEAD}} {{4e95e05}}"
   },
   {
     "file": "pages.en-zh/common/git-var.md.ipynb",
@@ -15403,16 +15093,6 @@
     "file": "pages.en-zh/common/git-whatchanged.md.ipynb",
     "cellId": "852358f6",
     "source": "git whatchanged {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-worktree.md.ipynb",
-    "cellId": "8ef17669",
-    "source": "git worktree add {{path/to/directory}} {{branch}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-worktree.md.ipynb",
-    "cellId": "b11c3bc8",
-    "source": "git worktree add {{path/to/directory}} -b {{new_branch}}"
   },
   {
     "file": "pages.en-zh/common/git.md.ipynb",
@@ -16020,131 +15700,6 @@
     "source": "gnuplot --persist {{path/to/definition.plt}}"
   },
   {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "db8e23eb",
-    "source": "go build {{path/to/main.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "62deb2c8",
-    "source": "go build {{路径/到/main.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "c565e101",
-    "source": "go build -o {{path/to/binary}} {{path/to/source.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "938b127a",
-    "source": "go build -o {{路径/到/二进制文件}} {{路径/到/源文件.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "8d86acd6",
-    "source": "go build -o {{path/to/binary}} {{path/to/package}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "4b06315c",
-    "source": "go build -o {{路径/到/二进制文件}} {{路径/到/包}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "cac4fe18",
-    "source": "go build -race -o {{path/to/executable}} {{path/to/main/package}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-build.md.ipynb",
-    "cellId": "42321a34",
-    "source": "go build -race -o {{路径/到/可执行文件}} {{路径/到/main/包}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "46ee3caf",
-    "source": "go doc {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "f0fb0b7f",
-    "source": "go doc {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "78e63ce3",
-    "source": "go doc -all {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "7e73f600",
-    "source": "go doc -all {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "aebbf5ef",
-    "source": "go doc -all -src {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "7cb3efad",
-    "source": "go doc -all -src {{encoding/json}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "6287d2d6",
-    "source": "go doc -all -src {{encoding/json.Number}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-doc.md.ipynb",
-    "cellId": "66440f8e",
-    "source": "go doc -all -src {{encoding/json.Number}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "7ae71074",
-    "source": "go env {{GOPATH}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "1c61f4a7",
-    "source": "go env {{GOPATH}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "0c167aac",
-    "source": "go env -w {{GOBIN}}={{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "bdee0774",
-    "source": "go env -w {{GOBIN}}={{路径/到/目录}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "836ac89f",
-    "source": "go env -u {{GOBIN}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-env.md.ipynb",
-    "cellId": "51c4699d",
-    "source": "go env -u {{GOBIN}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-fix.md.ipynb",
-    "cellId": "2cd404e7",
-    "source": "go fix {{packages}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-fmt.md.ipynb",
-    "cellId": "1a270768",
-    "source": "go fmt {{path/to/package}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-fmt.md.ipynb",
-    "cellId": "b00da4a8",
-    "source": "go fmt {{./...}}"
-  },
-  {
     "file": "pages.en-zh/common/go-get.md.ipynb",
     "cellId": "2181a335",
     "source": "go get {{example.com/pkg}}"
@@ -16175,59 +15730,9 @@
     "source": "go install {{golang.org/x/tools/gopls}}"
   },
   {
-    "file": "pages.en-zh/common/go-mod.md.ipynb",
-    "cellId": "6f65a782",
-    "source": "go mod init {{moduleName}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-run.md.ipynb",
-    "cellId": "63d3219b",
-    "source": "go run {{path/to/file.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-run.md.ipynb",
-    "cellId": "9023edff",
-    "source": "go run {{path/to/package}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-test.md.ipynb",
-    "cellId": "ca3d2be2",
-    "source": "go test -v -bench . -benchtime {{50s}}"
-  },
-  {
     "file": "pages.en-zh/common/go-tool.md.ipynb",
     "cellId": "69fd048b",
     "source": "go tool link {{path/to/main.o}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-tool.md.ipynb",
-    "cellId": "fc21c324",
-    "source": "go tool -n {{command}} {{arguments}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-tool.md.ipynb",
-    "cellId": "3eb09317",
-    "source": "go tool {{command}} --help"
-  },
-  {
-    "file": "pages.en-zh/common/go-version.md.ipynb",
-    "cellId": "916bbdda",
-    "source": "go version {{path/to/executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-vet.md.ipynb",
-    "cellId": "f66bd29b",
-    "source": "go vet {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-vet.md.ipynb",
-    "cellId": "ad93f796",
-    "source": "go tool vet help {{check_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/go-vet.md.ipynb",
-    "cellId": "8337353d",
-    "source": "go vet -c={{N}}"
   },
   {
     "file": "pages.en-zh/common/go.md.ipynb",
@@ -16238,26 +15743,6 @@
     "file": "pages.en-zh/common/go.md.ipynb",
     "cellId": "22f0c33c",
     "source": "go get {{路径/到/包}}"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "cbf34b9b",
-    "source": "go run {{file}}.go"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "debb9fbd",
-    "source": "go run {{文件.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "391ddc6e",
-    "source": "go build -o {{executable}} {{file}}.go"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "ee2ae6d2",
-    "source": "go build -o {{可执行文件}} {{文件.go}}"
   },
   {
     "file": "pages.en-zh/common/go.md.ipynb",
@@ -16358,26 +15843,6 @@
     "file": "pages.en-zh/common/godot.md.ipynb",
     "cellId": "0858d4d7",
     "source": "godot -s {{script.gd}}"
-  },
-  {
-    "file": "pages.en-zh/common/gofmt.md.ipynb",
-    "cellId": "b7e3bff1",
-    "source": "gofmt {{source.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/gofmt.md.ipynb",
-    "cellId": "9632caca",
-    "source": "gofmt -w {{source.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/gofmt.md.ipynb",
-    "cellId": "4bc994e1",
-    "source": "gofmt -s -w {{source.go}}"
-  },
-  {
-    "file": "pages.en-zh/common/gofmt.md.ipynb",
-    "cellId": "eea36714",
-    "source": "gofmt -e {{source.go}}"
   },
   {
     "file": "pages.en-zh/common/goimports.md.ipynb",
@@ -24806,38 +24271,8 @@
   },
   {
     "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "f3a45260",
-    "source": "node {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "7d649827",
-    "source": "node {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
     "cellId": "cd2d3127",
     "source": "node --watch {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "02b553be",
-    "source": "node -e \"{{code}}\""
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "3a653ee5",
-    "source": "node -e \"{{代码}}\""
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "bb84a050",
-    "source": "node -p \"{{process.versions}}\""
-  },
-  {
-    "file": "pages.en-zh/common/node.md.ipynb",
-    "cellId": "ff433365",
-    "source": "node -p \"{{代码}}\""
   },
   {
     "file": "pages.en-zh/common/node.md.ipynb",
@@ -25855,59 +25290,9 @@
     "source": "openscad -o {{path/to/button.png}} --colorscheme {{Sunset}} {{path/to/button.scad}}"
   },
   {
-    "file": "pages.en-zh/common/openssl-dgst.md.ipynb",
-    "cellId": "3f5856f1",
-    "source": "openssl dgst -sha256 -binary -out {{output_file}} {{input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-dgst.md.ipynb",
-    "cellId": "153ff493",
-    "source": "openssl dgst -sign {{private_key_file}} -sha256 -sigopt rsa_padding_mode:pss -out {{output_file}} {{input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-dgst.md.ipynb",
-    "cellId": "53a858ea",
-    "source": "openssl dgst -verify {{public_key_file}} -signature {{signature_file}} -sigopt rsa_padding_mode:pss {{signature_message_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-dgst.md.ipynb",
-    "cellId": "369b51d2",
-    "source": "openssl dgst -sign {{private_key_file}} -sha256 -out {{output_file}} {{input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-dgst.md.ipynb",
-    "cellId": "b677311c",
-    "source": "openssl dgst -verify {{public_key_file}} -signature {{signature_file}} {{signature_message_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-genpkey.md.ipynb",
-    "cellId": "7377998a",
-    "source": "openssl genpkey -algorithm rsa -pkeyopt rsa_keygen_bits:{{2048}} -out {{filename.key}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-genpkey.md.ipynb",
-    "cellId": "7b969dc5",
-    "source": "openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:{{prime256v1}} -out {{filename.key}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-genpkey.md.ipynb",
-    "cellId": "657d2eb9",
-    "source": "openssl genpkey -algorithm {{ED25519}} -out {{filename.key}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-genrsa.md.ipynb",
-    "cellId": "edee66ef",
-    "source": "openssl genrsa -out {{output_file.key}} {{1234}}"
-  },
-  {
     "file": "pages.en-zh/common/openssl-genrsa.md.ipynb",
     "cellId": "755739cb",
     "source": "openssl genrsa {{-aes256}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-prime.md.ipynb",
-    "cellId": "215a7c0a",
-    "source": "openssl prime {{number}}"
   },
   {
     "file": "pages.en-zh/common/openssl-req.md.ipynb",
@@ -25941,11 +25326,6 @@
   },
   {
     "file": "pages.en-zh/common/openssl-ts.md.ipynb",
-    "cellId": "530454f0",
-    "source": "openssl ts -query -data {{path/to/file}} -sha512 -out {{path/to/file.tsq}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-ts.md.ipynb",
     "cellId": "e7775e94",
     "source": "openssl ts -reply -in {{path/to/file.tsr}} -text"
   },
@@ -25958,31 +25338,6 @@
     "file": "pages.en-zh/common/openssl-ts.md.ipynb",
     "cellId": "7a110f85",
     "source": "openssl ts -reply -queryfile {{path/to/file.tsq}} -inkey {{path/to/tsakey.pem}} -signer tsacert.pem -out {{path/to/file.tsr}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-x509.md.ipynb",
-    "cellId": "5cf7b52c",
-    "source": "openssl x509 -in {{filename.crt}} -noout -text"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-x509.md.ipynb",
-    "cellId": "f9644aa4",
-    "source": "openssl x509 -enddate -noout -in {{filename.pem}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-x509.md.ipynb",
-    "cellId": "43c7e430",
-    "source": "openssl x509 -inform {{der}} -outform {{pem}} -in {{original_certificate_file}} -out {{converted_certificate_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-x509.md.ipynb",
-    "cellId": "acfa910b",
-    "source": "openssl x509 -in {{certificate_file}} -noout -pubkey -out {{output_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl.md.ipynb",
-    "cellId": "827f9200",
-    "source": "openssl help {{x509}}"
   },
   {
     "file": "pages.en-zh/common/openttd.md.ipynb",
@@ -29871,23 +29226,8 @@
   },
   {
     "file": "pages.en-zh/common/python.md.ipynb",
-    "cellId": "c803476e",
-    "source": "python {{path/to/file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/python.md.ipynb",
     "cellId": "2405458a",
     "source": "python -i {{path/to/file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/python.md.ipynb",
-    "cellId": "9ac41b57",
-    "source": "python -c \"{{expression}}\""
-  },
-  {
-    "file": "pages.en-zh/common/python.md.ipynb",
-    "cellId": "fbd1ae54",
-    "source": "python -m {{module}} {{arguments}}"
   },
   {
     "file": "pages.en-zh/common/python.md.ipynb",
@@ -31413,21 +30753,6 @@
     "file": "pages.en-zh/common/rubocop.md.ipynb",
     "cellId": "809158e4",
     "source": "rubocop --only {{规则 1}} {{规则 2}}"
-  },
-  {
-    "file": "pages.en-zh/common/ruby.md.ipynb",
-    "cellId": "5e060c4c",
-    "source": "ruby {{script.rb}}"
-  },
-  {
-    "file": "pages.en-zh/common/ruby.md.ipynb",
-    "cellId": "9ca62d0a",
-    "source": "ruby -e {{command}}"
-  },
-  {
-    "file": "pages.en-zh/common/ruby.md.ipynb",
-    "cellId": "9f6eac0a",
-    "source": "ruby -c {{script.rb}}"
   },
   {
     "file": "pages.en-zh/common/runit.md.ipynb",
@@ -51045,11 +50370,6 @@
     "source": "rig -f -c {{number}}"
   },
   {
-    "file": "pages.en-zh/linux/rmdir.md.ipynb",
-    "cellId": "7ccef640",
-    "source": "rmdir --parents {{path/to/directory1 path/to/directory2 ...}}"
-  },
-  {
     "file": "pages.en-zh/linux/rmmod.md.ipynb",
     "cellId": "fa043353",
     "source": "sudo rmmod {{module_name}}"
@@ -55765,46 +55085,6 @@
     "source": "mate --line {{line_number}}:{{column_number}} {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "0df3f815",
-    "source": "md5 {{filename}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "e0f80391",
-    "source": "md5 {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "13bb346d",
-    "source": "md5 {{filename1}} {{filename2}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "5ff064e7",
-    "source": "md5 {{文件名 1}} {{文件名 2}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "5848a48d",
-    "source": "md5 -q {{filename}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "d580e838",
-    "source": "md5 -q {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "0f4c8633",
-    "source": "md5 -s \"{{string}}\""
-  },
-  {
-    "file": "pages.en-zh/osx/md5.md.ipynb",
-    "cellId": "2b24e278",
-    "source": "md5 -s {{字符串}}"
-  },
-  {
     "file": "pages.en-zh/osx/mdfind.md.ipynb",
     "cellId": "700caae7",
     "source": "mdfind -name {{file}}"
@@ -56193,31 +55473,6 @@
     "file": "pages.en-zh/osx/pkgutil.md.ipynb",
     "cellId": "c9b52371",
     "source": "pkgutil --expand-full {{path/to/filename.pkg}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/plutil.md.ipynb",
-    "cellId": "c1a896be",
-    "source": "plutil -p {{file1.plist file2.plist ...}}"
-  },
-  {
-    "file": "pages.en-zh/osx/plutil.md.ipynb",
-    "cellId": "c601a026",
-    "source": "plutil -convert xml1 {{file1.plist file2.plist ...}}"
-  },
-  {
-    "file": "pages.en-zh/osx/plutil.md.ipynb",
-    "cellId": "e9aa469f",
-    "source": "plutil -convert binary1 {{file1.plist file2.plist ...}}"
-  },
-  {
-    "file": "pages.en-zh/osx/plutil.md.ipynb",
-    "cellId": "ecdf3f29",
-    "source": "plutil -convert {{xml1|binary1|json|swift|objc}} {{path/to/file.plist}} -o {{path/to/new_file.plist}}"
-  },
-  {
-    "file": "pages.en-zh/osx/plutil.md.ipynb",
-    "cellId": "91b0e8c0",
-    "source": "plutil -convert {{xml1|binary1|json|swift|objc}} {{path/to/file.plist}} -o -"
   },
   {
     "file": "pages.en-zh/osx/pod.md.ipynb",
@@ -56710,56 +55965,6 @@
     "source": "tart set {{vm-name}} --display {{width}}x{{height}}"
   },
   {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "4c227c8a",
-    "source": "textutil -info {{foo.rtf}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "6519d425",
-    "source": "textutil -info {{foo.rtf}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "1939e542",
-    "source": "textutil -convert {{html}} {{foo.rtf}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "4b96ec01",
-    "source": "textutil -convert {{html}} {{foo.rtf}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "9fb65dc3",
-    "source": "textutil {{foo.rtf}} -convert {{txt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "f5e6701e",
-    "source": "textutil {{foo.rtf}} -convert {{txt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "8ba1a6b1",
-    "source": "textutil -convert {{rtf}} -font {{Times}} -fontsize {{10}} {{foo.txt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "9fa376ae",
-    "source": "textutil -convert {{rtf}} -font {{Times}} -fontsize {{10}} {{foo.txt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "2a9c2533",
-    "source": "textutil -cat {{html}} -title \"Several Files\" -output {{index.html}} *.rtf"
-  },
-  {
-    "file": "pages.en-zh/osx/textutil.md.ipynb",
-    "cellId": "7f5985ef",
-    "source": "textutil -cat {{html}} -title \"多个文件\" -output {{index.html}} *.rtf"
-  },
-  {
     "file": "pages.en-zh/osx/tmutil.md.ipynb",
     "cellId": "3fad5206",
     "source": "sudo tmutil setdestination {{path/to/disk_mount_point}}"
@@ -56873,56 +56078,6 @@
     "file": "pages.en-zh/osx/wifi-password.md.ipynb",
     "cellId": "304c392d",
     "source": "wifi-password {{ssid}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "be5678b2",
-    "source": "xattr -l {{file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "8ba310b7",
-    "source": "xattr -l {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "22d29f2b",
-    "source": "xattr -w {{attribute_key}} {{attribute_value}} {{file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "a746342d",
-    "source": "xattr -w {{属性键名}} {{属性值}} {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "636e4a3e",
-    "source": "xattr -d {{com.apple.quarantine}} {{file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "b40aeb4a",
-    "source": "xattr -d {{com.apple.quarantine}} {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "c7a8e004",
-    "source": "xattr -c {{file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "2d1a716a",
-    "source": "xattr -c {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "7eafd104",
-    "source": "xattr -rd {{attribute_key}} {{directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xattr.md.ipynb",
-    "cellId": "1ed207ed",
-    "source": "xattr -rd {{属性键名}} {{目录}}"
   },
   {
     "file": "pages.en-zh/osx/xcode-select.md.ipynb",
