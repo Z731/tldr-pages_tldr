@@ -8661,16 +8661,6 @@
   },
   {
     "file": "pages.en-zh/common/dd.md.ipynb",
-    "cellId": "3d2a60bc",
-    "source": "dd if=/dev/urandom of={{path/to/random_file}} bs={{100}} count={{1}}"
-  },
-  {
-    "file": "pages.en-zh/common/dd.md.ipynb",
-    "cellId": "a1772194",
-    "source": "dd if=/dev/zero of={{path/to/file_1GB}} bs={{1024}} count={{1000000}}"
-  },
-  {
-    "file": "pages.en-zh/common/dd.md.ipynb",
     "cellId": "7a7b8ad7",
     "source": "dd if={{/dev/drive_device}} of={{path/to/file.img}}"
   },
@@ -14488,16 +14478,6 @@
     "file": "pages.en-zh/common/git-cola.md.ipynb",
     "cellId": "bedfc958",
     "source": "git cola --status-filter {{filter}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-column.md.ipynb",
-    "cellId": "8c3a5fbc",
-    "source": "ls | git column --mode=column --width={{100}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-column.md.ipynb",
-    "cellId": "e1eac030",
-    "source": "ls | git column --mode=column --padding={{30}}"
   },
   {
     "file": "pages.en-zh/common/git-commit-graph.md.ipynb",
@@ -27806,43 +27786,13 @@
   },
   {
     "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "0e24da92",
-    "source": "perl {{script.pl}}"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "762c3812",
-    "source": "perl -c {{script.pl}}"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "61dc9c79",
-    "source": "perl -e {{perl_statement}}"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
     "cellId": "c58f5bc6",
     "source": "perl -d {{script.pl}}"
   },
   {
     "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "b78343e6",
-    "source": "perl -p -i'.{{extension}}' -e 's/{{regular_expression}}/{{replacement}}/g' {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
     "cellId": "c582c0f6",
     "source": "perl -p -e 's/{{foo\\nbar}}/{{foobar}}/g' {{path/to/input_file}} > {{path/to/output_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "5ab1dc9e",
-    "source": "cat {{path/to/file}} | perl -n -l -e 'print if /{{regular_expression}}/'"
-  },
-  {
-    "file": "pages.en-zh/common/perl.md.ipynb",
-    "cellId": "8a95d175",
-    "source": "cat {{path/to/file}} | perl -n -l -e 'print $1 if /{{before}}({{regular_expression}}){{after}}/'"
   },
   {
     "file": "pages.en-zh/common/pest.md.ipynb",
@@ -31833,16 +31783,6 @@
     "file": "pages.en-zh/common/rip.md.ipynb",
     "cellId": "087f4a1c",
     "source": "rip --inspect {{path/to/file_or_directory}} {{path/to/another/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/rm.md.ipynb",
-    "cellId": "72dcc307",
-    "source": "rm -i {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/rm.md.ipynb",
-    "cellId": "43beb5c1",
-    "source": "rm -i {{文件（们）}}"
   },
   {
     "file": "pages.en-zh/common/rmdir.md.ipynb",
@@ -38510,16 +38450,6 @@
     "source": "watson start {{project}} +{{tag}}"
   },
   {
-    "file": "pages.en-zh/common/wc.md.ipynb",
-    "cellId": "89aa4ea6",
-    "source": "{{find .}} | wc"
-  },
-  {
-    "file": "pages.en-zh/common/wc.md.ipynb",
-    "cellId": "fd62f05c",
-    "source": "{{find .}} | wc"
-  },
-  {
     "file": "pages.en-zh/common/weasyprint.md.ipynb",
     "cellId": "5cb9ab09",
     "source": "weasyprint {{path/to/input.html}} {{path/to/output}}.pdf"
@@ -44136,16 +44066,6 @@
   },
   {
     "file": "pages.en-zh/linux/dd.md.ipynb",
-    "cellId": "58992109",
-    "source": "dd if=/dev/urandom of={{path/to/random_file}} bs={{100}} count={{1}}"
-  },
-  {
-    "file": "pages.en-zh/linux/dd.md.ipynb",
-    "cellId": "4d71169c",
-    "source": "dd if=/dev/zero of={{path/to/file_1GB}} bs={{1024}} count={{1000000}}"
-  },
-  {
-    "file": "pages.en-zh/linux/dd.md.ipynb",
     "cellId": "928eb98b",
     "source": "dd if={{/dev/drive_device}} of={{path/to/file.img}} status=progress"
   },
@@ -47833,11 +47753,6 @@
     "file": "pages.en-zh/linux/lftp.md.ipynb",
     "cellId": "2507243a",
     "source": "mrm {{path/to/*.txt}}"
-  },
-  {
-    "file": "pages.en-zh/linux/lftp.md.ipynb",
-    "cellId": "b01d1451",
-    "source": "mv {{original_filename}} {{new_filename}}"
   },
   {
     "file": "pages.en-zh/linux/lftp.md.ipynb",
@@ -52536,23 +52451,8 @@
   },
   {
     "file": "pages.en-zh/linux/sed.md.ipynb",
-    "cellId": "7d72ee40",
-    "source": "{{command}} | sed 's/apple/mango/g'"
-  },
-  {
-    "file": "pages.en-zh/linux/sed.md.ipynb",
-    "cellId": "132830c0",
-    "source": "{{command}} | sed -f {{path/to/script.sed}}"
-  },
-  {
-    "file": "pages.en-zh/linux/sed.md.ipynb",
     "cellId": "ee1701c8",
     "source": "{{command}} | sed -E 's/(apple)/\\U\\1/g'"
-  },
-  {
-    "file": "pages.en-zh/linux/sed.md.ipynb",
-    "cellId": "3e986245",
-    "source": "{{command}} | sed -n '1p'"
   },
   {
     "file": "pages.en-zh/linux/sed.md.ipynb",
@@ -56106,21 +56006,6 @@
   },
   {
     "file": "pages.en-zh/osx/dd.md.ipynb",
-    "cellId": "ec12c685",
-    "source": "dd if=/dev/urandom of={{path/to/random_file}} bs={{100}} count={{1}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dd.md.ipynb",
-    "cellId": "07c9809f",
-    "source": "dd if=/dev/urandom of={{目标驱动器，接收随机数据文件名}} bs=100 count=1"
-  },
-  {
-    "file": "pages.en-zh/osx/dd.md.ipynb",
-    "cellId": "77238cf3",
-    "source": "dd if=/dev/zero of={{path/to/file_1GB}} bs={{1024}} count={{1000000}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dd.md.ipynb",
     "cellId": "bbc5eb9b",
     "source": "dd if=/dev/zero of={{1GB 的文件名}} bs=1024 count=1000000"
   },
@@ -57461,28 +57346,8 @@
   },
   {
     "file": "pages.en-zh/osx/sed.md.ipynb",
-    "cellId": "a54940af",
-    "source": "{{command}} | sed 's/apple/mango/g'"
-  },
-  {
-    "file": "pages.en-zh/osx/sed.md.ipynb",
-    "cellId": "08106018",
-    "source": "{{command}} | sed -f {{path/to/script.sed}}"
-  },
-  {
-    "file": "pages.en-zh/osx/sed.md.ipynb",
     "cellId": "7ad71f54",
     "source": "{{command}} | sed -E 's/(apple)/\\U\\1/g'"
-  },
-  {
-    "file": "pages.en-zh/osx/sed.md.ipynb",
-    "cellId": "012b5bf7",
-    "source": "{{command}} | sed -n '1p'"
-  },
-  {
-    "file": "pages.en-zh/osx/sed.md.ipynb",
-    "cellId": "c6aad9ee",
-    "source": "sed -i bak 's/apple/mango/g' {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/osx/sed.md.ipynb",
