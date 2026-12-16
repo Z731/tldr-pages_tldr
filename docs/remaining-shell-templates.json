@@ -4555,26 +4555,6 @@
     "source": "{{某指令}} | base32 --decode"
   },
   {
-    "file": "pages.en-zh/common/base64.md.ipynb",
-    "cellId": "b1fc7f7b",
-    "source": "{{somecommand}} | base64"
-  },
-  {
-    "file": "pages.en-zh/common/base64.md.ipynb",
-    "cellId": "a63895a7",
-    "source": "{{某指令}} | base64"
-  },
-  {
-    "file": "pages.en-zh/common/base64.md.ipynb",
-    "cellId": "9ce972d1",
-    "source": "{{somecommand}} | base64 --decode"
-  },
-  {
-    "file": "pages.en-zh/common/base64.md.ipynb",
-    "cellId": "99450670",
-    "source": "{{某指令}} | base64 --decode"
-  },
-  {
     "file": "pages.en-zh/common/bash-it.md.ipynb",
     "cellId": "60116e25",
     "source": "bash-it update {{stable|dev}}"
@@ -8998,11 +8978,6 @@
     "file": "pages.en-zh/common/diff-pdf.md.ipynb",
     "cellId": "acde9b3d",
     "source": "diff-pdf --view {{path/to/a.pdf}} {{path/to/b.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/diff.md.ipynb",
-    "cellId": "b309d8ab",
-    "source": "diff --text --unified --new-file {{old_file}} {{new_file}} > {{diff.patch}}"
   },
   {
     "file": "pages.en-zh/common/diffoscope.md.ipynb",
@@ -17775,21 +17750,6 @@
     "source": "gunicorn --certfile {{cert.pem}} --keyfile {{key.pem}} {{导入路径：应用程序}}"
   },
   {
-    "file": "pages.en-zh/common/gunzip.md.ipynb",
-    "cellId": "e0633656",
-    "source": "gunzip {{archive.tar.gz}}"
-  },
-  {
-    "file": "pages.en-zh/common/gunzip.md.ipynb",
-    "cellId": "3120e200",
-    "source": "gunzip --stdout {{archive.tar.gz}} > {{archive.tar}}"
-  },
-  {
-    "file": "pages.en-zh/common/gunzip.md.ipynb",
-    "cellId": "397edf06",
-    "source": "gunzip --keep {{archive.tar.gz}}"
-  },
-  {
     "file": "pages.en-zh/common/gv2gml.md.ipynb",
     "cellId": "24a3a86d",
     "source": "gv2gml -o {{output.gml}} {{input.gv}}"
@@ -17868,21 +17828,6 @@
     "file": "pages.en-zh/common/gyb.md.ipynb",
     "cellId": "fe0410e2",
     "source": "gyb --email {{email@gmail.com}} --action restore --local-folder {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/gzip.md.ipynb",
-    "cellId": "778f706d",
-    "source": "gzip {{file.ext}}"
-  },
-  {
-    "file": "pages.en-zh/common/gzip.md.ipynb",
-    "cellId": "b546bd4b",
-    "source": "gzip -d {{file.ext}}.gz"
-  },
-  {
-    "file": "pages.en-zh/common/gzip.md.ipynb",
-    "cellId": "75c3b3aa",
-    "source": "gzip --keep {{file.ext}}"
   },
   {
     "file": "pages.en-zh/common/hadolint.md.ipynb",
@@ -55805,11 +55750,6 @@
     "source": "sudo asr restore --source {{卷路径}} --target {{复制卷路径}}"
   },
   {
-    "file": "pages.en-zh/osx/base64.md.ipynb",
-    "cellId": "8461c0f6",
-    "source": "base64 --decode --input={{base64 编码文件}}"
-  },
-  {
     "file": "pages.en-zh/osx/bless.md.ipynb",
     "cellId": "e283a96e",
     "source": "bless --folder {{/Volumes/Mac OS X/System/Library/CoreServices}} --bootinfo --bootefi"
@@ -57498,36 +57438,6 @@
     "file": "pages.en-zh/osx/spctl.md.ipynb",
     "cellId": "5a6fd023",
     "source": "spctl --add --label {{rule_name}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "3a94c013",
-    "source": "split -l {{10}} {{filename}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "82940ad3",
-    "source": "split -l {{10}} {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "90f2cebd",
-    "source": "split -p {{cat|^[dh]og}} {{filename}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "4f4634fd",
-    "source": "split -p {{cat|^[dh]og}} {{文件名}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "c9905d02",
-    "source": "split -b {{512}} {{filename}}"
-  },
-  {
-    "file": "pages.en-zh/osx/split.md.ipynb",
-    "cellId": "a81952df",
-    "source": "split -b {{512}} {{文件名}}"
   },
   {
     "file": "pages.en-zh/osx/spotify.md.ipynb",
