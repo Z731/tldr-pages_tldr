@@ -31,7 +31,7 @@
 已验证所有 Notebook JSON 有效、空白 Markdown cell 已清除，且 19,148 个 Code cell 和 Bash 内核均保留。
 
 在 VS Code 中点击.ipynb文件中shell代码块执行任然没反应
-
+应用到所有.ipynb文件的中shell代码块
 
 
 
