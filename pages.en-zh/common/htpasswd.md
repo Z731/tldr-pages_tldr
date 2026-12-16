@@ -31,4 +31,4 @@
 
 - EN (no matching Chinese example): Display a string with username (plain text) and password (md5):
 
-`htpasswd -nbm {{username}} {{password}}`
+`htpasswd -nbm demo_user 'example-password'`

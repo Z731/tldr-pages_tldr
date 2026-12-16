@@ -14,19 +14,19 @@
 
 - EN: Display paginated output from `stdin`:
 
-`{{echo test}} | more`
+`echo test | more`
 
 - 中文：分页显示标准输入的输出：
 
-`{{echo test}} | more`
+`echo test | more`
 
 - EN: Display paginated output from one or more files:
 
-`more {{path/to/file}}`
+`more /etc/hosts`
 
 - 中文：分页显示一个或多个文件的内容：
 
-`more {{文件的路径}}`
+`more /etc/hosts`
 
 - EN: Convert tabs to the specified number of spaces:
 
@@ -46,11 +46,11 @@
 
 - EN: Display the output starting at line 5:
 
-`more {{path/to/file}} +{{5}}`
+`more +5 /etc/hosts`
 
 - 中文：从第 5 行开始显示输出：
 
-`more {{文件的路径}} +{{5}}`
+`more +5 /etc/hosts`
 
 - EN: Enable extended interactive mode (see help for usage):
 

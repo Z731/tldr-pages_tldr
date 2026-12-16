@@ -16025,11 +16025,6 @@
     "source": "htpasswd -v {{path/to/file}} {{username}}"
   },
   {
-    "file": "pages.en-zh/common/htpasswd.md.ipynb",
-    "cellId": "8c898625",
-    "source": "htpasswd -nbm {{username}} {{password}}"
-  },
-  {
     "file": "pages.en-zh/common/http-server-upload.md.ipynb",
     "cellId": "5063f72c",
     "source": "MAX_FILE_SIZE={{size_in_megabytes}} http-server-upload"
@@ -26168,36 +26163,6 @@
     "file": "pages.en-zh/common/pprof.md.ipynb",
     "cellId": "6bf9ccdb",
     "source": "pprof {{https://localhost:8080/debug/pprof}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "3043697e",
-    "source": "pr {{file1}} {{file2}} {{file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "62fd3ee6",
-    "source": "pr -h \"{{header}}\" {{file1}} {{file2}} {{file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "a8ec25e5",
-    "source": "pr -n -D \"{{format}}\" {{file1}} {{file2}} {{file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "e6863771",
-    "source": "pr -m -T {{file1}} {{file2}} {{file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "5d0a37ba",
-    "source": "pr +{{2}}:{{5}} -l {{page_length}} {{file1}} {{file2}} {{file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/pr.md.ipynb",
-    "cellId": "bc304607",
-    "source": "pr -o {{offset}} -W {{width}} {{file1}} {{file2}} {{file3}}"
   },
   {
     "file": "pages.en-zh/common/prettier.md.ipynb",
@@ -55031,26 +54996,6 @@
   },
   {
     "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "142c8c62",
-    "source": "{{echo test}} | more"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "3c1cb302",
-    "source": "{{echo test}} | more"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "d54d741b",
-    "source": "more {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "6a70aeda",
-    "source": "more {{文件的路径}}"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
     "cellId": "42789256",
     "source": "more {{path/to/file}} /t{{spaces}}"
   },
@@ -55068,16 +55013,6 @@
     "file": "pages.en-zh/windows/more.md.ipynb",
     "cellId": "90c72346",
     "source": "more {{文件的路径}} /c"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "bb09b3e6",
-    "source": "more {{path/to/file}} +{{5}}"
-  },
-  {
-    "file": "pages.en-zh/windows/more.md.ipynb",
-    "cellId": "08378692",
-    "source": "more {{文件的路径}} +{{5}}"
   },
   {
     "file": "pages.en-zh/windows/more.md.ipynb",
