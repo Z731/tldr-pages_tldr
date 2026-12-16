@@ -17,6 +17,8 @@
 将pages.en-zh目录下的所有*.md.ipynb文件的所有代码引用Markdown cell都在其下添加对应的Code cell
 索引pages.en-zh目录下的所有*.md文件和*.md.ipynb文件
 索引pages.en-zh目录下的所有*.md文件和*.md.ipynb文件成一个md索引文件，每个*.md文件和*.md.ipynb文件链接都可点击
+对其分类
+已更新 pages.en-zh-index.md，按主要功能分类，并在各分类下按平台分组。索引覆盖 3,776 个页面及其 Notebook，共 7,552 个链接；较难判定用途的页面归入“其他专业工具”。
 
 
 
