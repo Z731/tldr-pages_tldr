@@ -31480,66 +31480,6 @@
     "source": "sh {{path/to/script.sh}}"
   },
   {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "487314e8",
-    "source": "sha224sum {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "2b7aef8c",
-    "source": "sha224sum {{path/to/file1}} {{path/to/file2}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "042dd650",
-    "source": "sha224sum {{path/to/file1}} {{path/to/file2}} > {{path/to/file.sha224}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "b0bde85f",
-    "source": "sha224sum --check {{path/to/file.sha224}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "78fd079a",
-    "source": "sha224sum --check --quiet {{path/to/file.sha224}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha224sum.md.ipynb",
-    "cellId": "8141e1e6",
-    "source": "sha224sum --ignore-missing --check --quiet {{path/to/file.sha224}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "9f85e93c",
-    "source": "sha384sum {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "e8c49448",
-    "source": "sha384sum {{path/to/file1}} {{path/to/file2}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "695f07f0",
-    "source": "sha384sum {{path/to/file1}} {{path/to/file2}} > {{path/to/file.sha384}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "539b050f",
-    "source": "sha384sum --check {{path/to/file.sha384}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "9cbd9ade",
-    "source": "sha384sum --check --quiet {{path/to/file.sha384}}"
-  },
-  {
-    "file": "pages.en-zh/common/sha384sum.md.ipynb",
-    "cellId": "c2db01aa",
-    "source": "sha384sum --ignore-missing --check --quiet {{path/to/file.sha384}}"
-  },
-  {
     "file": "pages.en-zh/common/shards.md.ipynb",
     "cellId": "8f41f780",
     "source": "shards version {{path/to/dependency_directory}}"
