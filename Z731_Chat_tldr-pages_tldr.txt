@@ -14,6 +14,7 @@
 将pages.en-zh目录下的所有*.md文件复制为对应的*.md.ipynb文件，原md文件全部转为.ipynb文件，一行一个Markdown cell
 所有*.md.ipynb文件的内核都选择为Bash内核
 按pages.en-zh/android/cmd.md.ipynb的变更对应修改pages.en-zh目录下所有*.md.ipynb文件
+将pages.en-zh目录下的所有*.md.ipynb文件的所有代码引用Markdown cell都在其下添加对应的Code cell
 
 
 
