@@ -16,19 +16,19 @@
 
 - EN: Assemble a file, writing the output to `a.out`:
 
-`as {{file.s}}`
+`as example.s`
 
 - 中文：汇编一个文件，输出为 a.out：
 
-`as {{文件.s}}`
+`as example.s`
 
 - EN: Assemble the output to a given file:
 
-`as {{file.s}} -o {{out.o}}`
+`as example.s -o output.o`
 
 - 中文：汇编文件，并指定输出文件：
 
-`as {{文件.s}} -o {{输出.o}}`
+`as example.s -o output.o`
 
 - EN: Generate output faster by skipping whitespace and comment preprocessing. (Should only be used for trusted compilers):
 
@@ -40,8 +40,8 @@
 
 - EN: Include a given path to the list of directories to search for files specified in `.include` directives:
 
-`as -I {{path/to/directory}} {{file.s}}`
+`as -I include main.s`
 
 - 中文：将给定路径添加到目录列表，来搜索.include 指令指定的文件：
 
-`as -I {{目录路径}} {{文件.s}}`
+`as -I include main.s`
