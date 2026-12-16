@@ -1,0 +1,75 @@
+# xcopy
+
+## English
+
+> Copy files and directory trees.
+> More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/xcopy>.
+
+- Copy the file(s) to the specified destination:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}}`
+
+- List files that will be copied before copying:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /p`
+
+- Copy the directory structure only, excluding files:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /t`
+
+- Include empty directories when copying:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /e`
+
+- Keep the source ACL in the destination:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /o`
+
+- Allow resuming when network connection is lost:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /z`
+
+- Disable the prompt when the file exists in the destination:
+
+`xcopy {{path/to/file_or_directory}} {{path/to/destination}} /y`
+
+- Display detailed usage information:
+
+`xcopy /?`
+
+## 中文
+
+> 复制文件和目录树。
+> 更多信息：<https://learn.microsoft.com/windows-server/administration/windows-commands/xcopy>.
+
+- 复制文件到指定的路径：
+
+`xcopy {{被复制的目录路径}} {{目标路径}}`
+
+- 列出在复制前将要被复制的文件：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /p`
+
+- 仅复制目录结构，不包括文件：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /t`
+
+- 复制时包含空目录：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /e`
+
+- 复制文件时保留 ACL 信息：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /o`
+
+- 网络连接丢失时允许恢复：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /z`
+
+- 当文件存在于目标路径中时禁用提示：
+
+`xcopy {{文件或目录的路径}} {{目标路径}} /y`
+
+- 显示详细的使用帮助：
+
+`xcopy /?`
