@@ -32,32 +32,32 @@
 
 - EN: Show help on a Git subcommand (like `clone`, `add`, `push`, `log`, etc.):
 
-`git help {{subcommand}}`
+`GIT_PAGER=cat git help status`
 
 - 中文：显示 git 子命令的详细帮助文档（如 `clone`, `add`, `push`, `log` 等子命令）：
 
-`git help {{子命令}}`
+`GIT_PAGER=cat git help status`
 
 - EN: Execute a Git subcommand:
 
-`git {{subcommand}}`
+`git status`
 
 - 中文：执行 git 的子命令：
 
-`git {{子命令}}`
+`git status`
 
 - EN: Execute a Git subcommand on a custom repository root path:
 
-`git -C {{path/to/repo}} {{subcommand}}`
+`git -C . status`
 
 - 中文：在自定义的 git 仓库根路径下执行子命令：
 
-`git -C {{仓库地址}} {{子命令}}`
+`git -C . status`
 
 - EN: Execute a Git subcommand with a given configuration set:
 
-`git -c '{{config.key}}={{value}}' {{subcommand}}`
+`git -c 'color.ui=false' status`
 
 - 中文：在给定参数条件下，执行 git 的子命令：
 
-`git -c '{{配置项}}={{值}}' {{子命令}}`
+`git -c 'color.ui=false' status`

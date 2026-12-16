@@ -12,13 +12,13 @@
 
 ## Command examples
 
-- EN (no matching Chinese example): Read system defaults for an application option:
+- EN (no matching Chinese example): Read the system's preferred languages:
 
-`defaults read "{{application}}" "{{option}}"`
+`defaults read -g AppleLanguages`
 
-- 中文（无匹配英文示例）：读取应用程序选项的系统默认值：
+- 中文（无匹配英文示例）：读取系统首选语言：
 
-`defaults read {{应用名}} {{选项}}`
+`defaults read -g AppleLanguages`
 
 - EN: Read default values for an application option:
 
@@ -30,7 +30,7 @@
 
 - EN (no matching Chinese example): Search for a keyword in domain names, keys, and values:
 
-`defaults find "{{keyword}}"`
+`defaults find "AppleLanguages"`
 
 - EN: Write the default value of an application option:
 

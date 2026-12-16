@@ -11,7 +11,7 @@
 
 - EN (no matching Chinese example): Display help about a specific Git subcommand:
 
-`git help {{subcommand}}`
+`GIT_PAGER=cat git help status`
 
 - EN (no matching Chinese example): Display help about a specific Git subcommand in a web browser:
 

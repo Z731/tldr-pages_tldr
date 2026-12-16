@@ -13376,11 +13376,6 @@
   },
   {
     "file": "pages.en-zh/common/git-help.md.ipynb",
-    "cellId": "8f40aeff",
-    "source": "git help {{subcommand}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-help.md.ipynb",
     "cellId": "0d1cd3a7",
     "source": "git help --web {{subcommand}}"
   },
@@ -13823,16 +13818,6 @@
     "file": "pages.en-zh/common/git-unlock.md.ipynb",
     "cellId": "3ef349d4",
     "source": "git unlock {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "23cf339f",
-    "source": "git help {{subcommand}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "95837021",
-    "source": "git help {{子命令}}"
   },
   {
     "file": "pages.en-zh/common/github-label-sync.md.ipynb",
@@ -51456,16 +51441,6 @@
   },
   {
     "file": "pages.en-zh/osx/defaults.md.ipynb",
-    "cellId": "89ef02f5",
-    "source": "defaults read \"{{application}}\" \"{{option}}\""
-  },
-  {
-    "file": "pages.en-zh/osx/defaults.md.ipynb",
-    "cellId": "396ef106",
-    "source": "defaults read {{应用名}} {{选项}}"
-  },
-  {
-    "file": "pages.en-zh/osx/defaults.md.ipynb",
     "cellId": "fa5d8f24",
     "source": "defaults read -app \"{{application}}\" \"{{option}}\""
   },
@@ -51473,11 +51448,6 @@
     "file": "pages.en-zh/osx/defaults.md.ipynb",
     "cellId": "0c246e38",
     "source": "defaults read -app {{应用名}} {{选项}}"
-  },
-  {
-    "file": "pages.en-zh/osx/defaults.md.ipynb",
-    "cellId": "c796a7b3",
-    "source": "defaults find \"{{keyword}}\""
   },
   {
     "file": "pages.en-zh/osx/defaults.md.ipynb",
