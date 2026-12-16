@@ -13936,13 +13936,8 @@
   },
   {
     "file": "pages.en-zh/common/git-add.md.ipynb",
-    "cellId": "83bfcb5b",
-    "source": "git add {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-add.md.ipynb",
     "cellId": "40c2ea48",
-    "source": "git add -p {{path/to/file}}"
+    "source": "(\n  set -e\n  export GIT_CONFIG_COUNT=0 GIT_CONFIG_GLOBAL=/dev/null GIT_CONFIG_NOSYSTEM=1 GIT_PAGER=cat GIT_TERMINAL_PROMPT=0\n  demo_dir=$(mktemp -d \"${TMPDIR:-/tmp}/tldr-git-example.XXXXXXXX\")\n  trap 'rm -rf -- \"$demo_dir\"' EXIT\n  cd \"$demo_dir\"\n  set -e\n  git init -q\n  git config user.name \"Example User\"\n  git config user.email \"example@example.test\"\n  git config core.hooksPath /dev/null\n  git config commit.gpgsign false\n  mkdir -p docs output\n  printf \"apple\\nshared\\n\" > README.md\n  printf \"guide content\\n\" > docs/guide.txt\n  printf \"commit message\\n\" > commit-message.txt\n  printf \"ignored.txt\\n\" > .gitignore\n  printf \"ignored\\n\" > ignored.txt\n  git add README.md docs/guide.txt .gitignore\n  git commit -q -m \"initial commit\"\n  git branch -M main\n  git branch feature\n  git branch new-branch\n  git tag -a v1.0.0 -m \"version 1\"\n  git switch -q feature\n  printf \"feature line\\n\" >> README.md\n  git add README.md\n  git commit -q -m \"feature change\"\n  git switch -q -\n  git branch topic\n  git switch -q topic\n  printf \"topic content\\n\" > topic.txt\n  git add topic.txt\n  git commit -q -m \"topic commit\"\n  git switch -q main\n  git merge --no-ff -q topic -m \"merge topic\"\n  printf \"stashed edit\\n\" >> docs/guide.txt\n  git stash push -q -m \"fixture stash\"\n  printf \"pending commit\\n\" > pending.txt\n  git add pending.txt\n  git add -p {{path/to/file}}\n)\n"
   },
   {
     "file": "pages.en-zh/common/git-alias.md.ipynb",
@@ -14025,26 +14020,6 @@
     "source": "git apply --cache {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/git-archive.md.ipynb",
-    "cellId": "920fdba0",
-    "source": "git archive --verbose --output={{path/to/file.zip}} HEAD"
-  },
-  {
-    "file": "pages.en-zh/common/git-archive.md.ipynb",
-    "cellId": "edc49898",
-    "source": "git archive --output={{path/to/file.tar}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-archive.md.ipynb",
-    "cellId": "4327d790",
-    "source": "git archive --output={{path/to/file.tar}} HEAD:{{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-archive.md.ipynb",
-    "cellId": "85a68d8c",
-    "source": "git archive --output={{path/to/file.tar}} --prefix={{path/to/prepend}}/ HEAD"
-  },
-  {
     "file": "pages.en-zh/common/git-bisect.md.ipynb",
     "cellId": "1ab6572f",
     "source": "git bisect start {{bad_commit}} {{good_commit}}"
@@ -14058,51 +14033,6 @@
     "file": "pages.en-zh/common/git-blame-someone-else.md.ipynb",
     "cellId": "62472a78",
     "source": "git blame-someone-else \"{{author <someone@example.com>}}\" {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-blame.md.ipynb",
-    "cellId": "df4e0e82",
-    "source": "git blame {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-blame.md.ipynb",
-    "cellId": "e2c2117b",
-    "source": "git blame -e {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-blame.md.ipynb",
-    "cellId": "7250c5bf",
-    "source": "git blame {{commit}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-blame.md.ipynb",
-    "cellId": "ba5b6af2",
-    "source": "git blame {{commit}}~ {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-branch.md.ipynb",
-    "cellId": "c1e6a06c",
-    "source": "git branch --all --contains {{commit_hash}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-branch.md.ipynb",
-    "cellId": "07f7c194",
-    "source": "git branch {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-branch.md.ipynb",
-    "cellId": "0cf2d517",
-    "source": "git branch {{branch_name}} {{commit_hash}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-branch.md.ipynb",
-    "cellId": "7c29afc5",
-    "source": "git branch -m {{old_branch_name}} {{new_branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-branch.md.ipynb",
-    "cellId": "b4f48b19",
-    "source": "git branch -d {{branch_name}}"
   },
   {
     "file": "pages.en-zh/common/git-branch.md.ipynb",
@@ -14205,16 +14135,6 @@
     "source": "git pull {{path/to/file.bundle}} {{branch_name}}"
   },
   {
-    "file": "pages.en-zh/common/git-cat-file.md.ipynb",
-    "cellId": "5c3ccbb5",
-    "source": "git cat-file -t {{8c442dc3}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-cat-file.md.ipynb",
-    "cellId": "b5169e13",
-    "source": "git cat-file -p {{HEAD~2}}"
-  },
-  {
     "file": "pages.en-zh/common/git-changelog.md.ipynb",
     "cellId": "58efcf2a",
     "source": "git changelog --list --start-tag {{2.1.0}}"
@@ -14235,64 +14155,14 @@
     "source": "git changelog {{CHANGELOG.md}}"
   },
   {
-    "file": "pages.en-zh/common/git-check-attr.md.ipynb",
-    "cellId": "70a8b767",
-    "source": "git check-attr --all {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-attr.md.ipynb",
-    "cellId": "1127ae8c",
-    "source": "git check-attr {{attribute}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-attr.md.ipynb",
-    "cellId": "bb5d0343",
-    "source": "git check-attr --all {{path/to/file1}} {{path/to/file2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-attr.md.ipynb",
-    "cellId": "324d38d9",
-    "source": "git check-attr {{attribute}} {{path/to/file1}} {{path/to/file2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
-    "cellId": "3a09bbe6",
-    "source": "git check-ignore {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
-    "cellId": "1c7b5e12",
-    "source": "git check-ignore {{path/to/file}} {{path/to/directory}}"
-  },
-  {
     "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
     "cellId": "dbdd6c17",
     "source": "git check-ignore --stdin < {{path/to/file_list}}"
   },
   {
-    "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
-    "cellId": "e261ed7d",
-    "source": "git check-ignore --no-index {{path/to/files_or_directories}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ignore.md.ipynb",
-    "cellId": "37f2a51e",
-    "source": "git check-ignore --verbose {{path/to/files_or_directories}}"
-  },
-  {
     "file": "pages.en-zh/common/git-check-mailmap.md.ipynb",
     "cellId": "671a37a2",
     "source": "git check-mailmap \"<{{email@example.com}}>\""
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ref-format.md.ipynb",
-    "cellId": "5b9d3ad3",
-    "source": "git check-ref-format {{refs/head/refname}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-check-ref-format.md.ipynb",
-    "cellId": "e4a674ec",
-    "source": "git check-ref-format --normalize {{refs/head/refname}}"
   },
   {
     "file": "pages.en-zh/common/git-checkout-index.md.ipynb",
@@ -14301,53 +14171,13 @@
   },
   {
     "file": "pages.en-zh/common/git-checkout.md.ipynb",
-    "cellId": "e568d31e",
-    "source": "git checkout -b {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout.md.ipynb",
-    "cellId": "4c849c4d",
-    "source": "git checkout -b {{branch_name}} {{reference}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout.md.ipynb",
-    "cellId": "3126cc52",
-    "source": "git checkout {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout.md.ipynb",
     "cellId": "718ad170",
     "source": "git checkout --track {{remote_name}}/{{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout.md.ipynb",
-    "cellId": "aa3ae9f7",
-    "source": "git checkout {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-checkout.md.ipynb",
-    "cellId": "0c78d4a5",
-    "source": "git checkout {{branch_name}} -- {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-cherry-pick.md.ipynb",
-    "cellId": "f260135e",
-    "source": "git cherry-pick {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-cherry-pick.md.ipynb",
-    "cellId": "07ecaa45",
-    "source": "git cherry-pick {{start_commit}}~..{{end_commit}}"
   },
   {
     "file": "pages.en-zh/common/git-cherry-pick.md.ipynb",
     "cellId": "c66debc6",
     "source": "git cherry-pick {{commit_1}} {{commit_2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-cherry-pick.md.ipynb",
-    "cellId": "242edb2e",
-    "source": "git cherry-pick -n {{commit}}"
   },
   {
     "file": "pages.en-zh/common/git-cherry.md.ipynb",
@@ -14481,33 +14311,8 @@
   },
   {
     "file": "pages.en-zh/common/git-commit.md.ipynb",
-    "cellId": "269fd876",
-    "source": "git commit -m \"{{message}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-commit.md.ipynb",
-    "cellId": "93e90a0d",
-    "source": "git commit --file {{path/to/commit_message_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-commit.md.ipynb",
-    "cellId": "852ba8e4",
-    "source": "git commit -a -m \"{{message}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-commit.md.ipynb",
     "cellId": "f87a3ae2",
     "source": "git commit -S -m \"{{message}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-commit.md.ipynb",
-    "cellId": "9a7ef07b",
-    "source": "git commit {{path/to/file1}} {{path/to/file2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-commit.md.ipynb",
-    "cellId": "0b986efc",
-    "source": "git commit -m \"{{message}}\" --allow-empty"
   },
   {
     "file": "pages.en-zh/common/git-commits-since.md.ipynb",
@@ -14630,44 +14435,9 @@
     "source": "git delta {{branch_1}} {{branch_2}}"
   },
   {
-    "file": "pages.en-zh/common/git-describe.md.ipynb",
-    "cellId": "0ade814b",
-    "source": "git describe --abbrev={{4}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-describe.md.ipynb",
-    "cellId": "affdb6ae",
-    "source": "git describe {{v1.0.0}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-describe.md.ipynb",
-    "cellId": "ace81fa1",
-    "source": "git describe {{branch_name}}"
-  },
-  {
     "file": "pages.en-zh/common/git-diff-files.md.ipynb",
     "cellId": "922bf67f",
     "source": "git diff-files {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-diff.md.ipynb",
-    "cellId": "fb97234d",
-    "source": "git diff --name-only {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-diff.md.ipynb",
-    "cellId": "57df2974",
-    "source": "git diff --summary {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-diff.md.ipynb",
-    "cellId": "0c37753c",
-    "source": "git diff {{branch_1}}..{{branch_2}} [--] {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-diff.md.ipynb",
-    "cellId": "531020d9",
-    "source": "git diff {{branch}}:{{path/to/file2}} {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/git-difftool.md.ipynb",
@@ -14841,26 +14611,6 @@
   },
   {
     "file": "pages.en-zh/common/git-grep.md.ipynb",
-    "cellId": "359d7ee3",
-    "source": "git grep {{search_string}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-grep.md.ipynb",
-    "cellId": "5baabd11",
-    "source": "git grep {{search_string}} -- {{file_glob_pattern}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-grep.md.ipynb",
-    "cellId": "344689bf",
-    "source": "git grep --recurse-submodules {{search_string}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-grep.md.ipynb",
-    "cellId": "7837e1d0",
-    "source": "git grep {{search_string}} {{HEAD~2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-grep.md.ipynb",
     "cellId": "d32a55db",
     "source": "git grep {{search_string}} $(git rev-list --all)"
   },
@@ -14955,46 +14705,6 @@
     "source": "git lock {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "94b84cbf",
-    "source": "git log -p {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "47d8196e",
-    "source": "git log -p {{路径/到/文件或目录}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "dbfa3094",
-    "source": "git log -i --grep {{search_string}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "9181b719",
-    "source": "git log -i --grep {{字符串}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "75e7f8f3",
-    "source": "git log -n {{number}} --author={{author}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "d58923bd",
-    "source": "git log -n {{数字}} --author={{作者}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "e4cdab44",
-    "source": "git log --before=\"{{2017-01-29}}\" --after=\"{{2017-01-17}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-log.md.ipynb",
-    "cellId": "05c1af0a",
-    "source": "git log --before=\"{{2017-01-29}}\" --after=\"{{2017-01-17}}\""
-  },
-  {
     "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
     "cellId": "cca9f405",
     "source": "git ls-remote {{repository_url}}"
@@ -15003,21 +14713,6 @@
     "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
     "cellId": "3fecdf10",
     "source": "git ls-remote {{repository_name}} \"{{pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-ls-tree.md.ipynb",
-    "cellId": "6a571009",
-    "source": "git ls-tree {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-ls-tree.md.ipynb",
-    "cellId": "7888339c",
-    "source": "git ls-tree -r {{commit_hash}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-ls-tree.md.ipynb",
-    "cellId": "54c0e4ed",
-    "source": "git ls-tree --name-only {{commit_hash}}"
   },
   {
     "file": "pages.en-zh/common/git-mailinfo.md.ipynb",
@@ -15075,21 +14770,6 @@
     "source": "git merge-repo {{path/to/remote_repo}} {{branch_name}} ."
   },
   {
-    "file": "pages.en-zh/common/git-merge.md.ipynb",
-    "cellId": "e47885f2",
-    "source": "git merge {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-merge.md.ipynb",
-    "cellId": "42bdc74c",
-    "source": "git merge -e {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-merge.md.ipynb",
-    "cellId": "436e3400",
-    "source": "git merge --no-ff {{branch_name}}"
-  },
-  {
     "file": "pages.en-zh/common/git-mergetool.md.ipynb",
     "cellId": "2009b473",
     "source": "git mergetool --tool {{tool_name}}"
@@ -15118,56 +14798,6 @@
     "file": "pages.en-zh/common/git-mr.md.ipynb",
     "cellId": "765516aa",
     "source": "git mr {{url}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-mv.md.ipynb",
-    "cellId": "a063aebf",
-    "source": "git mv {{path/to/file}} {{new/path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-mv.md.ipynb",
-    "cellId": "39548bcb",
-    "source": "git mv {{filename}} {{new_filename}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-mv.md.ipynb",
-    "cellId": "e4404da5",
-    "source": "git mv --force {{file}} {{target}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "be19a2c1",
-    "source": "git notes list [{{object}}]"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "2a938526",
-    "source": "git notes show [{{object}}]"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "f3ebfd59",
-    "source": "git notes append {{object}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "d33532a4",
-    "source": "git notes append --message=\"{{message_text}}\""
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "62e98879",
-    "source": "git notes edit [{{object}}]"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "970d9b74",
-    "source": "git notes copy {{source_object}} {{target_object}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-notes.md.ipynb",
-    "cellId": "0cdc3b8f",
-    "source": "git notes remove {{object}}"
   },
   {
     "file": "pages.en-zh/common/git-obliterate.md.ipynb",
@@ -15315,16 +14945,6 @@
     "source": "git rebase -X theirs {{分支名称}}"
   },
   {
-    "file": "pages.en-zh/common/git-reflog.md.ipynb",
-    "cellId": "8c1ddf69",
-    "source": "git reflog {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-reflog.md.ipynb",
-    "cellId": "e6aedf76",
-    "source": "git reflog -n {{5}}"
-  },
-  {
     "file": "pages.en-zh/common/git-release.md.ipynb",
     "cellId": "4958a8e8",
     "source": "git release {{tag_name}}"
@@ -15470,76 +15090,6 @@
     "source": "git reset-file {{path/to/file}} {{commit_hash}}"
   },
   {
-    "file": "pages.en-zh/common/git-reset.md.ipynb",
-    "cellId": "afd857e8",
-    "source": "git reset {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-reset.md.ipynb",
-    "cellId": "485f5b92",
-    "source": "git reset --patch {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-reset.md.ipynb",
-    "cellId": "cc64a0c2",
-    "source": "git reset --hard {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-restore.md.ipynb",
-    "cellId": "b879c57b",
-    "source": "git restore {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-restore.md.ipynb",
-    "cellId": "9635fae6",
-    "source": "git restore --source {{commit}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-restore.md.ipynb",
-    "cellId": "5926f5b5",
-    "source": "git restore --staged {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-list.md.ipynb",
-    "cellId": "f321337a",
-    "source": "git rev-list {{HEAD}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-list.md.ipynb",
-    "cellId": "4adeb061",
-    "source": "git rev-list -n 1 HEAD -- {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-list.md.ipynb",
-    "cellId": "a85b159d",
-    "source": "git rev-list --since={{'2019-12-01 00:00:00'}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-list.md.ipynb",
-    "cellId": "fa9f7f0f",
-    "source": "git rev-list --merges {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-list.md.ipynb",
-    "cellId": "8fcad49b",
-    "source": "git rev-list {{tag_name}}..HEAD --count"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-parse.md.ipynb",
-    "cellId": "aa3563c1",
-    "source": "git rev-parse {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rev-parse.md.ipynb",
-    "cellId": "fba8b070",
-    "source": "git rev-parse --abbrev-ref {{HEAD}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-revert.md.ipynb",
-    "cellId": "6f6d393f",
-    "source": "git revert {{HEAD}}"
-  },
-  {
     "file": "pages.en-zh/common/git-revert.md.ipynb",
     "cellId": "ea83edd1",
     "source": "git revert HEAD~{{4}}"
@@ -15548,26 +15098,6 @@
     "file": "pages.en-zh/common/git-revert.md.ipynb",
     "cellId": "602713f3",
     "source": "git revert {{branch_name~5..branch_name~2}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-revert.md.ipynb",
-    "cellId": "64c4d3e2",
-    "source": "git revert -n {{0c01a9..9a1743}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rm.md.ipynb",
-    "cellId": "339e0724",
-    "source": "git rm {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rm.md.ipynb",
-    "cellId": "b65f18ac",
-    "source": "git rm -r {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-rm.md.ipynb",
-    "cellId": "68dbd8b8",
-    "source": "git rm --cached {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/git-scp.md.ipynb",
@@ -15655,11 +15185,6 @@
     "source": "git setup {{path/to/directory}}"
   },
   {
-    "file": "pages.en-zh/common/git-shortlog.md.ipynb",
-    "cellId": "b5a107ed",
-    "source": "git shortlog HEAD~{{5}}..HEAD"
-  },
-  {
     "file": "pages.en-zh/common/git-show-branch.md.ipynb",
     "cellId": "ea41b4a5",
     "source": "git show-branch {{branch_name|ref|commit}}"
@@ -15693,46 +15218,6 @@
     "file": "pages.en-zh/common/git-show-index.md.ipynb",
     "cellId": "6cc17513",
     "source": "git show-index --object-format={{sha1|sha256}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show-ref.md.ipynb",
-    "cellId": "0fa99899",
-    "source": "git show-ref --verify {{path/to/ref}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "d6ca06ea",
-    "source": "git show {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "ccd97acb",
-    "source": "git show {{tag}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "c8d404f9",
-    "source": "git show {{branch}}~{{3}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "a8d42c20",
-    "source": "git show --oneline -s {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "9058cf34",
-    "source": "git show --stat {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "8515dc8f",
-    "source": "git show --summary {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-show.md.ipynb",
-    "cellId": "f76d3f86",
-    "source": "git show {{revision}}:{{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/git-squash.md.ipynb",
@@ -15796,23 +15281,8 @@
   },
   {
     "file": "pages.en-zh/common/git-stash.md.ipynb",
-    "cellId": "8e4c09ca",
-    "source": "git stash push -m {{optional_stash_message}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-stash.md.ipynb",
     "cellId": "507e48a6",
     "source": "git stash show -p {{stash@{0}}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-stash.md.ipynb",
-    "cellId": "9d4d8e27",
-    "source": "git stash apply {{optional_stash_name_or_commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-stash.md.ipynb",
-    "cellId": "0da1081e",
-    "source": "git stash pop {{optional_stash_name}}"
   },
   {
     "file": "pages.en-zh/common/git-submodule.md.ipynb",
@@ -15865,56 +15335,6 @@
     "source": "git svn clone -r{{1234}}:HEAD {{https://svn.example.net/subversion/repo}} {{local_dir}}"
   },
   {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "6b4b8972",
-    "source": "git switch {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "12b1514e",
-    "source": "git switch {{分支名字}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "b8114dc9",
-    "source": "git switch --create {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "6d537ae2",
-    "source": "git switch --create {{分支名字}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "5879afa7",
-    "source": "git switch --create {{branch_name}} {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "39f31dd2",
-    "source": "git switch --create {{分支名字}} {{指定提交}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "8bd6484f",
-    "source": "git switch --recurse-submodules {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "734cf459",
-    "source": "git switch --recurse-submodules {{分支名字}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "3d9af31e",
-    "source": "git switch --merge {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-switch.md.ipynb",
-    "cellId": "a9c2cae2",
-    "source": "git switch --merge {{分支名字}}"
-  },
-  {
     "file": "pages.en-zh/common/git-symbolic-ref.md.ipynb",
     "cellId": "6786b0a1",
     "source": "git symbolic-ref refs/{{name}} {{ref}}"
@@ -15943,31 +15363,6 @@
     "file": "pages.en-zh/common/git-sync.md.ipynb",
     "cellId": "d6b6c42d",
     "source": "git sync -s {{remote_name}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-tag.md.ipynb",
-    "cellId": "50c89ac3",
-    "source": "git tag {{tag_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-tag.md.ipynb",
-    "cellId": "f0e2fbc3",
-    "source": "git tag {{tag_name}} {{commit}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-tag.md.ipynb",
-    "cellId": "4b53d69c",
-    "source": "git tag {{tag_name}} -m {{tag_message}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-tag.md.ipynb",
-    "cellId": "53368867",
-    "source": "git tag -d {{tag_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-tag.md.ipynb",
-    "cellId": "9d07abd0",
-    "source": "git tag --contains {{commit}}"
   },
   {
     "file": "pages.en-zh/common/git-touch.md.ipynb",
@@ -23353,11 +22748,6 @@
     "file": "pages.en-zh/common/mkfile.md.ipynb",
     "cellId": "f5535036",
     "source": "mkfile -n {{4m}} {{文件名 1}} {{文件名 2}}"
-  },
-  {
-    "file": "pages.en-zh/common/mktemp.md.ipynb",
-    "cellId": "3eb5f014",
-    "source": "mktemp --suffix \"{{.ext}}\""
   },
   {
     "file": "pages.en-zh/common/mktorrent.md.ipynb",
@@ -35275,16 +34665,6 @@
     "source": "takeout stop {{container_id}}"
   },
   {
-    "file": "pages.en-zh/common/tar.md.ipynb",
-    "cellId": "1e83991a",
-    "source": "tar xf {{source.tar}} --wildcards \"{{*.html}}\""
-  },
-  {
-    "file": "pages.en-zh/common/tar.md.ipynb",
-    "cellId": "40f02fdf",
-    "source": "tar xf {{source.tar}} --wildcards \"{{*.html}}\""
-  },
-  {
     "file": "pages.en-zh/common/task.md.ipynb",
     "cellId": "b1713d2a",
     "source": "task add {{description}} due:{{tomorrow}}"
@@ -40198,16 +39578,6 @@
     "file": "pages.en-zh/common/zip.md.ipynb",
     "cellId": "7816ca19",
     "source": "zip -r -e {{path/to/compressed.zip}} {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/zip.md.ipynb",
-    "cellId": "9381e1fa",
-    "source": "zip -r -s {{3g}} {{path/to/compressed.zip}} {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/zip.md.ipynb",
-    "cellId": "b704d4a2",
-    "source": "zip -r -s {{3g}} {{压缩文件.zip}} {{路径/到/目录}}"
   },
   {
     "file": "pages.en-zh/common/zip2john.md.ipynb",
@@ -47656,11 +47026,6 @@
   },
   {
     "file": "pages.en-zh/linux/legit.md.ipynb",
-    "cellId": "76fa3143",
-    "source": "git switch {{target_branch}}"
-  },
-  {
-    "file": "pages.en-zh/linux/legit.md.ipynb",
     "cellId": "c57a8241",
     "source": "git publish {{branch_name}}"
   },
@@ -48888,11 +48253,6 @@
     "file": "pages.en-zh/linux/mkswap.md.ipynb",
     "cellId": "bcb85af0",
     "source": "sudo mkswap -L {{swap1}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/mktemp.md.ipynb",
-    "cellId": "76786f79",
-    "source": "mktemp --suffix \"{{.ext}}\""
   },
   {
     "file": "pages.en-zh/linux/mmcli.md.ipynb",
@@ -51820,26 +51180,6 @@
     "source": "rig -f -c {{number}}"
   },
   {
-    "file": "pages.en-zh/linux/rm.md.ipynb",
-    "cellId": "56964d9d",
-    "source": "rm --force {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/linux/rm.md.ipynb",
-    "cellId": "a9be8b99",
-    "source": "rm --interactive {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/linux/rm.md.ipynb",
-    "cellId": "0520bfda",
-    "source": "rm --verbose {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/linux/rm.md.ipynb",
-    "cellId": "51763b7a",
-    "source": "rm --recursive {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
-  },
-  {
     "file": "pages.en-zh/linux/rmdir.md.ipynb",
     "cellId": "7ccef640",
     "source": "rmdir --parents {{path/to/directory1 path/to/directory2 ...}}"
@@ -52398,11 +51738,6 @@
     "file": "pages.en-zh/linux/sed.md.ipynb",
     "cellId": "ee1701c8",
     "source": "{{command}} | sed -E 's/(apple)/\\U\\1/g'"
-  },
-  {
-    "file": "pages.en-zh/linux/sed.md.ipynb",
-    "cellId": "a24a6288",
-    "source": "sed -i 's/apple/mango/g' {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/linux/see.md.ipynb",
@@ -55515,11 +54850,6 @@
     "source": "zip -r --encrypt {{path/to/compressed.zip}} {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
   },
   {
-    "file": "pages.en-zh/linux/zip.md.ipynb",
-    "cellId": "53bcec10",
-    "source": "zip -r -s {{3g}} {{path/to/compressed.zip}} {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
-  },
-  {
     "file": "pages.en-zh/linux/zipcloak.md.ipynb",
     "cellId": "221ef983",
     "source": "zipcloak {{path/to/archive.zip}}"
@@ -57288,11 +56618,6 @@
     "file": "pages.en-zh/osx/sed.md.ipynb",
     "cellId": "7ad71f54",
     "source": "{{command}} | sed -E 's/(apple)/\\U\\1/g'"
-  },
-  {
-    "file": "pages.en-zh/osx/sed.md.ipynb",
-    "cellId": "06a1df20",
-    "source": "sed --in-place='' 's/{{查找内容}}/{{替换内容}}/g' {{文件名}}"
   },
   {
     "file": "pages.en-zh/osx/setfile.md.ipynb",
