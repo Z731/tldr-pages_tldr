@@ -32,6 +32,8 @@
 
 在 VS Code 中点击.ipynb文件中shell代码块执行任然没反应
 应用到所有.ipynb文件的中shell代码块
+ls -1代码块执行结果怎么有好多结果块
+
 
 
 
