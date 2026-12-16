@@ -16,6 +16,8 @@
 按pages.en-zh/android/cmd.md.ipynb的变更对应修改pages.en-zh目录下所有*.md.ipynb文件
 将pages.en-zh目录下的所有*.md.ipynb文件的所有代码引用Markdown cell都在其下添加对应的Code cell
 索引pages.en-zh目录下的所有*.md文件和*.md.ipynb文件
+索引pages.en-zh目录下的所有*.md文件和*.md.ipynb文件成一个md索引文件，每个*.md文件和*.md.ipynb文件链接都可点击
+
 
 
 
