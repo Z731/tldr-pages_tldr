@@ -17,6 +17,6 @@
 
 `openssl genrsa -out {{output_file.key}} {{1234}}`
 
-- EN (no matching Chinese example): Generate an RSA private key and encrypt it with AES256 (you will be prompted for a passphrase):
+- EN (no matching Chinese example): Generate a 2048-bit RSA private key encrypted with AES-256 using a passphrase file:
 
-`openssl genrsa {{-aes256}}`
+`openssl genrsa -aes256 -passout file:passphrase.txt -out private.key 2048`

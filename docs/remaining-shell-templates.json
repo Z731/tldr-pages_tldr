@@ -13625,11 +13625,6 @@
     "source": "git lock {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
-    "cellId": "880c834c",
-    "source": "git maintenance run --task={{commit-graph|gc|incremental-repack|loose-objects|pack-refs|prefetch}}"
-  },
-  {
     "file": "pages.en-zh/common/git-merge-into.md.ipynb",
     "cellId": "7e7c8863",
     "source": "git merge-into {{source_branch}} {{destination_branch}}"
@@ -13773,16 +13768,6 @@
     "file": "pages.en-zh/common/git-repl.md.ipynb",
     "cellId": "bad46016",
     "source": "!{{command}} {{command_arguments}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-replace.md.ipynb",
-    "cellId": "9d07de06",
-    "source": "git replace {{object}} {{replacement}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-replace.md.ipynb",
-    "cellId": "e8e6d40f",
-    "source": "git replace --delete {{object}}"
   },
   {
     "file": "pages.en-zh/common/git-replace.md.ipynb",
@@ -13955,16 +13940,6 @@
     "source": "git standup -a all -d {{10}}"
   },
   {
-    "file": "pages.en-zh/common/git-submodule.md.ipynb",
-    "cellId": "22f77ad3",
-    "source": "git submodule add {{repository_url}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-submodule.md.ipynb",
-    "cellId": "c8ea5e48",
-    "source": "git submodule add {{repository_url}} {{path/to/directory}}"
-  },
-  {
     "file": "pages.en-zh/common/git-subtree.md.ipynb",
     "cellId": "29022873",
     "source": "git subtree add --prefix={{path/to/directory/}} --squash {{repository_url}} {{branch_name}}"
@@ -14033,36 +14008,6 @@
     "file": "pages.en-zh/common/git.md.ipynb",
     "cellId": "95837021",
     "source": "git help {{子命令}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "712628ed",
-    "source": "git {{subcommand}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "997ae4bb",
-    "source": "git {{子命令}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "f897ea64",
-    "source": "git -C {{path/to/repo}} {{subcommand}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "72699e4f",
-    "source": "git -C {{仓库地址}} {{子命令}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "7500fff7",
-    "source": "git -c '{{config.key}}={{value}}' {{subcommand}}"
-  },
-  {
-    "file": "pages.en-zh/common/git.md.ipynb",
-    "cellId": "0e294fa1",
-    "source": "git -c '{{配置项}}={{值}}' {{子命令}}"
   },
   {
     "file": "pages.en-zh/common/github-label-sync.md.ipynb",
@@ -14673,16 +14618,6 @@
     "file": "pages.en-zh/common/go.md.ipynb",
     "cellId": "22f0c33c",
     "source": "go get {{路径/到/包}}"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "2b91ef89",
-    "source": "go mod init {{module_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/go.md.ipynb",
-    "cellId": "fa8ff9a8",
-    "source": "go mod init {{模块}}"
   },
   {
     "file": "pages.en-zh/common/gobuster.md.ipynb",
@@ -23738,11 +23673,6 @@
     "file": "pages.en-zh/common/openscad.md.ipynb",
     "cellId": "754fb71f",
     "source": "openscad -o {{path/to/button.png}} --colorscheme {{Sunset}} {{path/to/button.scad}}"
-  },
-  {
-    "file": "pages.en-zh/common/openssl-genrsa.md.ipynb",
-    "cellId": "755739cb",
-    "source": "openssl genrsa {{-aes256}}"
   },
   {
     "file": "pages.en-zh/common/openssl-s_client.md.ipynb",
