@@ -25,6 +25,13 @@
 已细分索引中原有的 731 页“专业领域与其他工具”，拆分为 21 个功能类别。索引现有 12 个主分类、101 个子分类和 287 个平台分组。
 已验证全部 3,776 个 Markdown 页面和 3,776 个 Notebook 链接均与文件实际清单完全匹配。更新文件：pages.en-zh-index.md
 连接名只显示文件名
+将所有*.md.ipynb文件里的空白Markdown cell删除
+已从 pages.en-zh/ 下的 3,776 个 Notebook 中删除 54,086 个空白 Markdown cell。
+已验证所有 Notebook JSON 有效、空白 Markdown cell 已清除，且 19,148 个 Code cell 和 Bash 内核均保留。
+
+
+
+
 
 
 将pages.en-zh-index.md提取以下命名生成新的pages.en-zh-index-posix.md：
