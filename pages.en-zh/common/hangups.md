@@ -1,18 +1,22 @@
 # hangups
 
-## English
+## English introduction
 
 > Third party command-line client for Google Hangouts.
 > More information: <https://github.com/tdryer/hangups>.
 
-- Start hangups:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start hangups:
 
 `hangups`
 
-- View troubleshooting information and help:
+- EN (no matching Chinese example): View troubleshooting information and help:
 
 `hangups -h`
 
-- Set a refresh token for hangups:
+- EN (no matching Chinese example): Set a refresh token for hangups:
 
 `hangups --token-path {{path/to/token}}`

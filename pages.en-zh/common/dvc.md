@@ -1,23 +1,27 @@
 # dvc
 
-## English
+## English introduction
 
 > Data Version Control: like `git` for data.
 > Some subcommands such as `dvc commit` have their own usage documentation.
 > More information: <https://dvc.org/>.
 
-- Check the DVC version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check the DVC version:
 
 `dvc --version`
 
-- Display general help:
+- EN (no matching Chinese example): Display general help:
 
 `dvc --help`
 
-- Display help about a specific subcommand:
+- EN (no matching Chinese example): Display help about a specific subcommand:
 
 `dvc {{subcommand}} --help`
 
-- Execute a DVC subcommand:
+- EN (no matching Chinese example): Execute a DVC subcommand:
 
 `dvc {{subcommand}}`

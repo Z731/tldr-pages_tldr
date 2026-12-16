@@ -1,22 +1,26 @@
 # pathchk
 
-## English
+## English introduction
 
 > Check the validity and portability of one or more pathnames.
 > More information: <https://www.gnu.org/software/coreutils/pathchk>.
 
-- Check pathnames for validity in the current system:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check pathnames for validity in the current system:
 
 `pathchk {{path1 path2 …}}`
 
-- Check pathnames for validity on a wider range of POSIX compliant systems:
+- EN (no matching Chinese example): Check pathnames for validity on a wider range of POSIX compliant systems:
 
 `pathchk -p {{path1 path2 …}}`
 
-- Check pathnames for validity on all POSIX compliant systems:
+- EN (no matching Chinese example): Check pathnames for validity on all POSIX compliant systems:
 
 `pathchk --portability {{path1 path2 …}}`
 
-- Only check for empty pathnames or leading dashes (-):
+- EN (no matching Chinese example): Only check for empty pathnames or leading dashes (-):
 
 `pathchk -P {{path1 path2 …}}`

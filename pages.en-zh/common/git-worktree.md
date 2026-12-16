@@ -1,22 +1,26 @@
 # git worktree
 
-## English
+## English introduction
 
 > Manage multiple working trees attached to the same repository.
 > More information: <https://git-scm.com/docs/git-worktree>.
 
-- Create a new directory with the specified branch checked out into it:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new directory with the specified branch checked out into it:
 
 `git worktree add {{path/to/directory}} {{branch}}`
 
-- Create a new directory with a new branch checked out into it:
+- EN (no matching Chinese example): Create a new directory with a new branch checked out into it:
 
 `git worktree add {{path/to/directory}} -b {{new_branch}}`
 
-- List all the working directories attached to this repository:
+- EN (no matching Chinese example): List all the working directories attached to this repository:
 
 `git worktree list`
 
-- Remove a worktree (after deleting worktree directory):
+- EN (no matching Chinese example): Remove a worktree (after deleting worktree directory):
 
 `git worktree prune`

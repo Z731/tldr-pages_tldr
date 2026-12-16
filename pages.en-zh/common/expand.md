@@ -1,26 +1,30 @@
 # expand
 
-## English
+## English introduction
 
 > Convert tabs to spaces.
 > More information: <https://www.gnu.org/software/coreutils/expand>.
 
-- Convert tabs in each file to spaces, writing to standard output:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Convert tabs in each file to spaces, writing to standard output:
 
 `expand {{path/to/file}}`
 
-- Convert tabs to spaces, reading from standard input:
+- EN (no matching Chinese example): Convert tabs to spaces, reading from standard input:
 
 `expand`
 
-- Do not convert tabs after non blanks:
+- EN (no matching Chinese example): Do not convert tabs after non blanks:
 
 `expand -i {{path/to/file}}`
 
-- Have tabs a certain number of characters apart, not 8:
+- EN (no matching Chinese example): Have tabs a certain number of characters apart, not 8:
 
 `expand -t={{number}} {{path/to/file}}`
 
-- Use a comma separated list of explicit tab positions:
+- EN (no matching Chinese example): Use a comma separated list of explicit tab positions:
 
 `expand -t={{1,4,6}}`

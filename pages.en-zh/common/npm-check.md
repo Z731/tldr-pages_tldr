@@ -1,22 +1,26 @@
 # npm-check
 
-## English
+## English introduction
 
 > Check for outdated, incorrect, and unused npm package dependencies.
 > More information: <https://github.com/dylang/npm-check>.
 
-- Display a report of outdated, incorrect, and unused dependencies:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a report of outdated, incorrect, and unused dependencies:
 
 `npm-check`
 
-- Interactively update out-of-date packages:
+- EN (no matching Chinese example): Interactively update out-of-date packages:
 
 `npm-check --update`
 
-- Update everything without prompting:
+- EN (no matching Chinese example): Update everything without prompting:
 
 `npm-check --update-all`
 
-- Don't check for unused packages:
+- EN (no matching Chinese example): Don't check for unused packages:
 
 `npm-check --skip-unused`

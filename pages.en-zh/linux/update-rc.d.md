@@ -1,23 +1,27 @@
 # update-rc.d
 
-## English
+## English introduction
 
 > Install and remove services which are System-V style init script links.
 > Init scripts are in the `/etc/init.d/`.
 > More information: <https://manned.org/update-rc.d>.
 
-- Install a service:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a service:
 
 `update-rc.d {{mysql}} defaults`
 
-- Enable a service:
+- EN (no matching Chinese example): Enable a service:
 
 `update-rc.d {{mysql}} enable`
 
-- Disable a service:
+- EN (no matching Chinese example): Disable a service:
 
 `update-rc.d {{mysql}} disable`
 
-- Forcibly remove a service:
+- EN (no matching Chinese example): Forcibly remove a service:
 
 `update-rc.d -f {{mysql}} remove`

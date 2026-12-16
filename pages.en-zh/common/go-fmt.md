@@ -1,27 +1,31 @@
 # go fmt
 
-## English
+## English introduction
 
 > Format Go source files.
 > Prints the filenames that are changed.
 > More information: <https://pkg.go.dev/cmd/go#hdr-Gofmt__reformat__package_sources>.
 
-- Format Go source files in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Format Go source files in the current directory:
 
 `go fmt`
 
-- Format a specific Go package in your import path (`$GOPATH/src`):
+- EN (no matching Chinese example): Format a specific Go package in your import path (`$GOPATH/src`):
 
 `go fmt {{path/to/package}}`
 
-- Format the package in the current directory and all subdirectories (note the `...`):
+- EN (no matching Chinese example): Format the package in the current directory and all subdirectories (note the `...`):
 
 `go fmt {{./...}}`
 
-- Print what format commands would've been run, without modifying anything:
+- EN (no matching Chinese example): Print what format commands would've been run, without modifying anything:
 
 `go fmt -n`
 
-- Print which format commands are run as they are run:
+- EN (no matching Chinese example): Print which format commands are run as they are run:
 
 `go fmt -x`

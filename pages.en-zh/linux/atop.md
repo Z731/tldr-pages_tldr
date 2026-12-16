@@ -1,34 +1,38 @@
 # atop
 
-## English
+## English introduction
 
 > Linux system and process monitor.
 > More information: <https://manned.org/atop>.
 
-- Start:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start:
 
 `atop`
 
-- Start and display memory consumption for each process:
+- EN (no matching Chinese example): Start and display memory consumption for each process:
 
 `atop -m`
 
-- Start and display disk information:
+- EN (no matching Chinese example): Start and display disk information:
 
 `atop -d`
 
-- Start and display background process information:
+- EN (no matching Chinese example): Start and display background process information:
 
 `atop -c`
 
-- Start and display thread-specific resource utilization information:
+- EN (no matching Chinese example): Start and display thread-specific resource utilization information:
 
 `atop -y`
 
-- Start and display the number of processes for each user:
+- EN (no matching Chinese example): Start and display the number of processes for each user:
 
 `atop -au`
 
-- Display help about interactive commands:
+- EN (no matching Chinese example): Display help about interactive commands:
 
 `?`

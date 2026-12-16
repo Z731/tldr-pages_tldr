@@ -1,18 +1,22 @@
 # zm
 
-## English
+## English introduction
 
 > A tool for managing articles of newspapers and blogs.
 > More information: <https://github.com/ZERMZeitung/zm2>.
 
-- Make a new draft:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Make a new draft:
 
 `zm new`
 
-- Edit a draft:
+- EN (no matching Chinese example): Edit a draft:
 
 `zm edit`
 
-- Publish a draft and commit it with git:
+- EN (no matching Chinese example): Publish a draft and commit it with git:
 
 `zm publish`

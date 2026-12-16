@@ -1,26 +1,30 @@
 # lslocks
 
-## English
+## English introduction
 
 > List local system locks.
 > More information: <https://manned.org/lslocks>.
 
-- List all local system locks:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all local system locks:
 
 `lslocks`
 
-- List locks with defined column headers:
+- EN (no matching Chinese example): List locks with defined column headers:
 
 `lslocks --output {{PID}},{{COMMAND}},{{PATH}}`
 
-- List locks producing a raw output (no columns), and without column headers:
+- EN (no matching Chinese example): List locks producing a raw output (no columns), and without column headers:
 
 `lslocks --raw --noheadings`
 
-- List locks by PID input:
+- EN (no matching Chinese example): List locks by PID input:
 
 `lslocks --pid {{PID}}`
 
-- List locks with JSON output to `stdout`:
+- EN (no matching Chinese example): List locks with JSON output to `stdout`:
 
 `lslocks --json`

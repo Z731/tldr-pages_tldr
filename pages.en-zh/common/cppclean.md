@@ -1,22 +1,26 @@
 # cppclean
 
-## English
+## English introduction
 
 > Find unused code in C++ projects.
 > More information: <https://github.com/myint/cppclean>.
 
-- Run in a project's directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run in a project's directory:
 
 `cppclean {{path/to/project}}`
 
-- Run on a project where the headers are in the `inc1/` and `inc2/` directories:
+- EN (no matching Chinese example): Run on a project where the headers are in the `inc1/` and `inc2/` directories:
 
 `cppclean {{path/to/project}} --include-path={{inc1}} --include-path={{inc2}}`
 
-- Run on a specific file `main.cpp`:
+- EN (no matching Chinese example): Run on a specific file `main.cpp`:
 
 `cppclean {{main.cpp}}`
 
-- Run on the current directory, excluding the "build" directory:
+- EN (no matching Chinese example): Run on the current directory, excluding the "build" directory:
 
 `cppclean {{.}} --exclude={{build}}`

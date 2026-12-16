@@ -1,18 +1,22 @@
 # ispell
 
-## English
+## English introduction
 
 > Interactive spell checking.
 > More information: <https://www.cs.hmc.edu/~geoff/ispell-man.html>.
 
-- Start an interactive session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive session:
 
 `ispell`
 
-- Check for typos in the specified file and interactively apply suggestions:
+- EN (no matching Chinese example): Check for typos in the specified file and interactively apply suggestions:
 
 `ispell {{path/to/file}}`
 
-- Display the version:
+- EN (no matching Chinese example): Display the version:
 
 `ispell -v`

@@ -1,18 +1,22 @@
 # backlight_control
 
-## English
+## English introduction
 
 > Control a linux machine's backlight using percentage values.
 > More information: <https://github.com/Hendrikto/backlight_control>.
 
-- Increase/decrease the backlight by a specific percent count:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Increase/decrease the backlight by a specific percent count:
 
 `backlight_control {{+|-}}{{5}}`
 
-- Set the backlight strength to a specific percent count:
+- EN (no matching Chinese example): Set the backlight strength to a specific percent count:
 
 `backlight_control {{90}}`
 
-- Print the help:
+- EN (no matching Chinese example): Print the help:
 
 `backlight_control`

@@ -1,30 +1,34 @@
 # hg commit
 
-## English
+## English introduction
 
 > Commit all staged or specified files to the repository.
 > More information: <https://www.mercurial-scm.org/doc/hg.1.html#commit>.
 
-- Commit staged files to the repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Commit staged files to the repository:
 
 `hg commit`
 
-- Commit a specific file or directory:
+- EN (no matching Chinese example): Commit a specific file or directory:
 
 `hg commit {{path/to/file_or_directory}}`
 
-- Commit with a specific message:
+- EN (no matching Chinese example): Commit with a specific message:
 
 `hg commit --message {{message}}`
 
-- Commit all files matching a specified pattern:
+- EN (no matching Chinese example): Commit all files matching a specified pattern:
 
 `hg commit --include {{pattern}}`
 
-- Commit all files, excluding those that match a specified pattern:
+- EN (no matching Chinese example): Commit all files, excluding those that match a specified pattern:
 
 `hg commit --exclude {{pattern}}`
 
-- Commit using the interactive mode:
+- EN (no matching Chinese example): Commit using the interactive mode:
 
 `hg commit --interactive`

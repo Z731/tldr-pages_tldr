@@ -1,27 +1,31 @@
 # br
 
-## English
+## English introduction
 
 > Navigate directory trees interactively.
 > See also: `broot`.
 > More information: <https://github.com/Canop/broot>.
 
-- Start and navigate the current directory tree interactively:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start and navigate the current directory tree interactively:
 
 `br`
 
-- Start displaying the size of files and directories:
+- EN (no matching Chinese example): Start displaying the size of files and directories:
 
 `br --sizes`
 
-- Start displaying permissions:
+- EN (no matching Chinese example): Start displaying permissions:
 
 `br --permissions`
 
-- Start displaying directories only:
+- EN (no matching Chinese example): Start displaying directories only:
 
 `br --only-folders`
 
-- Start displaying hidden files and directories:
+- EN (no matching Chinese example): Start displaying hidden files and directories:
 
 `br --hidden`

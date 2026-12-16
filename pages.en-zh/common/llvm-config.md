@@ -1,19 +1,23 @@
 # llvm-config
 
-## English
+## English introduction
 
 > Get various configuration information needed to compile programs which use LLVM.
 > Typically called from build systems, like in Makefiles or configure scripts.
 > More information: <https://llvm.org/docs/CommandGuide/llvm-config.html>.
 
-- Compile and link an LLVM based program:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compile and link an LLVM based program:
 
 `clang++ $(llvm-config --cxxflags --ldflags --libs) --output {{path/to/output_executable}} {{path/to/source.cc}}`
 
-- Print the `PREFIX` of your LLVM installation:
+- EN (no matching Chinese example): Print the `PREFIX` of your LLVM installation:
 
 `llvm-config --prefix`
 
-- Print all targets supported by your LLVM build:
+- EN (no matching Chinese example): Print all targets supported by your LLVM build:
 
 `llvm-config --targets-built`

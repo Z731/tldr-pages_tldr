@@ -1,11 +1,15 @@
 # applecamerad
 
-## English
+## English introduction
 
 > Camera manager.
 > It should not be invoked manually.
 > More information: <https://www.theiphonewiki.com/wiki/Services>.
 
-- Start the daemon:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the daemon:
 
 `applecamerad`

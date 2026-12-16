@@ -1,18 +1,22 @@
 # robo
 
-## English
+## English introduction
 
 > PHP task runner.
 > More information: <https://robo.li/>.
 
-- List available commands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List available commands:
 
 `robo list`
 
-- Run a specific command:
+- EN (no matching Chinese example): Run a specific command:
 
 `robo {{foo}}`
 
-- Simulate running a specific command:
+- EN (no matching Chinese example): Simulate running a specific command:
 
 `robo --simulate {{foo}}`

@@ -1,22 +1,26 @@
 # decaffeinate
 
-## English
+## English introduction
 
 > Move your CoffeeScript source to modern JavaScript.
 > More information: <https://decaffeinate-project.org>.
 
-- Convert a CoffeeScript file to JavaScript:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Convert a CoffeeScript file to JavaScript:
 
 `decaffeinate {{path/to/file.coffee}}`
 
-- Convert a CoffeeScript v2 file to JavaScript:
+- EN (no matching Chinese example): Convert a CoffeeScript v2 file to JavaScript:
 
 `decaffeinate --use-cs2 {{path/to/file.coffee}}`
 
-- Convert require and `module.exports` to import and export:
+- EN (no matching Chinese example): Convert require and `module.exports` to import and export:
 
 `decaffeinate --use-js-modules {{path/to/file.coffee}}`
 
-- Convert a CoffeeScript, allowing named exports:
+- EN (no matching Chinese example): Convert a CoffeeScript, allowing named exports:
 
 `decaffeinate --loose-js-modules {{path/to/file.coffee}}`

@@ -1,23 +1,27 @@
 # nmcli device
 
-## English
+## English introduction
 
 > Hardware device management with NetworkManager.
 > This subcommand can also be called with `nmcli d`.
 > More information: <https://networkmanager.dev/docs/api/latest/nmcli.html>.
 
-- Print the statuses of all network interfaces:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print the statuses of all network interfaces:
 
 `nmcli device status`
 
-- Print the available Wi-Fi access points:
+- EN (no matching Chinese example): Print the available Wi-Fi access points:
 
 `nmcli device wifi`
 
-- Connect to the Wi-Fi network with a specified name and password:
+- EN (no matching Chinese example): Connect to the Wi-Fi network with a specified name and password:
 
 `nmcli device wifi connect {{ssid}} password {{password}}`
 
-- Print password and QR code for the current Wi-Fi network:
+- EN (no matching Chinese example): Print password and QR code for the current Wi-Fi network:
 
 `nmcli device wifi show-password`

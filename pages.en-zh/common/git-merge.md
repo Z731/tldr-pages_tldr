@@ -1,22 +1,26 @@
 # git merge
 
-## English
+## English introduction
 
 > Merge branches.
 > More information: <https://git-scm.com/docs/git-merge>.
 
-- Merge a branch into your current branch:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Merge a branch into your current branch:
 
 `git merge {{branch_name}}`
 
-- Edit the merge message:
+- EN (no matching Chinese example): Edit the merge message:
 
 `git merge -e {{branch_name}}`
 
-- Merge a branch and create a merge commit:
+- EN (no matching Chinese example): Merge a branch and create a merge commit:
 
 `git merge --no-ff {{branch_name}}`
 
-- Abort a merge in case of conflicts:
+- EN (no matching Chinese example): Abort a merge in case of conflicts:
 
 `git merge --abort`

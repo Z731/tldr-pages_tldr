@@ -1,18 +1,22 @@
 # lzop
 
-## English
+## English introduction
 
 > Compress or decompress files with LZO compression.
 > More information: <https://www.lzop.org/>.
 
-- Compress a file into a new file with the `.lzo` suffix:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compress a file into a new file with the `.lzo` suffix:
 
 `lzop {{path/to/file}}`
 
-- Decompress a file:
+- EN (no matching Chinese example): Decompress a file:
 
 `lzop -d {{path/to/file}}.lzo`
 
-- Compress a file, while specifying the compression level. 0 = Worst, 9 = Best (Default level is 3):
+- EN (no matching Chinese example): Compress a file, while specifying the compression level. 0 = Worst, 9 = Best (Default level is 3):
 
 `lzop -{{level}} {{path/to/file}}`

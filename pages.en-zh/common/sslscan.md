@@ -1,18 +1,22 @@
 # sslscan
 
-## English
+## English introduction
 
 > Check SSL/TLS protocols and ciphers supported by a server.
 > More information: <https://github.com/rbsec/sslscan>.
 
-- Test a server on port 443:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Test a server on port 443:
 
 `sslscan {{example.com}}`
 
-- Test a specified port:
+- EN (no matching Chinese example): Test a specified port:
 
 `sslscan {{example.com}}:{{465}}`
 
-- Show certificate information:
+- EN (no matching Chinese example): Show certificate information:
 
 `testssl --show-certificate {{example.com}}`

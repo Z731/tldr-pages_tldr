@@ -1,38 +1,42 @@
 # jhipster
 
-## English
+## English introduction
 
 > Web application generator using either monolithic or microservices architecture.
 > More information: <https://www.jhipster.tech/>.
 
-- Generate a simple full-stack project (monolithic or microservices):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a simple full-stack project (monolithic or microservices):
 
 `jhipster`
 
-- Generate a simple frontend project:
+- EN (no matching Chinese example): Generate a simple frontend project:
 
 `jhipster --skip-server`
 
-- Generate a simple backend project:
+- EN (no matching Chinese example): Generate a simple backend project:
 
 `jhipster --skip-client`
 
-- Apply latest JHipster updates to the project:
+- EN (no matching Chinese example): Apply latest JHipster updates to the project:
 
 `jhipster upgrade`
 
-- Add a new entity to a generated project:
+- EN (no matching Chinese example): Add a new entity to a generated project:
 
 `jhipster entity {{entity_name}}`
 
-- Import a JDL file to configure your application (see: https://start.jhipster.tech/jdl-studio/):
+- EN (no matching Chinese example): Import a JDL file to configure your application (see: https://start.jhipster.tech/jdl-studio/):
 
 `jhipster import-jdl {{first_file.jh second_file.jh ... n_file.jh}}`
 
-- Generate a CI/CD pipeline for your application:
+- EN (no matching Chinese example): Generate a CI/CD pipeline for your application:
 
 `jhipster ci-cd`
 
-- Generate a Kubernetes configuration for your application:
+- EN (no matching Chinese example): Generate a Kubernetes configuration for your application:
 
 `jhipster kubernetes`

@@ -1,30 +1,34 @@
 # topgrade
 
-## English
+## English introduction
 
 > Update all applications on the system.
 > More information: <https://github.com/r-darwish/topgrade>.
 
-- Run updates:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run updates:
 
 `topgrade`
 
-- Say yes to all updates:
+- EN (no matching Chinese example): Say yes to all updates:
 
 `topgrade -y`
 
-- Cleanup temporary/old files:
+- EN (no matching Chinese example): Cleanup temporary/old files:
 
 `topgrade -c`
 
-- Disable a certain update operation:
+- EN (no matching Chinese example): Disable a certain update operation:
 
 `topgrade --disable {{operation}}`
 
-- Only perform a certain update operation:
+- EN (no matching Chinese example): Only perform a certain update operation:
 
 `topgrade --only {{operation}}`
 
-- Edit the config file with default editor:
+- EN (no matching Chinese example): Edit the config file with default editor:
 
 `topgrade --edit-config`

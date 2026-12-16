@@ -1,34 +1,38 @@
 # prt-get
 
-## English
+## English introduction
 
 > The CRUX package manager.
 > More information: <https://crux.nu/doc/prt-get%20-%20User%20Manual.html>.
 
-- Install a package:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a package:
 
 `prt-get install {{package_name}}`
 
-- Install a package with dependency handling:
+- EN (no matching Chinese example): Install a package with dependency handling:
 
 `prt-get depinst {{package_name}}`
 
-- Update a package manually:
+- EN (no matching Chinese example): Update a package manually:
 
 `prt-get upgrade {{package_name}}`
 
-- Remove a package:
+- EN (no matching Chinese example): Remove a package:
 
 `prt-get remove {{package_name}}`
 
-- Upgrade the system from the local ports tree:
+- EN (no matching Chinese example): Upgrade the system from the local ports tree:
 
 `prt-get sysup`
 
-- Search the ports tree:
+- EN (no matching Chinese example): Search the ports tree:
 
 `prt-get search {{package_name}}`
 
-- Search for a file in a package:
+- EN (no matching Chinese example): Search for a file in a package:
 
 `prt-get fsearch {{file}}`

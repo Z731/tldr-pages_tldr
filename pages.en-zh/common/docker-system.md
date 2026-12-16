@@ -1,38 +1,42 @@
 # docker system
 
-## English
+## English introduction
 
 > Manage Docker data and display system-wide information.
 > More information: <https://docs.docker.com/engine/reference/commandline/system/>.
 
-- Show help:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show help:
 
 `docker system`
 
-- Show docker disk usage:
+- EN (no matching Chinese example): Show docker disk usage:
 
 `docker system df`
 
-- Show detailed information on disk usage:
+- EN (no matching Chinese example): Show detailed information on disk usage:
 
 `docker system df --verbose`
 
-- Remove unused data:
+- EN (no matching Chinese example): Remove unused data:
 
 `docker system prune`
 
-- Remove unused data created more than a specified amount of time in the past:
+- EN (no matching Chinese example): Remove unused data created more than a specified amount of time in the past:
 
 `docker system prune --filter="until={{hours}}h{{minutes}}m"`
 
-- Display real-time events from the Docker daemon:
+- EN (no matching Chinese example): Display real-time events from the Docker daemon:
 
 `docker system events`
 
-- Display real-time events from containers streamed as valid JSON Lines:
+- EN (no matching Chinese example): Display real-time events from containers streamed as valid JSON Lines:
 
 `docker system events --filter 'type=container' --format '{{json .}}'`
 
-- Display system-wide information:
+- EN (no matching Chinese example): Display system-wide information:
 
 `docker system info`

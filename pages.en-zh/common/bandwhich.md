@@ -1,26 +1,30 @@
 # bandwhich
 
-## English
+## English introduction
 
 > Display the current network utilization by process, connection or remote IP/hostname.
 > More information: <https://github.com/imsnif/bandwhich>.
 
-- Show the remote addresses table only:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the remote addresses table only:
 
 `bandwhich --addresses`
 
-- Show DNS queries:
+- EN (no matching Chinese example): Show DNS queries:
 
 `bandwhich --show-dns`
 
-- Show total (cumulative) usage:
+- EN (no matching Chinese example): Show total (cumulative) usage:
 
 `bandwhich --total-utilization`
 
-- Show the network utilization for a specific network interface:
+- EN (no matching Chinese example): Show the network utilization for a specific network interface:
 
 `bandwhich --interface {{eth0}}`
 
-- Show DNS queries with a given DNS server:
+- EN (no matching Chinese example): Show DNS queries with a given DNS server:
 
 `bandwhich --show-dns --dns-server {{dns_server_ip}}`

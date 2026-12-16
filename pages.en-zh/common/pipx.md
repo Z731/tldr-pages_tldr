@@ -1,30 +1,34 @@
 # pipx
 
-## English
+## English introduction
 
 > Install and run python applications in isolated environments.
 > More information: <https://github.com/pypa/pipx>.
 
-- Run an app in a temporary virtual environment:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run an app in a temporary virtual environment:
 
 `pipx run {{pycowsay}} {{moo}}`
 
-- Install a package in a virtual environment and add entry points to path:
+- EN (no matching Chinese example): Install a package in a virtual environment and add entry points to path:
 
 `pipx install {{package}}`
 
-- List installed packages:
+- EN (no matching Chinese example): List installed packages:
 
 `pipx list`
 
-- Run an app in a temporary virtual environment with a package name different from the executable:
+- EN (no matching Chinese example): Run an app in a temporary virtual environment with a package name different from the executable:
 
 `pipx run --spec {{httpx-cli}} {{httpx}} {{https://www.github.com}}`
 
-- Inject dependencies into an existing virtual environment:
+- EN (no matching Chinese example): Inject dependencies into an existing virtual environment:
 
 `pipx inject {{package}} {{dependency1 dependency2 ...}}`
 
-- Install a package in a virtual environment with pip arguments:
+- EN (no matching Chinese example): Install a package in a virtual environment with pip arguments:
 
 `pipx install --pip-args='{{pip-args}}' {{package}}`

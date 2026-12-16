@@ -1,18 +1,22 @@
 # xman
 
-## English
+## English introduction
 
 > Manual page viewer for X Window System.
 > More information: <https://manned.org/xman>.
 
-- Start xman in three-button window:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start xman in three-button window:
 
 `xman`
 
-- Open the manual page output stored in a given file:
+- EN (no matching Chinese example): Open the manual page output stored in a given file:
 
 `xman -helpfile {{filename}}`
 
-- Show both manual page and directory:
+- EN (no matching Chinese example): Show both manual page and directory:
 
 `xman -bothshown`

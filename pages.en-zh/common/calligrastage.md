@@ -1,19 +1,23 @@
 # calligrastage
 
-## English
+## English introduction
 
 > Calligra's presentation application.
 > See also: `calligraflow`, `calligrawords`, `calligrasheets`.
 > More information: <https://manned.org/calligrastage>.
 
-- Launch the presentation application:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the presentation application:
 
 `calligrastage`
 
-- Open a specific presentation:
+- EN (no matching Chinese example): Open a specific presentation:
 
 `calligrastage {{path/to/presentation}}`
 
-- Display help or version:
+- EN (no matching Chinese example): Display help or version:
 
 `calligrastage --{{help|version}}`

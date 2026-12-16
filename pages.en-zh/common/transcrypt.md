@@ -1,26 +1,30 @@
 # transcrypt
 
-## English
+## English introduction
 
 > Transparently encrypt files within a Git repository.
 > More information: <https://github.com/elasticdog/transcrypt>.
 
-- Initialize an unconfigured repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize an unconfigured repository:
 
 `transcrypt`
 
-- List the currently encrypted files:
+- EN (no matching Chinese example): List the currently encrypted files:
 
 `git ls-crypt`
 
-- Display the credentials of a configured repository:
+- EN (no matching Chinese example): Display the credentials of a configured repository:
 
 `transcrypt --display`
 
-- Initialize and decrypt a fresh clone of a configured repository:
+- EN (no matching Chinese example): Initialize and decrypt a fresh clone of a configured repository:
 
 `transcrypt --cipher={{cipher}}`
 
-- Rekey to change the encryption cipher or password:
+- EN (no matching Chinese example): Rekey to change the encryption cipher or password:
 
 `transcrypt --rekey`

@@ -1,27 +1,31 @@
 # eix
 
-## English
+## English introduction
 
 > Utilities for searching local Gentoo packages.
 > Update local package cache using `eix-update`.
 > More information: <https://wiki.gentoo.org/wiki/Eix>.
 
-- Search for a package:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search for a package:
 
 `eix {{package_name}}`
 
-- Search for installed packages:
+- EN (no matching Chinese example): Search for installed packages:
 
 `eix --installed {{package_name}}`
 
-- Search in package descriptions:
+- EN (no matching Chinese example): Search in package descriptions:
 
 `eix --description "{{description}}"`
 
-- Search by package license:
+- EN (no matching Chinese example): Search by package license:
 
 `eix --license {{license}}`
 
-- Exclude results from search:
+- EN (no matching Chinese example): Exclude results from search:
 
 `eix --not --license {{license}}`

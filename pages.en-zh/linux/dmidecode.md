@@ -1,31 +1,35 @@
 # dmidecode
 
-## English
+## English introduction
 
 > Display the DMI (alternatively known as SMBIOS) table contents in a human-readable format.
 > Requires root privileges.
 > More information: <https://manned.org/dmidecode>.
 
-- Show all DMI table contents:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show all DMI table contents:
 
 `sudo dmidecode`
 
-- Show the BIOS version:
+- EN (no matching Chinese example): Show the BIOS version:
 
 `sudo dmidecode -s bios-version`
 
-- Show the system's serial number:
+- EN (no matching Chinese example): Show the system's serial number:
 
 `sudo dmidecode -s system-serial-number`
 
-- Show BIOS information:
+- EN (no matching Chinese example): Show BIOS information:
 
 `sudo dmidecode -t bios`
 
-- Show CPU information:
+- EN (no matching Chinese example): Show CPU information:
 
 `sudo dmidecode -t processor`
 
-- Show memory information:
+- EN (no matching Chinese example): Show memory information:
 
 `sudo dmidecode -t memory`

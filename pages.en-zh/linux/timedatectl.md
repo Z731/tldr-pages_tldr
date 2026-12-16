@@ -1,30 +1,34 @@
 # timedatectl
 
-## English
+## English introduction
 
 > Control the system time and date.
 > More information: <https://manned.org/timedatectl>.
 
-- Check the current system clock time:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check the current system clock time:
 
 `timedatectl`
 
-- Set the local time of the system clock directly:
+- EN (no matching Chinese example): Set the local time of the system clock directly:
 
 `timedatectl set-time "{{yyyy-MM-dd hh:mm:ss}}"`
 
-- List available timezones:
+- EN (no matching Chinese example): List available timezones:
 
 `timedatectl list-timezones`
 
-- Set the system timezone:
+- EN (no matching Chinese example): Set the system timezone:
 
 `timedatectl set-timezone {{timezone}}`
 
-- Enable Network Time Protocol (NTP) synchronization:
+- EN (no matching Chinese example): Enable Network Time Protocol (NTP) synchronization:
 
 `timedatectl set-ntp on`
 
-- Change the hardware clock time standard to localtime:
+- EN (no matching Chinese example): Change the hardware clock time standard to localtime:
 
 `timedatectl set-local-rtc 1`

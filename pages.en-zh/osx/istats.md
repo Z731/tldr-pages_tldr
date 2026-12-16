@@ -1,43 +1,45 @@
 # istats
 
-## English
+## English introduction
 
 > CLI tool that shows statistics such as CPU temperature, fan speeds and battery status.
 > More information: <https://github.com/Chris911/iStats>.
 
-- Show all the stats:
-
-`istats`
-
-- Show all CPU stats:
-
-`istats cpu`
-
-- Show all fan stats:
-
-`istats fan`
-
-- Scan and print temperatures:
-
-`istats scan`
-
-## 中文
+## 中文介绍
 
 > 一个显示 CPU 温度、风扇速度和电池状态等统计数据的命令行工具。
 > 更多信息：<https://github.com/Chris911/iStats>.
 
-- 显示所有的统计数据：
+## Command examples
+
+- EN: Show all the stats:
 
 `istats`
 
-- 显示所有 CPU 的统计数据：
+- 中文：显示所有的统计数据：
+
+`istats`
+
+- EN: Show all CPU stats:
 
 `istats cpu`
 
-- 显示所有风扇的统计数据：
+- 中文：显示所有 CPU 的统计数据：
+
+`istats cpu`
+
+- EN: Show all fan stats:
 
 `istats fan`
 
-- 扫描和打印温度：
+- 中文：显示所有风扇的统计数据：
+
+`istats fan`
+
+- EN: Scan and print temperatures:
+
+`istats scan`
+
+- 中文：扫描和打印温度：
 
 `istats scan`

@@ -1,23 +1,27 @@
 # puppet
 
-## English
+## English introduction
 
 > Help to manage and automate the configuration of servers.
 > Some subcommands such as `puppet agent` have their own usage documentation.
 > More information: <https://puppet.com/>.
 
-- Execute a Puppet subcommand:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Execute a Puppet subcommand:
 
 `puppet {{subcommand}}`
 
-- Check the Puppet version:
+- EN (no matching Chinese example): Check the Puppet version:
 
 `puppet --version`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `puppet --help`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `puppet help {{subcommand}}`

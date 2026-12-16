@@ -1,26 +1,30 @@
 # docker secret
 
-## English
+## English introduction
 
 > Manage Docker swarm secrets.
 > More information: <https://docs.docker.com/engine/reference/commandline/secret/>.
 
-- Create a new secret from `stdin`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new secret from `stdin`:
 
 `{{command}} | docker secret create {{secret_name}} -`
 
-- Create a new secret from a file:
+- EN (no matching Chinese example): Create a new secret from a file:
 
 `docker secret create {{secret_name}} {{path/to/file}}`
 
-- List all secrets:
+- EN (no matching Chinese example): List all secrets:
 
 `docker secret ls`
 
-- Display detailed information on one or multiple secrets in a human friendly format:
+- EN (no matching Chinese example): Display detailed information on one or multiple secrets in a human friendly format:
 
 `docker secret inspect --pretty {{secret_name1 secret_name2 ...}}`
 
-- Remove one or more secrets:
+- EN (no matching Chinese example): Remove one or more secrets:
 
 `docker secret rm {{secret_name1 secret_name2 ...}}`

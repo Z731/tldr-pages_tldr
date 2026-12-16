@@ -1,38 +1,42 @@
 # vercel
 
-## English
+## English introduction
 
 > Deploy and manage your Vercel deployments.
 > More information: <https://vercel.com/docs/cli>.
 
-- Deploy the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Deploy the current directory:
 
 `vercel`
 
-- Deploy the current directory to production:
+- EN (no matching Chinese example): Deploy the current directory to production:
 
 `vercel --prod`
 
-- Deploy a directory:
+- EN (no matching Chinese example): Deploy a directory:
 
 `vercel {{path/to/project}}`
 
-- Initialize an example project:
+- EN (no matching Chinese example): Initialize an example project:
 
 `vercel init`
 
-- Deploy with Environment Variables:
+- EN (no matching Chinese example): Deploy with Environment Variables:
 
 `vercel --env {{ENV}}={{var}}`
 
-- Build with Environment Variables:
+- EN (no matching Chinese example): Build with Environment Variables:
 
 `vercel --build-env {{ENV}}={{var}}`
 
-- Set default regions to enable the deployment on:
+- EN (no matching Chinese example): Set default regions to enable the deployment on:
 
 `vercel --regions {{region_id}}`
 
-- Remove a deployment:
+- EN (no matching Chinese example): Remove a deployment:
 
 `vercel remove {{project_name}}`

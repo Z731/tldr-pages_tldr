@@ -1,30 +1,34 @@
 # timeshift
 
-## English
+## English introduction
 
 > System restore utility.
 > More information: <https://github.com/teejee2008/timeshift>.
 
-- List snapshots:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List snapshots:
 
 `sudo timeshift --list`
 
-- Create a new snapshot (if scheduled):
+- EN (no matching Chinese example): Create a new snapshot (if scheduled):
 
 `sudo timeshift --check`
 
-- Create a new snapshot (even if not scheduled):
+- EN (no matching Chinese example): Create a new snapshot (even if not scheduled):
 
 `sudo timeshift --create`
 
-- Restore a snapshot (selecting which snapshot to restore interactively):
+- EN (no matching Chinese example): Restore a snapshot (selecting which snapshot to restore interactively):
 
 `sudo timeshift --restore`
 
-- Restore a specific snapshot:
+- EN (no matching Chinese example): Restore a specific snapshot:
 
 `sudo timeshift --restore --snapshot '{{snapshot}}'`
 
-- Delete a specific snapshot:
+- EN (no matching Chinese example): Delete a specific snapshot:
 
 `sudo timeshift --delete --snapshot '{{snapshot}}'`

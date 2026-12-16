@@ -1,22 +1,26 @@
 # script
 
-## English
+## English introduction
 
 > Record all terminal output to file.
 > More information: <https://manned.org/script>.
 
-- Record a new session to a file named `typescript` in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Record a new session to a file named `typescript` in the current directory:
 
 `script`
 
-- Record a new session to a custom filepath:
+- EN (no matching Chinese example): Record a new session to a custom filepath:
 
 `script {{path/to/session.out}}`
 
-- Record a new session, appending to an existing file:
+- EN (no matching Chinese example): Record a new session, appending to an existing file:
 
 `script -a {{path/to/session.out}}`
 
-- Record timing information (data is outputted to the standard error):
+- EN (no matching Chinese example): Record timing information (data is outputted to the standard error):
 
 `script -t 2> {{path/to/timingfile}}`

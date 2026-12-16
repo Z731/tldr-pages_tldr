@@ -1,14 +1,18 @@
 # pueue status
 
-## English
+## English introduction
 
 > Display the current status of all tasks.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Show the status of all tasks:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the status of all tasks:
 
 `pueue status`
 
-- Show the status of a specific group:
+- EN (no matching Chinese example): Show the status of a specific group:
 
 `pueue status --group {{group_name}}`

@@ -1,31 +1,35 @@
 # gcov
 
-## English
+## English introduction
 
 > Code coverage analysis and profiling tool that discovers untested parts of a program.
 > Also displays a copy of source code annotated with execution frequencies of code segments.
 > More information: <https://gcc.gnu.org/onlinedocs/gcc/Invoking-Gcov.html>.
 
-- Generate a coverage report named `file.cpp.gcov`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a coverage report named `file.cpp.gcov`:
 
 `gcov {{path/to/file.cpp}}`
 
-- Write individual execution counts for every basic block:
+- EN (no matching Chinese example): Write individual execution counts for every basic block:
 
 `gcov --all-blocks {{path/to/file.cpp}}`
 
-- Write branch frequencies to the output file and print summary information to `stdout` as a percentage:
+- EN (no matching Chinese example): Write branch frequencies to the output file and print summary information to `stdout` as a percentage:
 
 `gcov --branch-probabilities {{path/to/file.cpp}}`
 
-- Write branch frequencies as the number of branches taken, rather than the percentage:
+- EN (no matching Chinese example): Write branch frequencies as the number of branches taken, rather than the percentage:
 
 `gcov --branch-counts {{path/to/file.cpp}}`
 
-- Do not create a `gcov` output file:
+- EN (no matching Chinese example): Do not create a `gcov` output file:
 
 `gcov --no-output {{path/to/file.cpp}}`
 
-- Write file level as well as function level summaries:
+- EN (no matching Chinese example): Write file level as well as function level summaries:
 
 `gcov --function-summaries {{path/to/file.cpp}}`

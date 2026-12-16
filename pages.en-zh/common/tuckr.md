@@ -1,26 +1,30 @@
 # tuckr
 
-## English
+## English introduction
 
 > Dotfile manager written in Rust.
 > More information: <https://github.com/RaphGL/Tuckr>.
 
-- Check dotfile status:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check dotfile status:
 
 `tuckr status`
 
-- Add all dotfiles to system:
+- EN (no matching Chinese example): Add all dotfiles to system:
 
 `tuckr add \*`
 
-- Add all dotfiles except specified programs:
+- EN (no matching Chinese example): Add all dotfiles except specified programs:
 
 `tuckr add \* -e {{program1}},{{program2}}`
 
-- Remove all dotfiles from the system:
+- EN (no matching Chinese example): Remove all dotfiles from the system:
 
 `tuckr rm \*`
 
-- Add a program dotfile and run its setup script:
+- EN (no matching Chinese example): Add a program dotfile and run its setup script:
 
 `tuckr set {{program}}`

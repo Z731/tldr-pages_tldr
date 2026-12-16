@@ -1,26 +1,30 @@
 # nsnake
 
-## English
+## English introduction
 
 > Snake game in the terminal.
 > More information: <https://github.com/alexdantas/nsnake/>.
 
-- Start a snake game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a snake game:
 
 `nsnake`
 
-- Navigate the snake:
+- EN (no matching Chinese example): Navigate the snake:
 
 `{{Up|Down|Left|Right}} arrow key`
 
-- Pause/unpause the game:
+- EN (no matching Chinese example): Pause/unpause the game:
 
 `p`
 
-- Quit the game:
+- EN (no matching Chinese example): Quit the game:
 
 `q`
 
-- Show help during the game:
+- EN (no matching Chinese example): Show help during the game:
 
 `h`

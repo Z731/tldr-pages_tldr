@@ -1,31 +1,35 @@
 # xml
 
-## English
+## English introduction
 
 > XMLStarlet Toolkit: Query, edit, check, convert and transform XML documents.
 > This command also has documentation about its subcommands, e.g. `xml validate`.
 > More information: <https://xmlstar.sourceforge.net/docs.php>.
 
-- Display general help, including the list of subcommands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display general help, including the list of subcommands:
 
 `xml --help`
 
-- Execute a subcommand with input from a file or URI, printing to `stdout`:
+- EN (no matching Chinese example): Execute a subcommand with input from a file or URI, printing to `stdout`:
 
 `xml {{subcommand}} {{options}} {{path/to/input.xml|URI}}`
 
-- Execute a subcommand using `stdin` and `stdout`:
+- EN (no matching Chinese example): Execute a subcommand using `stdin` and `stdout`:
 
 `xml {{subcommand}} {{options}}`
 
-- Execute a subcommand with input from a file or URI and output to a file:
+- EN (no matching Chinese example): Execute a subcommand with input from a file or URI and output to a file:
 
 `xml {{subcommand}} {{options}} {{path/to/input.xml|URI}} > {{path/to/output}}`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `xml {{subcommand}} --help`
 
-- Display the version of the XMLStarlet Toolkit:
+- EN (no matching Chinese example): Display the version of the XMLStarlet Toolkit:
 
 `xml --version`

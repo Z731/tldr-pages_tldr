@@ -1,38 +1,42 @@
 # git lfs
 
-## English
+## English introduction
 
 > Work with large files in Git repositories.
 > More information: <https://git-lfs.github.com>.
 
-- Initialize Git LFS:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize Git LFS:
 
 `git lfs install`
 
-- Track files that match a glob:
+- EN (no matching Chinese example): Track files that match a glob:
 
 `git lfs track '{{*.bin}}'`
 
-- Change the Git LFS endpoint URL (useful if the LFS server is separate from the Git server):
+- EN (no matching Chinese example): Change the Git LFS endpoint URL (useful if the LFS server is separate from the Git server):
 
 `git config -f .lfsconfig lfs.url {{lfs_endpoint_url}}`
 
-- List tracked patterns:
+- EN (no matching Chinese example): List tracked patterns:
 
 `git lfs track`
 
-- List tracked files that have been committed:
+- EN (no matching Chinese example): List tracked files that have been committed:
 
 `git lfs ls-files`
 
-- Push all Git LFS objects to the remote server (useful if errors are encountered):
+- EN (no matching Chinese example): Push all Git LFS objects to the remote server (useful if errors are encountered):
 
 `git lfs push --all {{remote_name}} {{branch_name}}`
 
-- Fetch all Git LFS objects:
+- EN (no matching Chinese example): Fetch all Git LFS objects:
 
 `git lfs fetch`
 
-- Checkout all Git LFS objects:
+- EN (no matching Chinese example): Checkout all Git LFS objects:
 
 `git lfs checkout`

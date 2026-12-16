@@ -1,19 +1,23 @@
 # fossil rm
 
-## English
+## English introduction
 
 > Remove files or directories from Fossil version control.
 > See also `fossil forget`.
 > More information: <https://fossil-scm.org/home/help/rm>.
 
-- Remove a file or directory from Fossil version control:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Remove a file or directory from Fossil version control:
 
 `fossil rm {{path/to/file_or_directory}}`
 
-- Remove a file or directory from Fossil version control, and also delete it from the disk:
+- EN (no matching Chinese example): Remove a file or directory from Fossil version control, and also delete it from the disk:
 
 `fossil rm --hard {{path/to/file_or_directory}}`
 
-- Re-add all previously removed and uncommitted files to Fossil version control:
+- EN (no matching Chinese example): Re-add all previously removed and uncommitted files to Fossil version control:
 
 `fossil rm --reset`

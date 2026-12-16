@@ -1,31 +1,35 @@
 # nimble
 
-## English
+## English introduction
 
 > Package manager for the Nim programming language.
 > Manage Nim projects and their dependencies.
 > More information: <https://github.com/nim-lang/nimble>.
 
-- Search for packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search for packages:
 
 `nimble search {{search_string}}`
 
-- Install a package:
+- EN (no matching Chinese example): Install a package:
 
 `nimble install {{package_name}}`
 
-- List installed packages:
+- EN (no matching Chinese example): List installed packages:
 
 `nimble list -i`
 
-- Create a new Nimble package in the current directory:
+- EN (no matching Chinese example): Create a new Nimble package in the current directory:
 
 `nimble init`
 
-- Build a Nimble package:
+- EN (no matching Chinese example): Build a Nimble package:
 
 `nimble build`
 
-- Install a Nimble package:
+- EN (no matching Chinese example): Install a Nimble package:
 
 `nimble install`

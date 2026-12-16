@@ -1,26 +1,30 @@
 # ruby
 
-## English
+## English introduction
 
 > Ruby programming language interpreter.
 > More information: <https://www.ruby-lang.org>.
 
-- Start a REPL (interactive shell):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a REPL (interactive shell):
 
 `irb`
 
-- Execute a Ruby script:
+- EN (no matching Chinese example): Execute a Ruby script:
 
 `ruby {{script.rb}}`
 
-- Execute a single Ruby command in the command-line:
+- EN (no matching Chinese example): Execute a single Ruby command in the command-line:
 
 `ruby -e {{command}}`
 
-- Check for syntax errors on a given Ruby script:
+- EN (no matching Chinese example): Check for syntax errors on a given Ruby script:
 
 `ruby -c {{script.rb}}`
 
-- Show the version of Ruby you are using:
+- EN (no matching Chinese example): Show the version of Ruby you are using:
 
 `ruby -v`

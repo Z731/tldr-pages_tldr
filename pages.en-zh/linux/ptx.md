@@ -1,26 +1,30 @@
 # ptx
 
-## English
+## English introduction
 
 > Generate a permuted index of words from one or more text files.
 > More information: <https://www.gnu.org/software/coreutils/ptx>.
 
-- Generate a permuted index where the first field of each line is an index reference:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a permuted index where the first field of each line is an index reference:
 
 `ptx --references {{path/to/file}}`
 
-- Generate a permuted index with automatically generated index references:
+- EN (no matching Chinese example): Generate a permuted index with automatically generated index references:
 
 `ptx --auto-reference {{path/to/file}}`
 
-- Generate a permuted index with a fixed width:
+- EN (no matching Chinese example): Generate a permuted index with a fixed width:
 
 `ptx --width={{width_in_columns}} {{path/to/file}}`
 
-- Generate a permuted index with a list of filtered words:
+- EN (no matching Chinese example): Generate a permuted index with a list of filtered words:
 
 `ptx --only-file={{path/to/filter}} {{path/to/file}}`
 
-- Generate a permuted index with SYSV-style behaviors:
+- EN (no matching Chinese example): Generate a permuted index with SYSV-style behaviors:
 
 `ptx --traditional {{path/to/file}}`

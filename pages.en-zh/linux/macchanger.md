@@ -1,22 +1,26 @@
 # macchanger
 
-## English
+## English introduction
 
 > Command-line utility for manipulating network interface MAC addresses.
 > More information: <https://manned.org/macchanger>.
 
-- View the current and permanent MAC addresses of a interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View the current and permanent MAC addresses of a interface:
 
 `macchanger --show {{interface}}`
 
-- Set interface to a random MAC:
+- EN (no matching Chinese example): Set interface to a random MAC:
 
 `macchanger --random {{interface}}`
 
-- Set interface to a specific MAC:
+- EN (no matching Chinese example): Set interface to a specific MAC:
 
 `macchanger --mac {{XX:XX:XX:XX:XX:XX}} {{interface}}`
 
-- Reset interface to its permanent hardware MAC:
+- EN (no matching Chinese example): Reset interface to its permanent hardware MAC:
 
 `macchanger --permanent {{interface}}`

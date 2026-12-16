@@ -1,14 +1,18 @@
 # gnucash-cli
 
-## English
+## English introduction
 
 > A command-line version of GnuCash.
 > More information: <https://gnucash.org>.
 
-- Get quotes for currencies and stocks specified in a file and print them:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Get quotes for currencies and stocks specified in a file and print them:
 
 `gnucash-cli --quotes get {{path/to/file.gnucash}}`
 
-- Generate a financial report of a specific type, specified by `--name`:
+- EN (no matching Chinese example): Generate a financial report of a specific type, specified by `--name`:
 
 `gnucash-cli --report run --name "{{Balance Sheet}}" {{path/to/file.gnucash}}`

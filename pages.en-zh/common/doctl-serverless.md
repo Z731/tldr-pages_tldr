@@ -1,22 +1,26 @@
 # doctl serverless
 
-## English
+## English introduction
 
 > Manage serverless functions.
 > More information: <https://docs.digitalocean.com/reference/doctl/reference/serverless/>.
 
-- Connect local serverless support to a functions namespace:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Connect local serverless support to a functions namespace:
 
 `doctl serverless connect`
 
-- Deploy a functions project to your functions namespace:
+- EN (no matching Chinese example): Deploy a functions project to your functions namespace:
 
 `doctl serverless deploy`
 
-- Obtain metadata of a functions project:
+- EN (no matching Chinese example): Obtain metadata of a functions project:
 
 `doctl serverless get-metadata`
 
-- Provide information about serverless support:
+- EN (no matching Chinese example): Provide information about serverless support:
 
 `doctl serverless status`

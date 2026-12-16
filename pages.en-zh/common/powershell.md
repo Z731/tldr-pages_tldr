@@ -1,39 +1,43 @@
 # powershell
 
-## English
+## English introduction
 
 > Command-line shell and scripting language designed especially for system administration.
 > See also: `pwsh`.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/powershell>.
 
-- Start an interactive shell session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive shell session:
 
 `powershell`
 
-- Start an interactive shell session without loading startup configs:
+- EN (no matching Chinese example): Start an interactive shell session without loading startup configs:
 
 `powershell -NoProfile`
 
-- Execute specific commands:
+- EN (no matching Chinese example): Execute specific commands:
 
 `powershell -Command "{{echo 'powershell is executed'}}"`
 
-- Execute a specific script:
+- EN (no matching Chinese example): Execute a specific script:
 
 `powershell -File {{path/to/script.ps1}}`
 
-- Start a session with a specific version of PowerShell:
+- EN (no matching Chinese example): Start a session with a specific version of PowerShell:
 
 `powershell -Version {{version}}`
 
-- Prevent a shell from exit after running startup commands:
+- EN (no matching Chinese example): Prevent a shell from exit after running startup commands:
 
 `powershell -NoExit`
 
-- Describe the format of data sent to PowerShell:
+- EN (no matching Chinese example): Describe the format of data sent to PowerShell:
 
 `powershell -InputFormat {{Text|XML}}`
 
-- Determine how an output from PowerShell is formatted:
+- EN (no matching Chinese example): Determine how an output from PowerShell is formatted:
 
 `powershell -OutputFormat {{Text|XML}}`

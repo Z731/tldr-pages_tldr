@@ -1,38 +1,42 @@
 # flutter
 
-## English
+## English introduction
 
 > Google's free, open source, and cross-platform mobile app SDK.
 > More information: <https://github.com/flutter/flutter/wiki/The-flutter-tool>.
 
-- Initialize a new Flutter project in a directory of the same name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new Flutter project in a directory of the same name:
 
 `flutter create {{project_name}}`
 
-- Check if all external tools are correctly installed:
+- EN (no matching Chinese example): Check if all external tools are correctly installed:
 
 `flutter doctor`
 
-- List or change Flutter channel:
+- EN (no matching Chinese example): List or change Flutter channel:
 
 `flutter channel {{stable|beta|dev|master}}`
 
-- Run Flutter on all started emulators and connected devices:
+- EN (no matching Chinese example): Run Flutter on all started emulators and connected devices:
 
 `flutter run -d all`
 
-- Download all packages specified in `pubspec.yaml`:
+- EN (no matching Chinese example): Download all packages specified in `pubspec.yaml`:
 
 `flutter pub get`
 
-- Run tests in a terminal from the root of the project:
+- EN (no matching Chinese example): Run tests in a terminal from the root of the project:
 
 `flutter test {{test/example_test.dart}}`
 
-- Build a release APK targeting most modern smartphones:
+- EN (no matching Chinese example): Build a release APK targeting most modern smartphones:
 
 `flutter build apk --target-platform {{android-arm}},{{android-arm64}}`
 
-- Display help about a specific command:
+- EN (no matching Chinese example): Display help about a specific command:
 
 `flutter help {{command}}`

@@ -1,18 +1,22 @@
 # xml pyx
 
-## English
+## English introduction
 
 > Convert an XML document to PYX (ESIS - ISO 8879) format.
 > More information: <https://xmlstar.sourceforge.net/docs.php>.
 
-- Convert an XML document to PYX format:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Convert an XML document to PYX format:
 
 `xml pyx {{path/to/input.xml|URI}} > {{path/to/output.pyx}}`
 
-- Convert an XML document from `stdin` to PYX format:
+- EN (no matching Chinese example): Convert an XML document from `stdin` to PYX format:
 
 `cat {{path/to/input.xml}} | xml pyx > {{path/to/output.pyx}}`
 
-- Display help for the `pyx` subcommand:
+- EN (no matching Chinese example): Display help for the `pyx` subcommand:
 
 `xml pyx --help`

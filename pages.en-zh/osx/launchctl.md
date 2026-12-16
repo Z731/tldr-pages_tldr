@@ -1,69 +1,71 @@
 # launchctl
 
-## English
+## English introduction
 
 > A command-line interface to Apple's `launchd` manager for launch daemons (system-wide services) and launch agents (per-user programs).
 > `launchd` loads XML-based `*.plist` files placed in the appropriate locations, and runs the corresponding commands according to their defined schedule.
 > More information: <https://manned.org/launchctl>.
 
-- Activate a user-specific agent to be loaded into `launchd` whenever the user logs in:
-
-`launchctl load ~/Library/LaunchAgents/{{my_script}}.plist`
-
-- Activate an agent which requires root privileges to run and/or should be loaded whenever any user logs in (note the absence of `~` in the path):
-
-`sudo launchctl load /Library/LaunchAgents/{{root_script}}.plist`
-
-- Activate a system-wide daemon to be loaded whenever the system boots up (even if no user logs in):
-
-`sudo launchctl load /Library/LaunchDaemons/{{system_daemon}}.plist`
-
-- Show all loaded agents/daemons, with the PID if the process they specify is currently running, and the exit code returned the last time they ran:
-
-`launchctl list`
-
-- Unload a currently loaded agent, e.g. to make changes (note: the plist file is automatically loaded into `launchd` after a reboot and/or logging in):
-
-`launchctl unload ~/Library/LaunchAgents/{{my_script}}.plist`
-
-- Manually run a known (loaded) agent/daemon, even if it is not the right time (note: this command uses the agent's label, rather than the filename):
-
-`launchctl start {{my_script}}`
-
-- Manually kill the process associated with a known agent/daemon, if it is running:
-
-`launchctl stop {{my_script}}`
-
-## 中文
+## 中文介绍
 
 > 用于启动守护程序（系统范围的服务）和启动代理程序（每个用户程序）的命令行界面，该界面指向苹果的`launchd` 管理工具。
 > `launchd`加载放置在适当位置的基于 XML 的`*.plist`文件，并根据其定义的计划运行相应的命令。
 > 更多信息：<https://manned.org/launchctl>.
 
-- 每当用户登录时，自动将 plist 文件加载到 `launchd`：
+## Command examples
+
+- EN: Activate a user-specific agent to be loaded into `launchd` whenever the user logs in:
+
+`launchctl load ~/Library/LaunchAgents/{{my_script}}.plist`
+
+- 中文：每当用户登录时，自动将 plist 文件加载到 `launchd`：
 
 `launchctl load ~/Library/LaunchAgents/{{我的脚本}}.plist`
 
-- 激活需要 root 权限才能运行和 / 或在任何用户登录时都应加载的脚本（注意路径中不能有`~`）：
+- EN: Activate an agent which requires root privileges to run and/or should be loaded whenever any user logs in (note the absence of `~` in the path):
+
+`sudo launchctl load /Library/LaunchAgents/{{root_script}}.plist`
+
+- 中文：激活需要 root 权限才能运行和 / 或在任何用户登录时都应加载的脚本（注意路径中不能有`~`）：
 
 `sudo launchctl load /Library/LaunchAgents/{{root 脚本}}.plist`
 
-- 激活一个系统范围的守护程序，以便在系统启动时加载（即使没有用户登录也会加载）：
+- EN: Activate a system-wide daemon to be loaded whenever the system boots up (even if no user logs in):
+
+`sudo launchctl load /Library/LaunchDaemons/{{system_daemon}}.plist`
+
+- 中文：激活一个系统范围的守护程序，以便在系统启动时加载（即使没有用户登录也会加载）：
 
 `sudo launchctl load /Library/LaunchDaemons/{{系统脚本}}.plist`
 
-- 显示所有加载的代理 / 守护进程，如果它们指定的进程当前正在运行，则显示 pid，如果停止那么返回了它们上次运行的时间和退出代码：
+- EN: Show all loaded agents/daemons, with the PID if the process they specify is currently running, and the exit code returned the last time they ran:
 
 `launchctl list`
 
-- 卸载当前加载的脚本，例如进行更改（注意：重新启动和 / 或登录后，plist 文件将自动加载到`launchd`）：
+- 中文：显示所有加载的代理 / 守护进程，如果它们指定的进程当前正在运行，则显示 pid，如果停止那么返回了它们上次运行的时间和退出代码：
+
+`launchctl list`
+
+- EN: Unload a currently loaded agent, e.g. to make changes (note: the plist file is automatically loaded into `launchd` after a reboot and/or logging in):
+
+`launchctl unload ~/Library/LaunchAgents/{{my_script}}.plist`
+
+- 中文：卸载当前加载的脚本，例如进行更改（注意：重新启动和 / 或登录后，plist 文件将自动加载到`launchd`）：
 
 `launchctl unload ~/Library/LaunchAgents/{{我的脚本}}.plist`
 
-- 手动运行一个已知的（已加载的）脚本 / 守护进程，即使它不是正确的时间（注意：此命令使用脚本的标签，而不是文件名）：
+- EN: Manually run a known (loaded) agent/daemon, even if it is not the right time (note: this command uses the agent's label, rather than the filename):
+
+`launchctl start {{my_script}}`
+
+- 中文：手动运行一个已知的（已加载的）脚本 / 守护进程，即使它不是正确的时间（注意：此命令使用脚本的标签，而不是文件名）：
 
 `launchctl start {{我的脚本}}`
 
-- 手动终止与已知脚本 / 守护进程关联的进程（如果该进程正在运行）：
+- EN: Manually kill the process associated with a known agent/daemon, if it is running:
+
+`launchctl stop {{my_script}}`
+
+- 中文：手动终止与已知脚本 / 守护进程关联的进程（如果该进程正在运行）：
 
 `launchctl stop {{我的脚本}}`

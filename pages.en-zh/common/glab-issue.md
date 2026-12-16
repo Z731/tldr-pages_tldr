@@ -1,30 +1,34 @@
 # glab issue
 
-## English
+## English introduction
 
 > Manage GitLab issues from the command-line.
 > More information: <https://glab.readthedocs.io/en/latest/issue>.
 
-- Display a specific issue:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a specific issue:
 
 `glab issue view {{issue_number}}`
 
-- Display a specific issue in the default web browser:
+- EN (no matching Chinese example): Display a specific issue in the default web browser:
 
 `glab issue view {{issue_number}} --web`
 
-- Create a new issue in the default web browser:
+- EN (no matching Chinese example): Create a new issue in the default web browser:
 
 `glab issue create --web`
 
-- List the last 10 issues with the `bug` label:
+- EN (no matching Chinese example): List the last 10 issues with the `bug` label:
 
 `glab issue list --per-page {{10}} --label "{{bug}}"`
 
-- List closed issues made by a specific user:
+- EN (no matching Chinese example): List closed issues made by a specific user:
 
 `glab issue list --closed --author {{username}}`
 
-- Reopen a specific issue:
+- EN (no matching Chinese example): Reopen a specific issue:
 
 `glab issue reopen {{issue_number}}`

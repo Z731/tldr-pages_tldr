@@ -1,22 +1,26 @@
 # Stormlock
 
-## English
+## English introduction
 
 > Centralized locking system.
 > More information: <https://github.com/tmccombs/stormlock>.
 
-- Acquire a lease for resource:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Acquire a lease for resource:
 
 `stormlock acquire {{resource}}`
 
-- Release the given lease for the given resource:
+- EN (no matching Chinese example): Release the given lease for the given resource:
 
 `stormlock release {{resource}} {{lease_id}}`
 
-- Show information on the current lease for a resource, if any:
+- EN (no matching Chinese example): Show information on the current lease for a resource, if any:
 
 `stormlock current {{resource}}`
 
-- Test if a lease for given resource is currently active:
+- EN (no matching Chinese example): Test if a lease for given resource is currently active:
 
 `stormlock is-held {{resource}} {{lease_id}}`

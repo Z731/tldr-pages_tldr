@@ -1,26 +1,30 @@
 # terminator
 
-## English
+## English introduction
 
 > Arrange multiple GNOME terminals in one window.
 > More information: <https://gnome-terminator.org/>.
 
-- Start terminator window:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start terminator window:
 
 `terminator`
 
-- Start with a fullscreen window:
+- EN (no matching Chinese example): Start with a fullscreen window:
 
 `terminator -f`
 
-- Split terminals horizontally:
+- EN (no matching Chinese example): Split terminals horizontally:
 
 `Ctrl + Shift + O`
 
-- Split terminals vertically:
+- EN (no matching Chinese example): Split terminals vertically:
 
 `Ctrl + Shift + E`
 
-- Open new tab:
+- EN (no matching Chinese example): Open new tab:
 
 `Ctrl + Shift + T`

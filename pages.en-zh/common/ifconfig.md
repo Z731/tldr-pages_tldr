@@ -1,26 +1,30 @@
 # ifconfig
 
-## English
+## English introduction
 
 > Network Interface Configurator.
 > More information: <https://net-tools.sourceforge.io/man/ifconfig.8.html>.
 
-- View network settings of an Ethernet adapter:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View network settings of an Ethernet adapter:
 
 `ifconfig eth0`
 
-- Display details of all interfaces, including disabled interfaces:
+- EN (no matching Chinese example): Display details of all interfaces, including disabled interfaces:
 
 `ifconfig -a`
 
-- Disable eth0 interface:
+- EN (no matching Chinese example): Disable eth0 interface:
 
 `ifconfig eth0 down`
 
-- Enable eth0 interface:
+- EN (no matching Chinese example): Enable eth0 interface:
 
 `ifconfig eth0 up`
 
-- Assign IP address to eth0 interface:
+- EN (no matching Chinese example): Assign IP address to eth0 interface:
 
 `ifconfig eth0 {{ip_address}}`

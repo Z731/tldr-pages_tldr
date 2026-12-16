@@ -1,26 +1,30 @@
 # just
 
-## English
+## English introduction
 
 > Save and run project-specific commands.
 > More information: <https://github.com/casey/just>.
 
-- Run a recipe specified in the justfile:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run a recipe specified in the justfile:
 
 `just {{recipe}}`
 
-- Initialize new justfile in project root:
+- EN (no matching Chinese example): Initialize new justfile in project root:
 
 `just --init`
 
-- Edit justfile in the default editor:
+- EN (no matching Chinese example): Edit justfile in the default editor:
 
 `just -e`
 
-- List available recipes in the justfile:
+- EN (no matching Chinese example): List available recipes in the justfile:
 
 `just -l`
 
-- Print justfile:
+- EN (no matching Chinese example): Print justfile:
 
 `just --dump`

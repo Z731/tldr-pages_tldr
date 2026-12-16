@@ -1,22 +1,26 @@
 # mr
 
-## English
+## English introduction
 
 > Manage all of your version control repositories at once.
 > More information: <https://myrepos.branchable.com>.
 
-- Register a repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Register a repository:
 
 `mr register`
 
-- Update repositories in 5 concurrent jobs:
+- EN (no matching Chinese example): Update repositories in 5 concurrent jobs:
 
 `mr -j{{5}} update`
 
-- Print the status of all repositories:
+- EN (no matching Chinese example): Print the status of all repositories:
 
 `mr status`
 
-- Checkout all repositories to the latest version:
+- EN (no matching Chinese example): Checkout all repositories to the latest version:
 
 `mr checkout`

@@ -1,22 +1,26 @@
 # pkgutil
 
-## English
+## English introduction
 
 > Query and manipulate Mac OS X Installer packages and receipts.
 > More information: <https://ss64.com/osx/pkgutil.html>.
 
-- List package IDs for all installed packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List package IDs for all installed packages:
 
 `pkgutil --pkgs`
 
-- Verify cryptographic signatures of a package file:
+- EN (no matching Chinese example): Verify cryptographic signatures of a package file:
 
 `pkgutil --check-signature {{path/to/filename.pkg}}`
 
-- List all the files for an installed package given its ID:
+- EN (no matching Chinese example): List all the files for an installed package given its ID:
 
 `pkgutil --files {{com.microsoft.Word}}`
 
-- Extract the contents of a package file into a directory:
+- EN (no matching Chinese example): Extract the contents of a package file into a directory:
 
 `pkgutil --expand-full {{path/to/filename.pkg}} {{path/to/directory}}`

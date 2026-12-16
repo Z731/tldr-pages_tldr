@@ -1,22 +1,26 @@
 # squeue
 
-## English
+## English introduction
 
 > View the jobs queued in the SLURM scheduler.
 > More information: <https://manned.org/squeue>.
 
-- View the queue:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View the queue:
 
 `squeue`
 
-- View jobs queued by a specific user:
+- EN (no matching Chinese example): View jobs queued by a specific user:
 
 `squeue -u {{username}}`
 
-- View the queue and refresh every 5 seconds:
+- EN (no matching Chinese example): View the queue and refresh every 5 seconds:
 
 `squeue -i {{5}}`
 
-- View the queue with expected start times:
+- EN (no matching Chinese example): View the queue with expected start times:
 
 `squeue --start`

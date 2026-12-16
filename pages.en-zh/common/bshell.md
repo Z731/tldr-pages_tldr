@@ -1,23 +1,27 @@
 # bshell
 
-## English
+## English introduction
 
 > A GUI tool for browsing for SSH/VNC servers on the local network.
 > See also: `bssh` and `bvnc`.
 > More information: <https://linux.extremeoverclocking.com/man/1/bssh>.
 
-- Browse for both SSH and VNC servers:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Browse for both SSH and VNC servers:
 
 `bshell`
 
-- Browse for SSH servers only:
+- EN (no matching Chinese example): Browse for SSH servers only:
 
 `bshell --ssh`
 
-- Browse for VNC servers only:
+- EN (no matching Chinese example): Browse for VNC servers only:
 
 `bshell --vnc`
 
-- Browse for both SSH and VNC servers in a specified domain:
+- EN (no matching Chinese example): Browse for both SSH and VNC servers in a specified domain:
 
 `bshell --domain={{domain}}`

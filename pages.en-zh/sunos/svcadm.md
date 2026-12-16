@@ -1,26 +1,30 @@
 # svcadm
 
-## English
+## English introduction
 
 > Manipulate service instances.
 > More information: <https://www.unix.com/man-page/linux/1m/svcadm>.
 
-- Enable a service in the service database:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Enable a service in the service database:
 
 `svcadm enable {{service_name}}`
 
-- Disable service:
+- EN (no matching Chinese example): Disable service:
 
 `svcadm disable {{service_name}}`
 
-- Restart a running service:
+- EN (no matching Chinese example): Restart a running service:
 
 `svcadm restart {{service_name}}`
 
-- Command service to re-read configuration files:
+- EN (no matching Chinese example): Command service to re-read configuration files:
 
 `svcadm refresh {{service_name}}`
 
-- Clear a service from maintenance state and command it to start:
+- EN (no matching Chinese example): Clear a service from maintenance state and command it to start:
 
 `svcadm clear {{service_name}}`

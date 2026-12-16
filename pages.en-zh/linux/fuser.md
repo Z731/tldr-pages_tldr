@@ -1,30 +1,34 @@
 # fuser
 
-## English
+## English introduction
 
 > Display process IDs currently using files or sockets.
 > More information: <https://manned.org/fuser>.
 
-- Find which processes are accessing a file or directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Find which processes are accessing a file or directory:
 
 `fuser {{path/to/file_or_directory}}`
 
-- Show more fields (`USER`, `PID`, `ACCESS` and `COMMAND`):
+- EN (no matching Chinese example): Show more fields (`USER`, `PID`, `ACCESS` and `COMMAND`):
 
 `fuser --verbose {{path/to/file_or_directory}}`
 
-- Identify processes using a TCP socket:
+- EN (no matching Chinese example): Identify processes using a TCP socket:
 
 `fuser --namespace tcp {{port}}`
 
-- Kill all processes accessing a file or directory (sends the `SIGKILL` signal):
+- EN (no matching Chinese example): Kill all processes accessing a file or directory (sends the `SIGKILL` signal):
 
 `fuser --kill {{path/to/file_or_directory}}`
 
-- Find which processes are accessing the filesystem containing a specific file or directory:
+- EN (no matching Chinese example): Find which processes are accessing the filesystem containing a specific file or directory:
 
 `fuser --mount {{path/to/file_or_directory}}`
 
-- Kill all processes with a TCP connection on a specific port:
+- EN (no matching Chinese example): Kill all processes with a TCP connection on a specific port:
 
 `fuser --kill {{port}}/tcp`

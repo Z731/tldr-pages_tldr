@@ -1,26 +1,30 @@
 # gdb
 
-## English
+## English introduction
 
 > The GNU Debugger.
 > More information: <https://www.gnu.org/software/gdb>.
 
-- Debug an executable:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Debug an executable:
 
 `gdb {{executable}}`
 
-- Attach a process to gdb:
+- EN (no matching Chinese example): Attach a process to gdb:
 
 `gdb -p {{procID}}`
 
-- Debug with a core file:
+- EN (no matching Chinese example): Debug with a core file:
 
 `gdb -c {{core}} {{executable}}`
 
-- Execute given GDB commands upon start:
+- EN (no matching Chinese example): Execute given GDB commands upon start:
 
 `gdb -ex "{{commands}}" {{executable}}`
 
-- Start gdb and pass arguments to the executable:
+- EN (no matching Chinese example): Start gdb and pass arguments to the executable:
 
 `gdb --args {{executable}} {{argument1}} {{argument2}}`

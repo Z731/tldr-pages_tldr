@@ -1,30 +1,34 @@
 # nodenv
 
-## English
+## English introduction
 
 > A tool to manage Node.js versions.
 > More information: <https://github.com/nodenv/nodenv>.
 
-- Install a specific version of Node.js:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a specific version of Node.js:
 
 `nodenv install {{version}}`
 
-- Display a list of available versions:
+- EN (no matching Chinese example): Display a list of available versions:
 
 `nodenv install --list`
 
-- Use a specific version of Node.js across the whole system:
+- EN (no matching Chinese example): Use a specific version of Node.js across the whole system:
 
 `nodenv global {{version}}`
 
-- Use a specific version of Node.js with a directory:
+- EN (no matching Chinese example): Use a specific version of Node.js with a directory:
 
 `nodenv local {{version}}`
 
-- Display the Node.js version for the current directory:
+- EN (no matching Chinese example): Display the Node.js version for the current directory:
 
 `nodenv version`
 
-- Display the location of a Node.js installed command (e.g. `npm`):
+- EN (no matching Chinese example): Display the location of a Node.js installed command (e.g. `npm`):
 
 `nodenv which {{command}}`

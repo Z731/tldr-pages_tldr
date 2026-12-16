@@ -1,14 +1,18 @@
 # wasm2wat
 
-## English
+## English introduction
 
 > Convert a file from the WebAssembly binary format to the text format.
 > More information: <https://github.com/WebAssembly/wabt>.
 
-- Convert a file to the text format and display it to the console:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Convert a file to the text format and display it to the console:
 
 `wasm2wat {{file.wasm}}`
 
-- Write the output to a given file:
+- EN (no matching Chinese example): Write the output to a given file:
 
 `wasm2wat {{file.wasm}} -o {{file.wat}}`

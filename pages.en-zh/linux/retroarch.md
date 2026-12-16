@@ -1,31 +1,35 @@
 # retroarch
 
-## English
+## English introduction
 
 > RetroArch is a frontend for emulators, game engines and media players.
 > It is the reference implementation of libretro API.
 > More information: <https://github.com/libretro/RetroArch>.
 
-- Start in the menu mode:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start in the menu mode:
 
 `retroarch`
 
-- Start in full screen mode:
+- EN (no matching Chinese example): Start in full screen mode:
 
 `retroarch --fullscreen`
 
-- List all compiled features:
+- EN (no matching Chinese example): List all compiled features:
 
 `retroarch --features`
 
-- Set the path of a configuration file:
+- EN (no matching Chinese example): Set the path of a configuration file:
 
 `retroarch --config={{path/to/config_file}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `retroarch --help`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `retroarch --version`

@@ -1,22 +1,26 @@
 # free
 
-## English
+## English introduction
 
 > Display amount of free and used memory in the system.
 > More information: <https://manned.org/free>.
 
-- Display system memory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display system memory:
 
 `free`
 
-- Display memory in Bytes/KB/MB/GB:
+- EN (no matching Chinese example): Display memory in Bytes/KB/MB/GB:
 
 `free -{{b|k|m|g}}`
 
-- Display memory in human-readable units:
+- EN (no matching Chinese example): Display memory in human-readable units:
 
 `free -h`
 
-- Refresh the output every 2 seconds:
+- EN (no matching Chinese example): Refresh the output every 2 seconds:
 
 `free -s {{2}}`

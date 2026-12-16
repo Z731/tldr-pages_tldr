@@ -1,30 +1,34 @@
 # jigsaw
 
-## English
+## English introduction
 
 > A Laravel-based static site builder for PHP.
 > More information: <https://jigsaw.tighten.co>.
 
-- Initialize a project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a project:
 
 `jigsaw init`
 
-- Initialize a project using a starter template:
+- EN (no matching Chinese example): Initialize a project using a starter template:
 
 `jigsaw init {{template_name}}`
 
-- Build the site for development:
+- EN (no matching Chinese example): Build the site for development:
 
 `jigsaw build`
 
-- Preview the site from the "build_local" directory:
+- EN (no matching Chinese example): Preview the site from the "build_local" directory:
 
 `jigsaw serve`
 
-- Build the site for production:
+- EN (no matching Chinese example): Build the site for production:
 
 `jigsaw build production`
 
-- Preview the site from the "build_production" directory:
+- EN (no matching Chinese example): Preview the site from the "build_production" directory:
 
 `jigsaw serve {{build_production}}`

@@ -1,35 +1,39 @@
 # az bicep
 
-## English
+## English introduction
 
 > Bicep CLI command group.
 > Part of `azure-cli`.
 > More information: <https://learn.microsoft.com/cli/azure/bicep>.
 
-- Install Bicep CLI:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install Bicep CLI:
 
 `az bicep install`
 
-- Build a Bicep file:
+- EN (no matching Chinese example): Build a Bicep file:
 
 `az bicep build --file {{path/to/file.bicep}}`
 
-- Attempt to decompile an ARM template file to a Bicep file:
+- EN (no matching Chinese example): Attempt to decompile an ARM template file to a Bicep file:
 
 `az bicep decompile --file {{path/to/template_file.json}}`
 
-- Upgrade Bicep CLI to the latest version:
+- EN (no matching Chinese example): Upgrade Bicep CLI to the latest version:
 
 `az bicep upgrade`
 
-- Display the installed version of Bicep CLI:
+- EN (no matching Chinese example): Display the installed version of Bicep CLI:
 
 `az bicep version`
 
-- List all available versions of Bicep CLI:
+- EN (no matching Chinese example): List all available versions of Bicep CLI:
 
 `az bicep list-versions`
 
-- Uninstall Bicep CLI:
+- EN (no matching Chinese example): Uninstall Bicep CLI:
 
 `az bicep uninstall`

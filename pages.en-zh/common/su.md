@@ -1,22 +1,26 @@
 # su
 
-## English
+## English introduction
 
 > Switch shell to another user.
 > More information: <https://manned.org/su>.
 
-- Switch to superuser (requires the root password):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Switch to superuser (requires the root password):
 
 `su`
 
-- Switch to a given user (requires the user's password):
+- EN (no matching Chinese example): Switch to a given user (requires the user's password):
 
 `su {{username}}`
 
-- Switch to a given user and simulate a full login shell:
+- EN (no matching Chinese example): Switch to a given user and simulate a full login shell:
 
 `su - {{username}}`
 
-- Execute a command as another user:
+- EN (no matching Chinese example): Execute a command as another user:
 
 `su - {{username}} -c "{{command}}"`

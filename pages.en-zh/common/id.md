@@ -1,22 +1,26 @@
 # id
 
-## English
+## English introduction
 
 > Display current user and group identity.
 > More information: <https://www.gnu.org/software/coreutils/id>.
 
-- Display current user's ID (UID), group ID (GID) and groups to which they belong:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display current user's ID (UID), group ID (GID) and groups to which they belong:
 
 `id`
 
-- Display the current user identity as a number:
+- EN (no matching Chinese example): Display the current user identity as a number:
 
 `id -u`
 
-- Display the current group identity as a number:
+- EN (no matching Chinese example): Display the current group identity as a number:
 
 `id -g`
 
-- Display an arbitrary user's ID (UID), group ID (GID) and groups to which they belong:
+- EN (no matching Chinese example): Display an arbitrary user's ID (UID), group ID (GID) and groups to which they belong:
 
 `id {{username}}`

@@ -1,23 +1,27 @@
 # ansible-inventory
 
-## English
+## English introduction
 
 > Display or dump an Ansible inventory.
 > See also: `ansible`.
 > More information: <https://docs.ansible.com/ansible/latest/cli/ansible-inventory.html>.
 
-- Display the default inventory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the default inventory:
 
 `ansible-inventory --list`
 
-- Display a custom inventory:
+- EN (no matching Chinese example): Display a custom inventory:
 
 `ansbile-inventory --list --inventory {{path/to/file_or_script_or_directory}}`
 
-- Display the default inventory in YAML:
+- EN (no matching Chinese example): Display the default inventory in YAML:
 
 `ansible-inventory --list --yaml`
 
-- Dump the default inventory to a file:
+- EN (no matching Chinese example): Dump the default inventory to a file:
 
 `ansible-inventory --list --output {{path/to/file}}`

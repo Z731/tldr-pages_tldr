@@ -1,30 +1,34 @@
 # snake4
 
-## English
+## English introduction
 
 > Snake game in the terminal.
 > More information: <https://manpages.debian.org/snake4/snake4.6.en.html>.
 
-- Start a snake game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a snake game:
 
 `snake4`
 
-- Choose level:
+- EN (no matching Chinese example): Choose level:
 
 `{{1|2|3|4|5}}`
 
-- Navigate the snake:
+- EN (no matching Chinese example): Navigate the snake:
 
 `{{Up|Down|Left|Right}} arrow key`
 
-- Pause game:
+- EN (no matching Chinese example): Pause game:
 
 `Spacebar`
 
-- Quit game:
+- EN (no matching Chinese example): Quit game:
 
 `q`
 
-- Show the high scores:
+- EN (no matching Chinese example): Show the high scores:
 
 `snake4 --highscores`

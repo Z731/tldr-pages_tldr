@@ -1,14 +1,18 @@
 # pueue clean
 
-## English
+## English introduction
 
 > Remove all finished tasks from the list and clear logs.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Remove finished tasks and clear logs:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Remove finished tasks and clear logs:
 
 `pueue clean`
 
-- Only clean commands that finished successfully:
+- EN (no matching Chinese example): Only clean commands that finished successfully:
 
 `pueue clean --successful-only`

@@ -1,26 +1,30 @@
 # rkhunter
 
-## English
+## English introduction
 
 > Searches for rootkits and malware.
 > More information: <https://wiki.archlinux.org/title/Rkhunter>.
 
-- Check a system for rootkits and malware:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check a system for rootkits and malware:
 
 `sudo rkhunter --check`
 
-- Update rkhunter:
+- EN (no matching Chinese example): Update rkhunter:
 
 `sudo rkhunter --update`
 
-- Print all available tests:
+- EN (no matching Chinese example): Print all available tests:
 
 `sudo rkhunter --list`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `sudo rkhunter --versioncheck`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `sudo rkhunter --help`

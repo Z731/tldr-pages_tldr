@@ -1,22 +1,26 @@
 # rtorrent
 
-## English
+## English introduction
 
 > Download torrents over the command-line.
 > More information: <https://github.com/rakshasa/rtorrent>.
 
-- Add a torrent file or magnet to be downloaded:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Add a torrent file or magnet to be downloaded:
 
 `rtorrent {{torrent_or_magnet}}`
 
-- Start the download:
+- EN (no matching Chinese example): Start the download:
 
 `<Ctrl>S`
 
-- View details about downloading torrent:
+- EN (no matching Chinese example): View details about downloading torrent:
 
 `->`
 
-- Close rtorrent safely:
+- EN (no matching Chinese example): Close rtorrent safely:
 
 `<Ctrl>Q`

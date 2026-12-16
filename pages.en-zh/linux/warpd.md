@@ -1,34 +1,38 @@
 # warpd
 
-## English
+## English introduction
 
 > A modal keyboard driven pointer manipulation program.
 > More information: <https://github.com/rvaiya/warpd/blob/master/man.md>.
 
-- Run warpd in normal mode:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run warpd in normal mode:
 
 `warpd --normal`
 
-- Run warpd in hint mode:
+- EN (no matching Chinese example): Run warpd in hint mode:
 
 `warpd --hint`
 
-- Move cursor left:
+- EN (no matching Chinese example): Move cursor left:
 
 `h`
 
-- Move cursor down:
+- EN (no matching Chinese example): Move cursor down:
 
 `j`
 
-- Move cursor up:
+- EN (no matching Chinese example): Move cursor up:
 
 `k`
 
-- Move cursor right:
+- EN (no matching Chinese example): Move cursor right:
 
 `l`
 
-- Emulate left click:
+- EN (no matching Chinese example): Emulate left click:
 
 `m`

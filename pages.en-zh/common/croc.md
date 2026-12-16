@@ -1,34 +1,38 @@
 # croc
 
-## English
+## English introduction
 
 > Send and receive files easily and securely over any network.
 > More information: <https://github.com/schollz/croc>.
 
-- Send a file or directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Send a file or directory:
 
 `croc send {{path/to/file_or_directory}}`
 
-- Send a file or directory with a specific passphrase:
+- EN (no matching Chinese example): Send a file or directory with a specific passphrase:
 
 `croc send --code {{passphrase}} {{path/to/file_or_directory}}`
 
-- Receive a file or directory on receiving machine:
+- EN (no matching Chinese example): Receive a file or directory on receiving machine:
 
 `croc {{passphrase}}`
 
-- Send and connect over a custom relay:
+- EN (no matching Chinese example): Send and connect over a custom relay:
 
 `croc --relay {{ip_to_relay}} send {{path/to/file_or_directory}}`
 
-- Receive and connect over a custom relay:
+- EN (no matching Chinese example): Receive and connect over a custom relay:
 
 `croc --relay {{ip_to_relay}} {{passphrase}}`
 
-- Host a croc relay on the default ports:
+- EN (no matching Chinese example): Host a croc relay on the default ports:
 
 `croc relay`
 
-- Display parameters and options for a croc command:
+- EN (no matching Chinese example): Display parameters and options for a croc command:
 
 `croc {{send|relay}} --help`

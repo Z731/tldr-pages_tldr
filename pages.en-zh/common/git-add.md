@@ -1,34 +1,38 @@
 # git add
 
-## English
+## English introduction
 
 > Adds changed files to the index.
 > More information: <https://git-scm.com/docs/git-add>.
 
-- Add a file to the index:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Add a file to the index:
 
 `git add {{path/to/file}}`
 
-- Add all files (tracked and untracked):
+- EN (no matching Chinese example): Add all files (tracked and untracked):
 
 `git add -A`
 
-- Only add already tracked files:
+- EN (no matching Chinese example): Only add already tracked files:
 
 `git add -u`
 
-- Also add ignored files:
+- EN (no matching Chinese example): Also add ignored files:
 
 `git add -f`
 
-- Interactively stage parts of files:
+- EN (no matching Chinese example): Interactively stage parts of files:
 
 `git add -p`
 
-- Interactively stage parts of a given file:
+- EN (no matching Chinese example): Interactively stage parts of a given file:
 
 `git add -p {{path/to/file}}`
 
-- Interactively stage a file:
+- EN (no matching Chinese example): Interactively stage a file:
 
 `git add -i`

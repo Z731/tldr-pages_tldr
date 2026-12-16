@@ -1,26 +1,30 @@
 # vnstat
 
-## English
+## English introduction
 
 > A console-based network traffic monitor.
 > More information: <https://manned.org/vnstat>.
 
-- Display traffic summary for all interfaces:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display traffic summary for all interfaces:
 
 `vnstat`
 
-- Display traffic summary for a specific network interface:
+- EN (no matching Chinese example): Display traffic summary for a specific network interface:
 
 `vnstat -i {{eth0}}`
 
-- Display live stats for a specific network interface:
+- EN (no matching Chinese example): Display live stats for a specific network interface:
 
 `vnstat -l -i {{eth0}}`
 
-- Show traffic statistics on an hourly basis for the last 24 hours using a bar graph:
+- EN (no matching Chinese example): Show traffic statistics on an hourly basis for the last 24 hours using a bar graph:
 
 `vnstat -hg`
 
-- Measure and show average traffic for 30 seconds:
+- EN (no matching Chinese example): Measure and show average traffic for 30 seconds:
 
 `vnstat -tr {{30}}`

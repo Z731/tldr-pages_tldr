@@ -1,23 +1,27 @@
 # radeontop
 
-## English
+## English introduction
 
 > Show utilization of AMD GPUs.
 > May require root privileges depending on your system.
 > More information: <https://github.com/clbr/radeontop>.
 
-- Show the utilization of the default AMD GPU:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the utilization of the default AMD GPU:
 
 `radeontop`
 
-- Enable colored output:
+- EN (no matching Chinese example): Enable colored output:
 
 `radeontop --color`
 
-- Select a specific GPU (the bus number is the first number in the output of `lspci`):
+- EN (no matching Chinese example): Select a specific GPU (the bus number is the first number in the output of `lspci`):
 
 `radeontop --bus {{bus_number}}`
 
-- Specify the display refresh rate (higher means more GPU overhead):
+- EN (no matching Chinese example): Specify the display refresh rate (higher means more GPU overhead):
 
 `radeontop --ticks {{samples_per_second}}`

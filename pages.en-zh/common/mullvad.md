@@ -1,22 +1,26 @@
 # mullvad
 
-## English
+## English introduction
 
 > CLI client for Mullvad VPN.
 > More information: <https://mullvad.net/>.
 
-- Link your mullvad account with the specified account number:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Link your mullvad account with the specified account number:
 
 `mullvad account set {{account_number}}`
 
-- Enable LAN access while VPN is on:
+- EN (no matching Chinese example): Enable LAN access while VPN is on:
 
 `mullvad lan set allow`
 
-- Establish the VPN tunnel:
+- EN (no matching Chinese example): Establish the VPN tunnel:
 
 `mullvad connect`
 
-- Check status of VPN tunnel:
+- EN (no matching Chinese example): Check status of VPN tunnel:
 
 `mullvad status`

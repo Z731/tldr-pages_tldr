@@ -1,38 +1,42 @@
 # pacman-key
 
-## English
+## English introduction
 
 > Wrapper script for GnuPG used to manage pacman's keyring.
 > More information: <https://man.archlinux.org/man/pacman-key>.
 
-- Initialize the pacman keyring:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize the pacman keyring:
 
 `sudo pacman-key --init`
 
-- Add the default Arch Linux keys:
+- EN (no matching Chinese example): Add the default Arch Linux keys:
 
 `sudo pacman-key --populate {{archlinux}}`
 
-- List keys from the public keyring:
+- EN (no matching Chinese example): List keys from the public keyring:
 
 `pacman-key --list-keys`
 
-- Add the specified keys:
+- EN (no matching Chinese example): Add the specified keys:
 
 `sudo pacman-key --add {{path/to/keyfile.gpg}}`
 
-- Receive a key from a key server:
+- EN (no matching Chinese example): Receive a key from a key server:
 
 `sudo pacman-key --recv-keys "{{uid|name|email}}"`
 
-- Print the fingerprint of a specific key:
+- EN (no matching Chinese example): Print the fingerprint of a specific key:
 
 `pacman-key --finger "{{uid|name|email}}"`
 
-- Sign an imported key locally:
+- EN (no matching Chinese example): Sign an imported key locally:
 
 `sudo pacman-key --lsign-key "{{uid|name|email}}"`
 
-- Remove a specific key:
+- EN (no matching Chinese example): Remove a specific key:
 
 `sudo pacman-key --delete "{{uid|name|email}}"`

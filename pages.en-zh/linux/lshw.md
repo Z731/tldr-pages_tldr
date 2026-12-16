@@ -1,22 +1,26 @@
 # lshw
 
-## English
+## English introduction
 
 > List detailed information about hardware configurations as root user.
 > More information: <https://manned.org/lshw>.
 
-- Launch the GUI:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the GUI:
 
 `sudo lshw -X`
 
-- List all hardware in tabular format:
+- EN (no matching Chinese example): List all hardware in tabular format:
 
 `sudo lshw -short`
 
-- List all disks and storage controllers in tabular format:
+- EN (no matching Chinese example): List all disks and storage controllers in tabular format:
 
 `sudo lshw -class disk -class storage -short`
 
-- Save all network interfaces to an HTML file:
+- EN (no matching Chinese example): Save all network interfaces to an HTML file:
 
 `sudo lshw -class network -html > {{interfaces.html}}`

@@ -1,38 +1,42 @@
 # ip route show
 
-## English
+## English introduction
 
 > Display subcommand for IP Routing table management.
 > More information: <https://manned.org/ip-route>.
 
-- Display the routing table:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the routing table:
 
 `ip route show`
 
-- Display the main routing table (same as first example):
+- EN (no matching Chinese example): Display the main routing table (same as first example):
 
 `ip route show {{main|254}}`
 
-- Display the local routing table:
+- EN (no matching Chinese example): Display the local routing table:
 
 `ip route show table {{local|255}}`
 
-- Display all routing tables:
+- EN (no matching Chinese example): Display all routing tables:
 
 `ip route show table {{all|unspec|0}}`
 
-- List routes from a given device only:
+- EN (no matching Chinese example): List routes from a given device only:
 
 `ip route show dev {{eth0}}`
 
-- List routes within a given scope:
+- EN (no matching Chinese example): List routes within a given scope:
 
 `ip route show scope link`
 
-- Display the routing cache:
+- EN (no matching Chinese example): Display the routing cache:
 
 `ip route show cache`
 
-- Display only IPv6 or IPv4 routes:
+- EN (no matching Chinese example): Display only IPv6 or IPv4 routes:
 
 `ip {{-6|-4}} route show`

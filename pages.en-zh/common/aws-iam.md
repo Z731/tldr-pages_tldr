@@ -1,38 +1,42 @@
 # aws iam
 
-## English
+## English introduction
 
 > CLI for AWS IAM.
 > More information: <https://awscli.amazonaws.com/v2/documentation/api/latest/reference/iam/index.html>.
 
-- Show `aws iam` help page (including all available iam commands):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show `aws iam` help page (including all available iam commands):
 
 `aws iam help`
 
-- List users:
+- EN (no matching Chinese example): List users:
 
 `aws iam list-users`
 
-- List policies:
+- EN (no matching Chinese example): List policies:
 
 `aws iam list-policies`
 
-- List groups:
+- EN (no matching Chinese example): List groups:
 
 `aws iam list-groups`
 
-- Get users in a group:
+- EN (no matching Chinese example): Get users in a group:
 
 `aws iam get-group --group-name {{group_name}}`
 
-- Describe an IAM policy:
+- EN (no matching Chinese example): Describe an IAM policy:
 
 `aws iam get-policy --policy-arn arn:aws:iam::aws:policy/{{policy_name}}`
 
-- List access keys:
+- EN (no matching Chinese example): List access keys:
 
 `aws iam list-access-keys`
 
-- List access keys for a specific user:
+- EN (no matching Chinese example): List access keys for a specific user:
 
 `aws iam list-access-keys --user-name {{user_name}}`

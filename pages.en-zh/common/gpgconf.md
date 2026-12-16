@@ -1,26 +1,30 @@
 # gpgconf
 
-## English
+## English introduction
 
 > Modify .gnupg home directories.
 > More information: <https://www.gnupg.org/documentation/manuals/gnupg/gpgconf.html>.
 
-- List all components:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all components:
 
 `gpgconf --list-components`
 
-- List the directories used by gpgconf:
+- EN (no matching Chinese example): List the directories used by gpgconf:
 
 `gpgconf --list-dirs`
 
-- List all options of a component:
+- EN (no matching Chinese example): List all options of a component:
 
 `gpgconf --list-options {{component}}`
 
-- List programs and test whether they are runnable:
+- EN (no matching Chinese example): List programs and test whether they are runnable:
 
 `gpgconf --check-programs`
 
-- Reload a component:
+- EN (no matching Chinese example): Reload a component:
 
 `gpgconf --reload {{component}}`

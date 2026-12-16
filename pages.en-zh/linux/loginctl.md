@@ -1,26 +1,30 @@
 # loginctl
 
-## English
+## English introduction
 
 > Manage the systemd login manager.
 > More information: <https://www.freedesktop.org/software/systemd/man/loginctl.html>.
 
-- Print all current sessions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print all current sessions:
 
 `loginctl list-sessions`
 
-- Print all properties of a specific session:
+- EN (no matching Chinese example): Print all properties of a specific session:
 
 `loginctl show-session {{session_id}} --all`
 
-- Print all properties of a specific user:
+- EN (no matching Chinese example): Print all properties of a specific user:
 
 `loginctl show-user {{username}}`
 
-- Print a specific property of a user:
+- EN (no matching Chinese example): Print a specific property of a user:
 
 `loginctl show-user {{username}} --property={{property_name}}`
 
-- Execute a `loginctl` operation on a remote host:
+- EN (no matching Chinese example): Execute a `loginctl` operation on a remote host:
 
 `loginctl list-users -H {{hostname}}`

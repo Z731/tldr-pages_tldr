@@ -1,18 +1,22 @@
 # laravel-zero
 
-## English
+## English introduction
 
 > A command-line installer for the Laravel Zero framework.
 > More information: <https://laravel-zero.com>.
 
-- Create a new Laravel Zero application:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new Laravel Zero application:
 
 `laravel-zero new {{name}}`
 
-- Update the installer to the latest version:
+- EN (no matching Chinese example): Update the installer to the latest version:
 
 `laravel-zero self-update`
 
-- List the available installer commands:
+- EN (no matching Chinese example): List the available installer commands:
 
 `laravel-zero list`

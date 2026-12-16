@@ -1,22 +1,26 @@
 # starship init
 
-## English
+## English introduction
 
 > Print shell integration code for starship.
 > More information: <https://starship.rs>.
 
-- Display the subcommand help:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the subcommand help:
 
 `starship init --help`
 
-- Print the starship integration code for the specified shell:
+- EN (no matching Chinese example): Print the starship integration code for the specified shell:
 
 `starship init {{bash|elvish|fish|ion|powershell|tcsh|zsh}}`
 
-- Append the `starship` integration code to `~/.bashrc`:
+- EN (no matching Chinese example): Append the `starship` integration code to `~/.bashrc`:
 
 `starship init {{bash}} >> {{~/.bashrc}}`
 
-- Append the `starship` integration code to `~/.zshrc`:
+- EN (no matching Chinese example): Append the `starship` integration code to `~/.zshrc`:
 
 `starship init {{zsh}} >> {{~/.zshrc}}`

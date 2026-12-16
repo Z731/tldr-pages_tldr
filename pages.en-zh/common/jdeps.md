@@ -1,26 +1,30 @@
 # jdeps
 
-## English
+## English introduction
 
 > Java class dependency analyzer.
 > More information: <https://docs.oracle.com/en/java/javase/18/docs/specs/man/jdeps.html>.
 
-- Analyze the dependencies of a `.jar` or `.class` file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Analyze the dependencies of a `.jar` or `.class` file:
 
 `jdeps {{path/to/filename.class}}`
 
-- Print a summary of all dependencies of a specific `.jar` file:
+- EN (no matching Chinese example): Print a summary of all dependencies of a specific `.jar` file:
 
 `jdeps {{path/to/filename.jar}} -summary`
 
-- Print all class-level dependencies of a `.jar` file:
+- EN (no matching Chinese example): Print all class-level dependencies of a `.jar` file:
 
 `jdeps {{path/to/filename.jar}} -verbose`
 
-- Output the results of the analysis in a DOT file into a specific directory:
+- EN (no matching Chinese example): Output the results of the analysis in a DOT file into a specific directory:
 
 `jdeps {{path/to/filename.jar}} -dotoutput {{path/to/directory}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `jdeps --help`

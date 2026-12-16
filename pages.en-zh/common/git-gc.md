@@ -1,26 +1,30 @@
 # git gc
 
-## English
+## English introduction
 
 > Optimise the local repository by cleaning unnecessary files.
 > More information: <https://git-scm.com/docs/git-gc>.
 
-- Optimise the repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Optimise the repository:
 
 `git gc`
 
-- Aggressively optimise, takes more time:
+- EN (no matching Chinese example): Aggressively optimise, takes more time:
 
 `git gc --aggressive`
 
-- Do not prune loose objects (prunes by default):
+- EN (no matching Chinese example): Do not prune loose objects (prunes by default):
 
 `git gc --no-prune`
 
-- Suppress all output:
+- EN (no matching Chinese example): Suppress all output:
 
 `git gc --quiet`
 
-- View full usage:
+- EN (no matching Chinese example): View full usage:
 
 `git gc --help`

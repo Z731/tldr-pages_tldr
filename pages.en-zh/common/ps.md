@@ -1,34 +1,38 @@
 # ps
 
-## English
+## English introduction
 
 > Information about running processes.
 > More information: <https://manned.org/ps>.
 
-- List all running processes:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all running processes:
 
 `ps aux`
 
-- List all running processes including the full command string:
+- EN (no matching Chinese example): List all running processes including the full command string:
 
 `ps auxww`
 
-- Search for a process that matches a string:
+- EN (no matching Chinese example): Search for a process that matches a string:
 
 `ps aux | grep {{string}}`
 
-- List all processes of the current user in extra full format:
+- EN (no matching Chinese example): List all processes of the current user in extra full format:
 
 `ps --user $(id -u) -F`
 
-- List all processes of the current user as a tree:
+- EN (no matching Chinese example): List all processes of the current user as a tree:
 
 `ps --user $(id -u) f`
 
-- Get the parent PID of a process:
+- EN (no matching Chinese example): Get the parent PID of a process:
 
 `ps -o ppid= -p {{pid}}`
 
-- Sort processes by memory consumption:
+- EN (no matching Chinese example): Sort processes by memory consumption:
 
 `ps --sort size`

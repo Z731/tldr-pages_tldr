@@ -1,26 +1,30 @@
 # script
 
-## English
+## English introduction
 
 > Make a typescript file of a terminal session.
 > More information: <https://manned.org/script>.
 
-- Start recording in file named "typescript":
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start recording in file named "typescript":
 
 `script`
 
-- Stop recording:
+- EN (no matching Chinese example): Stop recording:
 
 `exit`
 
-- Start recording in a given file:
+- EN (no matching Chinese example): Start recording in a given file:
 
 `script {{logfile.log}}`
 
-- Append to an existing file:
+- EN (no matching Chinese example): Append to an existing file:
 
 `script -a {{logfile.log}}`
 
-- Execute quietly without start and done messages:
+- EN (no matching Chinese example): Execute quietly without start and done messages:
 
 `script -q {{logfile.log}}`

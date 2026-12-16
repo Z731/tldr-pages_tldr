@@ -1,18 +1,22 @@
 # aws help
 
-## English
+## English introduction
 
 > Display help information about the AWS CLI.
 > More information: <https://docs.aws.amazon.com/cli/latest/userguide/cli-usage-help.html>.
 
-- Display help:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display help:
 
 `aws help`
 
-- List all available topics:
+- EN (no matching Chinese example): List all available topics:
 
 `aws help topics`
 
-- Display help about a specific topic:
+- EN (no matching Chinese example): Display help about a specific topic:
 
 `aws help {{topic_name}}`

@@ -1,26 +1,30 @@
 # cheat
 
-## English
+## English introduction
 
 > Create and view interactive cheat sheets on the command-line.
 > More information: <https://github.com/cheat/cheat>.
 
-- Show example usage of a command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show example usage of a command:
 
 `cheat {{command}}`
 
-- Edit the cheat sheet for a command:
+- EN (no matching Chinese example): Edit the cheat sheet for a command:
 
 `cheat -e {{command}}`
 
-- List the available cheat sheets:
+- EN (no matching Chinese example): List the available cheat sheets:
 
 `cheat -l`
 
-- Search available the cheat sheets for a specified command name:
+- EN (no matching Chinese example): Search available the cheat sheets for a specified command name:
 
 `cheat -s {{command}}`
 
-- Get the current cheat version:
+- EN (no matching Chinese example): Get the current cheat version:
 
 `cheat -v`

@@ -1,26 +1,30 @@
 # ncdu
 
-## English
+## English introduction
 
 > Disk usage analyzer with an ncurses interface.
 > More information: <https://manned.org/ncdu>.
 
-- Analyze the current working directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Analyze the current working directory:
 
 `ncdu`
 
-- Colorize output:
+- EN (no matching Chinese example): Colorize output:
 
 `ncdu --color {{dark|off}}`
 
-- Analyze a given directory:
+- EN (no matching Chinese example): Analyze a given directory:
 
 `ncdu {{path/to/directory}}`
 
-- Save results to a file:
+- EN (no matching Chinese example): Save results to a file:
 
 `ncdu -o {{path/to/file}}`
 
-- Exclude files that match a pattern, argument can be given multiple times to add more patterns:
+- EN (no matching Chinese example): Exclude files that match a pattern, argument can be given multiple times to add more patterns:
 
 `ncdu --exclude '{{*.txt}}'`

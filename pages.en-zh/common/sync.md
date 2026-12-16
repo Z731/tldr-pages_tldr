@@ -1,14 +1,18 @@
 # sync
 
-## English
+## English introduction
 
 > Flushes all pending write operations to the appropriate disks.
 > More information: <https://www.gnu.org/software/coreutils/sync>.
 
-- Flush all pending write operations on all disks:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Flush all pending write operations on all disks:
 
 `sync`
 
-- Flush all pending write operations on a single file to disk:
+- EN (no matching Chinese example): Flush all pending write operations on a single file to disk:
 
 `sync {{path/to/file}}`

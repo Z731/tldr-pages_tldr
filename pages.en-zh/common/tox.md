@@ -1,27 +1,31 @@
 # tox
 
-## English
+## English introduction
 
 > Automate Python testing across multiple Python versions.
 > Use tox.ini to configure environments and test command.
 > More information: <https://github.com/tox-dev/tox>.
 
-- Run tests on all test environments:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run tests on all test environments:
 
 `tox`
 
-- Create a `tox.ini` configuration:
+- EN (no matching Chinese example): Create a `tox.ini` configuration:
 
 `tox-quickstart`
 
-- List the available environments:
+- EN (no matching Chinese example): List the available environments:
 
 `tox --listenvs-all`
 
-- Run tests on a specific environment (e.g. python 3.6):
+- EN (no matching Chinese example): Run tests on a specific environment (e.g. python 3.6):
 
 `tox -e {{py36}}`
 
-- Force the virtual environment to be recreated:
+- EN (no matching Chinese example): Force the virtual environment to be recreated:
 
 `tox --recreate -e {{py27}}`

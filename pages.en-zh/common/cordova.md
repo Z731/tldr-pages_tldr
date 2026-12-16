@@ -1,30 +1,34 @@
 # cordova
 
-## English
+## English introduction
 
 > Mobile apps with HTML, CSS & JS.
 > More information: <https://cordova.apache.org/docs/en/latest/guide/cli/>.
 
-- Create a Cordova project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a Cordova project:
 
 `cordova create {{path}} {{package_name}} {{project_name}}`
 
-- Display the current workspace status:
+- EN (no matching Chinese example): Display the current workspace status:
 
 `cordova info`
 
-- Add a Cordova platform:
+- EN (no matching Chinese example): Add a Cordova platform:
 
 `cordova platform add {{platform}}`
 
-- Remove a Cordova platform:
+- EN (no matching Chinese example): Remove a Cordova platform:
 
 `cordova platform remove {{platform}}`
 
-- Add a Cordova plugin:
+- EN (no matching Chinese example): Add a Cordova plugin:
 
 `cordova plugin add {{pluginid}}`
 
-- Remove a Cordova plugin:
+- EN (no matching Chinese example): Remove a Cordova plugin:
 
 `cordova plugin remove {{pluginid}}`

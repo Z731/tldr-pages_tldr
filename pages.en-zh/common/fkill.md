@@ -1,14 +1,18 @@
 # fkill
 
-## English
+## English introduction
 
 > Fabulously kill processes. Cross-platform.
 > More information: <https://github.com/sindresorhus/fkill>.
 
-- Run without arguments to use the interactive interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run without arguments to use the interactive interface:
 
 `fkill`
 
-- Kill the process by PID, name or port:
+- EN (no matching Chinese example): Kill the process by PID, name or port:
 
 `fkill {{pid|name|:port}}`

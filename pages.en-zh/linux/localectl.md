@@ -1,26 +1,30 @@
 # localectl
 
-## English
+## English introduction
 
 > Control the system locale and keyboard layout settings.
 > More information: <https://www.freedesktop.org/software/systemd/man/localectl.html>.
 
-- Show the current settings of the system locale and keyboard mapping:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the current settings of the system locale and keyboard mapping:
 
 `localectl`
 
-- List available locales:
+- EN (no matching Chinese example): List available locales:
 
 `localectl list-locales`
 
-- Set a system locale variable:
+- EN (no matching Chinese example): Set a system locale variable:
 
 `localectl set-locale {{LANG}}={{en_US.UTF-8}}`
 
-- List available keymaps:
+- EN (no matching Chinese example): List available keymaps:
 
 `localectl list-keymaps`
 
-- Set the system keyboard mapping for the console and X11:
+- EN (no matching Chinese example): Set the system keyboard mapping for the console and X11:
 
 `localectl set-keymap {{us}}`

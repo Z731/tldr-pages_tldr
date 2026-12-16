@@ -1,30 +1,34 @@
 # query
 
-## English
+## English introduction
 
 > Displays information about user sessions and process.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/query>.
 
-- Display all user sessions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display all user sessions:
 
 `query session`
 
-- Display the current user sessions on a remote computer:
+- EN (no matching Chinese example): Display the current user sessions on a remote computer:
 
 `query session /server:{{hostname}}`
 
-- Display logged in users:
+- EN (no matching Chinese example): Display logged in users:
 
 `query user`
 
-- Display all user sessions on a remote computer:
+- EN (no matching Chinese example): Display all user sessions on a remote computer:
 
 `query session /server:{{hostname}}`
 
-- Display all running processes:
+- EN (no matching Chinese example): Display all running processes:
 
 `query process`
 
-- Display running processes by session or user name:
+- EN (no matching Chinese example): Display running processes by session or user name:
 
 `query process {{session_name|user_name}}`

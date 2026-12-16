@@ -1,22 +1,26 @@
 # trawl
 
-## English
+## English introduction
 
 > Prints out network interface information to the console, much like ifconfig/ipconfig/ip/ifdata.
 > More information: <https://github.com/robphoenix/trawl>.
 
-- Show column names:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show column names:
 
 `trawl -n`
 
-- Filter interface names using a case-insensitive regular expression:
+- EN (no matching Chinese example): Filter interface names using a case-insensitive regular expression:
 
 `trawl -f wi`
 
-- Get a list of available interfaces:
+- EN (no matching Chinese example): Get a list of available interfaces:
 
 `trawl -i`
 
-- Include the loopback interface:
+- EN (no matching Chinese example): Include the loopback interface:
 
 `trawl -l`

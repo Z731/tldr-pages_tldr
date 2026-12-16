@@ -1,18 +1,22 @@
 # pstree
 
-## English
+## English introduction
 
 > A convenient tool to show running processes as a tree.
 > More information: <https://manned.org/pstree>.
 
-- Display a tree of processes:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a tree of processes:
 
 `pstree`
 
-- Display a tree of processes with PIDs:
+- EN (no matching Chinese example): Display a tree of processes with PIDs:
 
 `pstree -p`
 
-- Display all process trees rooted at processes owned by specified user:
+- EN (no matching Chinese example): Display all process trees rooted at processes owned by specified user:
 
 `pstree {{user}}`

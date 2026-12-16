@@ -1,22 +1,26 @@
 # go list
 
-## English
+## English introduction
 
 > List packages or modules.
 > More information: <https://golang.org/cmd/go/#hdr-List_packages_or_modules>.
 
-- List packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List packages:
 
 `go list ./...`
 
-- List standard packages:
+- EN (no matching Chinese example): List standard packages:
 
 `go list std`
 
-- List packages in JSON format:
+- EN (no matching Chinese example): List packages in JSON format:
 
 `go list -json time net/http`
 
-- List module dependencies and available updates:
+- EN (no matching Chinese example): List module dependencies and available updates:
 
 `go list -m -u all`

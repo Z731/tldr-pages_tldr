@@ -1,35 +1,39 @@
 # ghcup
 
-## English
+## English introduction
 
 > Haskell toolchain installer.
 > Install, manage, and update Haskell toolchains.
 > More information: <https://gitlab.haskell.org/haskell/ghcup-hs>.
 
-- Start the interactive TUI:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the interactive TUI:
 
 `ghcup tui`
 
-- List available GHC/cabal versions:
+- EN (no matching Chinese example): List available GHC/cabal versions:
 
 `ghcup list`
 
-- Install the recommended GHC version:
+- EN (no matching Chinese example): Install the recommended GHC version:
 
 `ghcup install ghc`
 
-- Install a specific GHC version:
+- EN (no matching Chinese example): Install a specific GHC version:
 
 `ghcup install ghc {{version}}`
 
-- Set the currently "active" GHC version:
+- EN (no matching Chinese example): Set the currently "active" GHC version:
 
 `ghcup set ghc {{version}}`
 
-- Install cabal-install:
+- EN (no matching Chinese example): Install cabal-install:
 
 `ghcup install cabal`
 
-- Update `ghcup` itself:
+- EN (no matching Chinese example): Update `ghcup` itself:
 
 `ghcup upgrade`

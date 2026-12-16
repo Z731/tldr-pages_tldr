@@ -1,23 +1,27 @@
 # play
 
-## English
+## English introduction
 
 > Audio player of SoX - Sound eXchange.
 > Plays any audio from the command-line, with audio formats identified by the extension.
 > More information: <https://sox.sourceforge.net>.
 
-- Play the given audio file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Play the given audio file:
 
 `play {{audiofile}}`
 
-- Play the given audio files:
+- EN (no matching Chinese example): Play the given audio files:
 
 `play {{audiofile1}} {{audiofile2}}`
 
-- Play the given audio at twice the speed:
+- EN (no matching Chinese example): Play the given audio at twice the speed:
 
 `play {{audiofile}} speed 2.0`
 
-- Play the given audio in reverse:
+- EN (no matching Chinese example): Play the given audio in reverse:
 
 `play {{audiofile}} reverse`

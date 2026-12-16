@@ -1,14 +1,18 @@
 # tskill
 
-## English
+## English introduction
 
 > Ends a process running in a session on a Remote Desktop Session Host.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/tskill>.
 
-- Terminate a process by its process identifier:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Terminate a process by its process identifier:
 
 `tskill {{process_id}}`
 
-- Terminate a process by its name:
+- EN (no matching Chinese example): Terminate a process by its name:
 
 `tskill {{process_name}}`

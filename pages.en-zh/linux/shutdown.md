@@ -1,26 +1,30 @@
 # shutdown
 
-## English
+## English introduction
 
 > Shutdown and reboot the system.
 > More information: <https://manned.org/shutdown.8>.
 
-- Power off (halt) immediately:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Power off (halt) immediately:
 
 `shutdown -h now`
 
-- Reboot immediately:
+- EN (no matching Chinese example): Reboot immediately:
 
 `shutdown -r now`
 
-- Reboot in 5 minutes:
+- EN (no matching Chinese example): Reboot in 5 minutes:
 
 `shutdown -r +{{5}} &`
 
-- Shutdown at 1:00 pm (Uses 24h clock):
+- EN (no matching Chinese example): Shutdown at 1:00 pm (Uses 24h clock):
 
 `shutdown -h 13:00`
 
-- Cancel a pending shutdown/reboot operation:
+- EN (no matching Chinese example): Cancel a pending shutdown/reboot operation:
 
 `shutdown -c`

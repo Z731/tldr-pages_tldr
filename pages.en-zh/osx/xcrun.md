@@ -1,30 +1,34 @@
 # xcrun
 
-## English
+## English introduction
 
 > Run or locate development tools and properties.
 > More information: <https://www.unix.com/man-page/osx/1/xcrun/>.
 
-- Find and run a tool from the active developer directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Find and run a tool from the active developer directory:
 
 `xcrun {{tool}} {{arguments}}`
 
-- Show verbose output:
+- EN (no matching Chinese example): Show verbose output:
 
 `xcrun {{tool}} {{arguments}} --verbose`
 
-- Find a tool for a given SDK:
+- EN (no matching Chinese example): Find a tool for a given SDK:
 
 `xcrun --sdk {{sdk_name}}`
 
-- Find a tool for a given toolchain:
+- EN (no matching Chinese example): Find a tool for a given toolchain:
 
 `xcrun --toolchain {{name}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `xcrun --help`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `xcrun --version`

@@ -1,38 +1,42 @@
 # clifm
 
-## English
+## English introduction
 
 > The command line file manager.
 > More information: <https://github.com/leo-arch/clifm>.
 
-- Start CliFM:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start CliFM:
 
 `clifm`
 
-- Open the file or directory whose ELN (entry list number) is 12:
+- EN (no matching Chinese example): Open the file or directory whose ELN (entry list number) is 12:
 
 `12`
 
-- Create a new file and a new directory:
+- EN (no matching Chinese example): Create a new file and a new directory:
 
 `n file dir/`
 
-- Search for PDF files in the current directory:
+- EN (no matching Chinese example): Search for PDF files in the current directory:
 
 `/*.pdf`
 
-- Select all PNG files in the current directory:
+- EN (no matching Chinese example): Select all PNG files in the current directory:
 
 `s *.png`
 
-- Remove the previously selected files (use `t` to send the files to the recycle bin instead):
+- EN (no matching Chinese example): Remove the previously selected files (use `t` to send the files to the recycle bin instead):
 
 `r sel`
 
-- Display detailed help:
+- EN (no matching Chinese example): Display detailed help:
 
 `?`
 
-- Exit CliFM:
+- EN (no matching Chinese example): Exit CliFM:
 
 `q`

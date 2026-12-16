@@ -1,18 +1,22 @@
 # gtop
 
-## English
+## English introduction
 
 > System monitoring dashboard for the terminal.
 > More information: <https://github.com/aksakalli/gtop>.
 
-- Show the system stats dashboard:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the system stats dashboard:
 
 `gtop`
 
-- Sort by CPU usage:
+- EN (no matching Chinese example): Sort by CPU usage:
 
 `c`
 
-- Sort by memory usage:
+- EN (no matching Chinese example): Sort by memory usage:
 
 `m`

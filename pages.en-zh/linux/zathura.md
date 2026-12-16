@@ -1,35 +1,39 @@
 # zathura
 
-## English
+## English introduction
 
 > A vim-like modal document viewer, with an integrated command line.
 > Make sure a backend is installed (poppler, PostScript, or DjVu).
 > More information: <https://pwmt.org/projects/zathura/>.
 
-- Open a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a file:
 
 `zathura {{path/to/file}}`
 
-- Navigate left/up/down/right:
+- EN (no matching Chinese example): Navigate left/up/down/right:
 
 `<H|J|K|L> or arrow keys`
 
-- Rotate:
+- EN (no matching Chinese example): Rotate:
 
 `r`
 
-- Invert Colors:
+- EN (no matching Chinese example): Invert Colors:
 
 `Ctrl + R`
 
-- Search for text by a given string:
+- EN (no matching Chinese example): Search for text by a given string:
 
 `/{{string}}`
 
-- Create/delete bookmarks:
+- EN (no matching Chinese example): Create/delete bookmarks:
 
 `:{{bmark|bdelete}} {{bookmark_name}}`
 
-- List bookmarks:
+- EN (no matching Chinese example): List bookmarks:
 
 `:blist`

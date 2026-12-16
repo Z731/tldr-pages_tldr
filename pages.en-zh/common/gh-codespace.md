@@ -1,38 +1,42 @@
 # gh codespace
 
-## English
+## English introduction
 
 > Connect and manage your codespaces in GitHub.
 > More information: <https://cli.github.com/manual/gh_codespace>.
 
-- Create a codespace in GitHub interactively:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a codespace in GitHub interactively:
 
 `gh codespace create`
 
-- List all available codespaces:
+- EN (no matching Chinese example): List all available codespaces:
 
 `gh codespace list`
 
-- Connect to a codespace via SSH interactively:
+- EN (no matching Chinese example): Connect to a codespace via SSH interactively:
 
 `gh codespace ssh`
 
-- Transfer a specific file to a codespace interactively:
+- EN (no matching Chinese example): Transfer a specific file to a codespace interactively:
 
 `gh codespace cp {{path/to/source_file}} remote:{{path/to/remote_file}}`
 
-- List the ports of a codespace interactively:
+- EN (no matching Chinese example): List the ports of a codespace interactively:
 
 `gh codespace ports`
 
-- Display the logs from a codespace interactively:
+- EN (no matching Chinese example): Display the logs from a codespace interactively:
 
 `gh codespace logs`
 
-- Delete a codespace interactively:
+- EN (no matching Chinese example): Delete a codespace interactively:
 
 `gh codespace delete`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `gh codespace {{code|cp|create|delete|edit|...}} --help`

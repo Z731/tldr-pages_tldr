@@ -1,18 +1,22 @@
 # dphys-swapfile
 
-## English
+## English introduction
 
 > Manage the swap file on Debian-based Linux systems.
 > More information: <https://manpages.debian.org/latest/dphys-swapfile/dphys-swapfile.html>.
 
-- Disable the swap file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Disable the swap file:
 
 `dphys-swapfile swapoff`
 
-- Enable the swap file:
+- EN (no matching Chinese example): Enable the swap file:
 
 `dphys-swapfile swapon`
 
-- Create a new swap file:
+- EN (no matching Chinese example): Create a new swap file:
 
 `dphys-swapfile setup`

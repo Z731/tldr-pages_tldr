@@ -1,30 +1,34 @@
 # ionic
 
-## English
+## English introduction
 
 > A framework to build hybrid mobile apps.
 > More information: <https://ionicframework.com/docs/cli>.
 
-- Create a new project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new project:
 
 `ionic start`
 
-- Start a local dev server for app dev/testing:
+- EN (no matching Chinese example): Start a local dev server for app dev/testing:
 
 `ionic serve`
 
-- Generate new app component, directive, page, pipe, provider or tabs:
+- EN (no matching Chinese example): Generate new app component, directive, page, pipe, provider or tabs:
 
 `ionic g {{page}}`
 
-- Show versions of Ionic, Cordova, environment, etc.:
+- EN (no matching Chinese example): Show versions of Ionic, Cordova, environment, etc.:
 
 `ionic info`
 
-- Run app on an Android/iOS device:
+- EN (no matching Chinese example): Run app on an Android/iOS device:
 
 `ionic cordova run {{android|ios}} --device`
 
-- Check the health of an Ionic app:
+- EN (no matching Chinese example): Check the health of an Ionic app:
 
 `ionic doctor {{check}}`

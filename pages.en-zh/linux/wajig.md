@@ -1,38 +1,42 @@
 # wajig
 
-## English
+## English introduction
 
 > Simplified all-in-one-place system support tool for Debian-based systems.
 > More information: <https://wajig.togaware.com>.
 
-- Update the list of available packages and versions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update the list of available packages and versions:
 
 `wajig update`
 
-- Install a package, or update it to the latest available version:
+- EN (no matching Chinese example): Install a package, or update it to the latest available version:
 
 `wajig install {{package}}`
 
-- Remove a package and its configuration files:
+- EN (no matching Chinese example): Remove a package and its configuration files:
 
 `wajig purge {{package}}`
 
-- Perform an update and then a dist-upgrade:
+- EN (no matching Chinese example): Perform an update and then a dist-upgrade:
 
 `wajig daily-upgrade`
 
-- Display the sizes of installed packages:
+- EN (no matching Chinese example): Display the sizes of installed packages:
 
 `wajig sizes`
 
-- List the version and distribution for all installed packages:
+- EN (no matching Chinese example): List the version and distribution for all installed packages:
 
 `wajig versions`
 
-- List versions of upgradable packages:
+- EN (no matching Chinese example): List versions of upgradable packages:
 
 `wajig toupgrade`
 
-- Display packages which have some form of dependency on the given package:
+- EN (no matching Chinese example): Display packages which have some form of dependency on the given package:
 
 `wajig dependents {{package}}`

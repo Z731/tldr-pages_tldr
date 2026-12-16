@@ -1,18 +1,22 @@
 # xtrlock
 
-## English
+## English introduction
 
 > Lock the X display until the user supplies their password.
 > More information: <https://manned.org/xtrlock>.
 
-- Lock the display and show a padlock instead of the cursor:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Lock the display and show a padlock instead of the cursor:
 
 `xtrlock`
 
-- Display a blank screen as well as the padlock cursor:
+- EN (no matching Chinese example): Display a blank screen as well as the padlock cursor:
 
 `xtrlock -b`
 
-- Fork the xtrlock process and return immediately:
+- EN (no matching Chinese example): Fork the xtrlock process and return immediately:
 
 `xtrlock -f`

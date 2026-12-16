@@ -1,27 +1,29 @@
 # blkid
 
-## English
+## English introduction
 
 > Lists all recognized partitions and their Universally Unique Identifier (UUID).
 > More information: <https://manned.org/blkid>.
 
-- List all partitions:
-
-`sudo blkid`
-
-- List all partitions in a table, including current mountpoints:
-
-`sudo blkid -o list`
-
-## 中文
+## 中文介绍
 
 > 列出所有已识别的分区及其通用唯一标识符 (UUID)。
 > 更多信息：<https://manned.org/blkid>.
 
-- 列出所有分区：
+## Command examples
+
+- EN: List all partitions:
 
 `sudo blkid`
 
-- 列出表中的所有分区，包括当前挂载点：
+- 中文：列出所有分区：
+
+`sudo blkid`
+
+- EN: List all partitions in a table, including current mountpoints:
+
+`sudo blkid -o list`
+
+- 中文：列出表中的所有分区，包括当前挂载点：
 
 `sudo blkid -o list`

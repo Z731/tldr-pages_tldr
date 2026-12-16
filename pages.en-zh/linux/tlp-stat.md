@@ -1,19 +1,23 @@
 # tlp-stat
 
-## English
+## English introduction
 
 > A tool to generate TLP status reports.
 > See also `tlp`.
 > More information: <https://linrunner.de/tlp/usage/tlp-stat>.
 
-- Generate status report with configuration and all active settings:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate status report with configuration and all active settings:
 
 `sudo tlp-stat`
 
-- Show battery information:
+- EN (no matching Chinese example): Show battery information:
 
 `sudo tlp-stat -b`
 
-- Show configuration:
+- EN (no matching Chinese example): Show configuration:
 
 `sudo tlp-stat -c`

@@ -1,22 +1,26 @@
 # ignite
 
-## English
+## English introduction
 
 > A CLI for React Native boilerplates, plugins, generators, and more.
 > More information: <https://infinite.red/ignite>.
 
-- Create a new React Native project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new React Native project:
 
 `ignite new {{project_name}}`
 
-- Generate file from a plugin:
+- EN (no matching Chinese example): Generate file from a plugin:
 
 `ignite generate {{plugin_name}} {{path/to/file}}`
 
-- Add an Ignite plugin to the project:
+- EN (no matching Chinese example): Add an Ignite plugin to the project:
 
 `ignite add {{plugin_name}}`
 
-- Remove an Ignite plugin from the project:
+- EN (no matching Chinese example): Remove an Ignite plugin from the project:
 
 `ignite remove {{plugin_name}}`

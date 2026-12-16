@@ -1,26 +1,30 @@
 # inkmake
 
-## English
+## English introduction
 
 > GNU Makefile-style SVG exporting using Inkscape's backend.
 > More information: <https://github.com/wader/inkmake>.
 
-- Export an SVG file executing the specified Inkfile:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Export an SVG file executing the specified Inkfile:
 
 `inkmake {{path/to/Inkfile}}`
 
-- Execute an Inkfile and show detailed information:
+- EN (no matching Chinese example): Execute an Inkfile and show detailed information:
 
 `inkmake --verbose {{path/to/Inkfile}}`
 
-- Execute an Inkfile, specifying SVG input file(s) and an output file:
+- EN (no matching Chinese example): Execute an Inkfile, specifying SVG input file(s) and an output file:
 
 `inkmake --svg {{path/to/file.svg}} --out {{path/to/output_image}} {{path/to/Inkfile}}`
 
-- Specify a custom Inkscape binary to use as the backend:
+- EN (no matching Chinese example): Specify a custom Inkscape binary to use as the backend:
 
 `inkmake --inkscape {{/Applications/Inkscape.app/Contents/Resources/bin/inkscape}} {{path/to/Inkfile}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `inkmake --help`

@@ -1,38 +1,42 @@
 # twine
 
-## English
+## English introduction
 
 > Utility for publishing Python packages on PyPI.
 > More information: <https://twine.readthedocs.io/en/stable/#commands>.
 
-- Upload to PyPI:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Upload to PyPI:
 
 `twine upload dist/*`
 
-- Upload to the Test PyPI [r]epository to verify things look right:
+- EN (no matching Chinese example): Upload to the Test PyPI [r]epository to verify things look right:
 
 `twine upload -r testpypi dist/*`
 
-- Upload to PyPI with a specified [u]sername and [p]assword:
+- EN (no matching Chinese example): Upload to PyPI with a specified [u]sername and [p]assword:
 
 `twine upload -u {{username}} -p {{password}} dist/*`
 
-- Upload to an alternative repository URL:
+- EN (no matching Chinese example): Upload to an alternative repository URL:
 
 `twine upload --repository-url {{repository_url}} dist/*`
 
-- Check that your distribution's long description should render correctly on PyPI:
+- EN (no matching Chinese example): Check that your distribution's long description should render correctly on PyPI:
 
 `twine check dist/*`
 
-- Upload using a specific pypirc configuration file:
+- EN (no matching Chinese example): Upload using a specific pypirc configuration file:
 
 `twine upload --config-file {{configuration_file}} dist/*`
 
-- Continue uploading files if one already exists (only valid when uploading to PyPI):
+- EN (no matching Chinese example): Continue uploading files if one already exists (only valid when uploading to PyPI):
 
 `twine upload --skip-existing dist/*`
 
-- Upload to PyPI showing detailed information:
+- EN (no matching Chinese example): Upload to PyPI showing detailed information:
 
 `twine upload --verbose dist/*`

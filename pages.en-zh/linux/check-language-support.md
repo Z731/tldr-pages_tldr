@@ -1,18 +1,22 @@
 # check-language-support
 
-## English
+## English introduction
 
 > Display a list of missing language packages on Ubuntu.
 > More information: <https://manpages.ubuntu.com/manpages/latest/man1/check-language-support.html>.
 
-- Display a list of missing language packages based on installed software and enabled locales:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a list of missing language packages based on installed software and enabled locales:
 
 `check-language-support`
 
-- List packages for a specific locale:
+- EN (no matching Chinese example): List packages for a specific locale:
 
 `check-language-support --language {{en}}`
 
-- Display installed packages as well as missing ones:
+- EN (no matching Chinese example): Display installed packages as well as missing ones:
 
 `check-language-support --show-installed`

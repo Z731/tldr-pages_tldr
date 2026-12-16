@@ -1,38 +1,42 @@
 # synoupgrade
 
-## English
+## English introduction
 
 > Upgrade a Synology DiskStation Manager (DSM) from the command-line.
 > More information: <https://www.synology.com/dsm>.
 
-- Check if upgrades are available:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check if upgrades are available:
 
 `sudo synoupgrade --check`
 
-- Check for patches without upgrading the DSM version:
+- EN (no matching Chinese example): Check for patches without upgrading the DSM version:
 
 `sudo synoupgrade --check-smallupdate`
 
-- Download the latest upgrade available (use `--download-smallupdate` for patches):
+- EN (no matching Chinese example): Download the latest upgrade available (use `--download-smallupdate` for patches):
 
 `sudo synoupgrade --download`
 
-- Start the upgrade process:
+- EN (no matching Chinese example): Start the upgrade process:
 
 `sudo synoupgrade --start`
 
-- Upgrade to the latest version automatically:
+- EN (no matching Chinese example): Upgrade to the latest version automatically:
 
 `sudo synoupgrade --auto`
 
-- Apply patches without upgrading the DSM version automatically:
+- EN (no matching Chinese example): Apply patches without upgrading the DSM version automatically:
 
 `sudo synoupgrade --auto-smallupdate`
 
-- Upgrade the DSM using a patch file (should be an absolute path):
+- EN (no matching Chinese example): Upgrade the DSM using a patch file (should be an absolute path):
 
 `sudo synoupgrade --patch {{/path/to/file.pat}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `synoupgrade`

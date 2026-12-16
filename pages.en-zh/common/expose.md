@@ -1,30 +1,34 @@
 # expose
 
-## English
+## English introduction
 
 > An open source tunnel application for sharing websites.
 > More information: <https://beyondco.de/docs/expose>.
 
-- Register your authentication token:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Register your authentication token:
 
 `expose token {{token}}`
 
-- Share the current working directory:
+- EN (no matching Chinese example): Share the current working directory:
 
 `expose`
 
-- Share the current working directory with a specific subdomain:
+- EN (no matching Chinese example): Share the current working directory with a specific subdomain:
 
 `expose --subdomain={{subdomain}}`
 
-- Share a local URL:
+- EN (no matching Chinese example): Share a local URL:
 
 `expose share {{url}}`
 
-- Run the Expose server:
+- EN (no matching Chinese example): Run the Expose server:
 
 `expose serve`
 
-- Run the Expose server with a specific hostname:
+- EN (no matching Chinese example): Run the Expose server with a specific hostname:
 
 `expose serve {{hostname}}`

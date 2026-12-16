@@ -1,18 +1,22 @@
 # xml list
 
-## English
+## English introduction
 
 > List a directory's contents (like `ls`) in XML format.
 > More information: <https://xmlstar.sourceforge.net/docs.php>.
 
-- Write the current directory's listing to an XML document:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Write the current directory's listing to an XML document:
 
 `xml list > {{path/to/dir_list.xml}}`
 
-- Write the specified directory's listing to an XML document:
+- EN (no matching Chinese example): Write the specified directory's listing to an XML document:
 
 `xml list {{path/to/directory}} > {{path/to/dir_list.xml}}`
 
-- Display help for the `list` subcommand:
+- EN (no matching Chinese example): Display help for the `list` subcommand:
 
 `xml list --help`

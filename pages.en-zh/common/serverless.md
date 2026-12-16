@@ -1,31 +1,35 @@
 # serverless
 
-## English
+## English introduction
 
 > Toolkit for deploying and operating serverless architectures on AWS, Google Cloud, Azure and IBM OpenWhisk.
 > Commands can be run either using the `serverless` command or its alias, `sls`.
 > More information: <https://serverless.com/>.
 
-- Create a serverless project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a serverless project:
 
 `serverless create`
 
-- Create a serverless project from a template:
+- EN (no matching Chinese example): Create a serverless project from a template:
 
 `serverless create --template {{template_name}}`
 
-- Deploy to a cloud provider:
+- EN (no matching Chinese example): Deploy to a cloud provider:
 
 `serverless deploy`
 
-- Display information about a serverless project:
+- EN (no matching Chinese example): Display information about a serverless project:
 
 `serverless info`
 
-- Invoke a deployed function:
+- EN (no matching Chinese example): Invoke a deployed function:
 
 `serverless invoke -f {{function_name}}`
 
-- Follow the logs for a project:
+- EN (no matching Chinese example): Follow the logs for a project:
 
 `serverless logs -t`

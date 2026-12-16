@@ -1,30 +1,34 @@
 # terraform
 
-## English
+## English introduction
 
 > Create and deploy infrastructure as code to cloud providers.
 > More information: <https://www.terraform.io/>.
 
-- Initialize a new or existing Terraform configuration:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new or existing Terraform configuration:
 
 `terraform init`
 
-- Verify that the configuration files are syntactically valid:
+- EN (no matching Chinese example): Verify that the configuration files are syntactically valid:
 
 `terraform validate`
 
-- Format configuration according to Terraform language style conventions:
+- EN (no matching Chinese example): Format configuration according to Terraform language style conventions:
 
 `terraform fmt`
 
-- Generate and show an execution plan:
+- EN (no matching Chinese example): Generate and show an execution plan:
 
 `terraform plan`
 
-- Build or change infrastructure:
+- EN (no matching Chinese example): Build or change infrastructure:
 
 `terraform apply`
 
-- Destroy Terraform-managed infrastructure:
+- EN (no matching Chinese example): Destroy Terraform-managed infrastructure:
 
 `terraform destroy`

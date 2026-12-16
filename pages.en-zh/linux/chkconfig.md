@@ -1,30 +1,34 @@
 # chkconfig
 
-## English
+## English introduction
 
 > Manage the runlevel of services on CentOS 6.
 > More information: <https://manned.org/chkconfig>.
 
-- List services with runlevel:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List services with runlevel:
 
 `chkconfig --list`
 
-- Show a service's runlevel:
+- EN (no matching Chinese example): Show a service's runlevel:
 
 `chkconfig --list {{ntpd}}`
 
-- Enable service at boot:
+- EN (no matching Chinese example): Enable service at boot:
 
 `chkconfig {{sshd}} on`
 
-- Enable service at boot for runlevels 2, 3, 4, and 5:
+- EN (no matching Chinese example): Enable service at boot for runlevels 2, 3, 4, and 5:
 
 `chkconfig --level {{2345}} {{sshd}} on`
 
-- Disable service at boot:
+- EN (no matching Chinese example): Disable service at boot:
 
 `chkconfig {{ntpd}} off`
 
-- Disable service at boot for runlevel 3:
+- EN (no matching Chinese example): Disable service at boot for runlevel 3:
 
 `chkconfig --level {{3}} {{ntpd}} off`

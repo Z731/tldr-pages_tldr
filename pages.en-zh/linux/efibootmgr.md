@@ -1,26 +1,30 @@
 # efibootmgr
 
-## English
+## English introduction
 
 > Manipulate the UEFI Boot Manager.
 > More information: <https://manned.org/efibootmgr>.
 
-- List the current settings then bootnums with their name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List the current settings then bootnums with their name:
 
 `efibootmgr`
 
-- List the filepaths:
+- EN (no matching Chinese example): List the filepaths:
 
 `efibootmgr -v`
 
-- Add UEFI Shell v2 as a boot option:
+- EN (no matching Chinese example): Add UEFI Shell v2 as a boot option:
 
 `sudo efibootmgr -c -d {{/dev/sda1}} -l {{\EFI\tools\Shell.efi}} -L "{{UEFI Shell}}"`
 
-- Change the current boot order:
+- EN (no matching Chinese example): Change the current boot order:
 
 `sudo efibootmgr -o {{0002,0008,0001,0005}}`
 
-- Delete a boot option:
+- EN (no matching Chinese example): Delete a boot option:
 
 `sudo efibootmgr -b {{0008}} --delete-bootnum`

@@ -1,18 +1,22 @@
 # recsel
 
-## English
+## English introduction
 
 > Print records from a recfile: a human-editable, plain text database.
 > More information: <https://www.gnu.org/software/recutils/manual/recutils.html>.
 
-- Extract name and version field:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Extract name and version field:
 
 `recsel -p name,version {{data.rec}}`
 
-- Use "~" to match a string with a given regular expression:
+- EN (no matching Chinese example): Use "~" to match a string with a given regular expression:
 
 `recsel -e "{{field_name}} ~ '{{regular_expression}}' {{data.rec}}"`
 
-- Use a predicate to match a name and a version:
+- EN (no matching Chinese example): Use a predicate to match a name and a version:
 
 `recsel -e "name ~ '{{regular_expression}}' && version ~ '{{regular_expression}}'" {{data.rec}}`

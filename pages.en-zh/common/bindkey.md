@@ -1,22 +1,26 @@
 # bindkey
 
-## English
+## English introduction
 
 > Add keybindings to Z-Shell.
 > More information: <https://zsh.sourceforge.io/Guide/zshguide04.html>.
 
-- Bind a hotkey to a specific command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Bind a hotkey to a specific command:
 
 `bindkey "{{^k}}" {{kill-line}}`
 
-- Bind a hotkey to a specific key sequence:
+- EN (no matching Chinese example): Bind a hotkey to a specific key sequence:
 
 `bindkey -s '^o' 'cd ..\n'`
 
-- View keymaps:
+- EN (no matching Chinese example): View keymaps:
 
 `bindkey -l`
 
-- View the hotkey in a keymap:
+- EN (no matching Chinese example): View the hotkey in a keymap:
 
 `bindkey -M main`

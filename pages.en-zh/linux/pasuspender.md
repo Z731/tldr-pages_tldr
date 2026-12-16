@@ -1,10 +1,14 @@
 # pasuspender
 
-## English
+## English introduction
 
 > Temporarily suspends `pulseaudio` while another command is running to allow access to alsa.
 > More information: <https://manned.org/pasuspender>.
 
-- Suspend PulseAudio while running `jackd`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Suspend PulseAudio while running `jackd`:
 
 `pasuspender -- {{jackd -d alsa --device hw:0}}`

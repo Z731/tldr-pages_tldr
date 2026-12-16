@@ -1,22 +1,26 @@
 # calendar
 
-## English
+## English introduction
 
 > Display upcoming events from a calendar file.
 > More information: <https://www.commandlinux.com/man-page/man1/calendar.1.html>.
 
-- Show events for today and tomorrow (or the weekend on Friday) from the default calendar:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show events for today and tomorrow (or the weekend on Friday) from the default calendar:
 
 `calendar`
 
-- Look [A]head, showing events for the next 30 days:
+- EN (no matching Chinese example): Look [A]head, showing events for the next 30 days:
 
 `calendar -A {{30}}`
 
-- Look [B]ack, showing events for the previous 7 days:
+- EN (no matching Chinese example): Look [B]ack, showing events for the previous 7 days:
 
 `calendar -B {{7}}`
 
-- Show events from a custom calendar [f]ile:
+- EN (no matching Chinese example): Show events from a custom calendar [f]ile:
 
 `calendar -f {{path/to/file}}`

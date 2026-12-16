@@ -1,31 +1,35 @@
 # lb
 
-## English
+## English introduction
 
 > A tool for managing a blog contained in the current directory.
 > Drafts and posts to operate on are selected interactively when running the commands.
 > More information: <https://github.com/LukeSmithxyz/lb>.
 
-- Make a new draft:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Make a new draft:
 
 `lb new`
 
-- Edit a draft:
+- EN (no matching Chinese example): Edit a draft:
 
 `lb edit`
 
-- Delete a draft:
+- EN (no matching Chinese example): Delete a draft:
 
 `lb trash`
 
-- Publish a draft:
+- EN (no matching Chinese example): Publish a draft:
 
 `lb publish`
 
-- Delete a published post:
+- EN (no matching Chinese example): Delete a published post:
 
 `lb delete`
 
-- Unpublish a published post to edit it as a draft again:
+- EN (no matching Chinese example): Unpublish a published post to edit it as a draft again:
 
 `lb revise`

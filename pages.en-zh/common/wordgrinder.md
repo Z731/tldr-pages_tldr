@@ -1,18 +1,22 @@
 # wordgrinder
 
-## English
+## English introduction
 
 > Command-line word processor.
 > More information: <https://cowlark.com/wordgrinder>.
 
-- Start wordgrinder (loads a blank document by default):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start wordgrinder (loads a blank document by default):
 
 `wordgrinder`
 
-- Open a given file:
+- EN (no matching Chinese example): Open a given file:
 
 `wordgrinder {{filename}}`
 
-- Show the menu:
+- EN (no matching Chinese example): Show the menu:
 
 `Alt + M`

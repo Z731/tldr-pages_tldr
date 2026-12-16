@@ -1,22 +1,26 @@
 # live-server
 
-## English
+## English introduction
 
 > A simple development HTTP server with live reload capability.
 > More information: <https://github.com/tapio/live-server>.
 
-- Serve an `index.html` file and reload on changes:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Serve an `index.html` file and reload on changes:
 
 `live-server`
 
-- Specify a port (default is 8080) from which to serve a file:
+- EN (no matching Chinese example): Specify a port (default is 8080) from which to serve a file:
 
 `live-server --port={{8081}}`
 
-- Specify a given file to serve:
+- EN (no matching Chinese example): Specify a given file to serve:
 
 `live-server --open={{about.html}}`
 
-- Proxy all requests for ROUTE to URL:
+- EN (no matching Chinese example): Proxy all requests for ROUTE to URL:
 
 `live-server --proxy={{/}}:{{http:localhost:3000}}`

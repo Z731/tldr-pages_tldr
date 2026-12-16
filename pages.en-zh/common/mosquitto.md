@@ -1,22 +1,26 @@
 # mosquitto
 
-## English
+## English introduction
 
 > An MQTT broker.
 > More information: <https://mosquitto.org/>.
 
-- Start mosquitto:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start mosquitto:
 
 `mosquitto`
 
-- Specify a configuration file to use:
+- EN (no matching Chinese example): Specify a configuration file to use:
 
 `mosquitto --config-file {{path/to/file.conf}}`
 
-- Listen on a specific port:
+- EN (no matching Chinese example): Listen on a specific port:
 
 `mosquitto --port {{8883}}`
 
-- Daemonize by forking into the background:
+- EN (no matching Chinese example): Daemonize by forking into the background:
 
 `mosquitto --daemon`

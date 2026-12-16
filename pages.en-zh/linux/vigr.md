@@ -1,14 +1,18 @@
 # vigr
 
-## English
+## English introduction
 
 > Edit the group file.
 > More information: <https://manned.org/vigr>.
 
-- Edit the group file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Edit the group file:
 
 `vigr`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `vigr --version`

@@ -1,22 +1,26 @@
 # latte-dock
 
-## English
+## English introduction
 
 > Replacement dock for Plasma desktop.
 > More information: <https://github.com/KDE/latte-dock>.
 
-- Clear QML cache:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Clear QML cache:
 
 `latte-dock --clear-cache`
 
-- Import and load default layout on startup:
+- EN (no matching Chinese example): Import and load default layout on startup:
 
 `latte-dock --default-layout`
 
-- Load a specific layout on startup:
+- EN (no matching Chinese example): Load a specific layout on startup:
 
 `latte-dock --layout {{layout_name}}`
 
-- Import and load a specific layout:
+- EN (no matching Chinese example): Import and load a specific layout:
 
 `latte-dock --import-layout {{path/to/file}}`

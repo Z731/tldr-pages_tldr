@@ -1,26 +1,30 @@
 # lein
 
-## English
+## English introduction
 
 > Manage Clojure projects with declarative configuration.
 > More information: <https://leiningen.org>.
 
-- Generate scaffolding for a new project based on a template:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate scaffolding for a new project based on a template:
 
 `lein new {{template_name}} {{project_name}}`
 
-- Start a REPL session either with the project or standalone:
+- EN (no matching Chinese example): Start a REPL session either with the project or standalone:
 
 `lein repl`
 
-- Run the project's `-main` function with optional args:
+- EN (no matching Chinese example): Run the project's `-main` function with optional args:
 
 `lein run {{args}}`
 
-- Run the project's tests:
+- EN (no matching Chinese example): Run the project's tests:
 
 `lein test`
 
-- Package up the project files and all its dependencies into a jar file:
+- EN (no matching Chinese example): Package up the project files and all its dependencies into a jar file:
 
 `lein uberjar`

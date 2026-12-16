@@ -1,26 +1,30 @@
 # getent
 
-## English
+## English introduction
 
 > Get entries from Name Service Switch libraries.
 > More information: <https://manned.org/getent>.
 
-- Get list of all groups:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Get list of all groups:
 
 `getent group`
 
-- See the members of a group:
+- EN (no matching Chinese example): See the members of a group:
 
 `getent group {{group_name}}`
 
-- Get list of all services:
+- EN (no matching Chinese example): Get list of all services:
 
 `getent services`
 
-- Find a username by UID:
+- EN (no matching Chinese example): Find a username by UID:
 
 `getent passwd 1000`
 
-- Perform a reverse DNS lookup:
+- EN (no matching Chinese example): Perform a reverse DNS lookup:
 
 `getent hosts {{host}}`

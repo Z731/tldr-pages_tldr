@@ -1,30 +1,34 @@
 # ani-cli
 
-## English
+## English introduction
 
 > A cli to browse and watch anime.
 > More information: <https://github.com/pystardust/ani-cli>.
 
-- Search anime by name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search anime by name:
 
 `ani-cli "{{anime_name}}"`
 
-- Download episode:
+- EN (no matching Chinese example): Download episode:
 
 `ani-cli -d "{{anime_name}}"`
 
-- Use VLC as the media player:
+- EN (no matching Chinese example): Use VLC as the media player:
 
 `ani-cli -v "{{anime_name}}"`
 
-- Specify episode to watch:
+- EN (no matching Chinese example): Specify episode to watch:
 
 `ani-cli -a {{episode_number}} "{{anime_name}}"`
 
-- Continue watching anime from history:
+- EN (no matching Chinese example): Continue watching anime from history:
 
 `ani-cli -c`
 
-- Update `ani-cli`:
+- EN (no matching Chinese example): Update `ani-cli`:
 
 `ani-cli -U`

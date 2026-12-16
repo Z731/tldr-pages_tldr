@@ -1,22 +1,26 @@
 # choco apikey
 
-## English
+## English introduction
 
 > Manage API keys for Chocolatey sources.
 > More information: <https://chocolatey.org/docs/commands-apikey>.
 
-- Display a list of sources and their API keys:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a list of sources and their API keys:
 
 `choco apikey`
 
-- Display a specific source and its API key:
+- EN (no matching Chinese example): Display a specific source and its API key:
 
 `choco apikey --source "{{source_url}}"`
 
-- Set an API key for a source:
+- EN (no matching Chinese example): Set an API key for a source:
 
 `choco apikey --source "{{source_url}}" --key "{{api_key}}"`
 
-- Remove an API key for a source:
+- EN (no matching Chinese example): Remove an API key for a source:
 
 `choco apikey --source "{{source_url}}" --remove`

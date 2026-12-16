@@ -1,18 +1,22 @@
 # pueue reset
 
-## English
+## English introduction
 
 > Kill everything and reset.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Kill all tasks and remove everything (logs, status, groups, task IDs):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Kill all tasks and remove everything (logs, status, groups, task IDs):
 
 `pueue reset`
 
-- Kill all tasks, terminate their children, and reset everything:
+- EN (no matching Chinese example): Kill all tasks, terminate their children, and reset everything:
 
 `pueue reset --children`
 
-- Reset without asking for confirmation:
+- EN (no matching Chinese example): Reset without asking for confirmation:
 
 `pueue reset --force`

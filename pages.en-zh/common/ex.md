@@ -1,35 +1,39 @@
 # ex
 
-## English
+## English introduction
 
 > Command-line text editor.
 > See also: `vim`.
 > More information: <https://www.vim.org>.
 
-- Open a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a file:
 
 `ex {{path/to/file}}`
 
-- Save and Quit:
+- EN (no matching Chinese example): Save and Quit:
 
 `wq<Enter>`
 
-- Undo the last operation:
+- EN (no matching Chinese example): Undo the last operation:
 
 `undo<Enter>`
 
-- Search for a pattern in the file:
+- EN (no matching Chinese example): Search for a pattern in the file:
 
 `/{{search_pattern}}<Enter>`
 
-- Perform a regular expression substitution in the whole file:
+- EN (no matching Chinese example): Perform a regular expression substitution in the whole file:
 
 `%s/{{regular_expression}}/{{replacement}}/g<Enter>`
 
-- Insert text:
+- EN (no matching Chinese example): Insert text:
 
 `i<Enter>{{text}}<C-c>`
 
-- Switch to Vim:
+- EN (no matching Chinese example): Switch to Vim:
 
 `visual<Enter>`

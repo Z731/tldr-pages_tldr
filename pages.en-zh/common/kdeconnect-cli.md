@@ -1,38 +1,42 @@
 # kdeconnect-cli
 
-## English
+## English introduction
 
 > KDE's Connect CLI.
 > More information: <https://kdeconnect.kde.org>.
 
-- List all devices:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all devices:
 
 `kdeconnect-cli --list-devices`
 
-- List available (paired and reachable) devices:
+- EN (no matching Chinese example): List available (paired and reachable) devices:
 
 `kdeconnect-cli --list-available`
 
-- Request pairing with a specific device, specifying its ID:
+- EN (no matching Chinese example): Request pairing with a specific device, specifying its ID:
 
 `kdeconnect-cli --pair --device {{device_id}}`
 
-- Ring a device, specifying its name:
+- EN (no matching Chinese example): Ring a device, specifying its name:
 
 `kdeconnect-cli --ring --name "{{device_name}}"`
 
-- Share an URL or file with a paired device, specifying its ID:
+- EN (no matching Chinese example): Share an URL or file with a paired device, specifying its ID:
 
 `kdeconnect-cli --share {{url|path/to/file}} --device {{device_id}}`
 
-- Send an SMS with an optional attachment to a specific number:
+- EN (no matching Chinese example): Send an SMS with an optional attachment to a specific number:
 
 `kdeconnect-cli --name "{{device_name}}" --send-sms "{{message}}" --destination {{phone_number}} --attachment {{path/to/file}}`
 
-- Unlock a specific device:
+- EN (no matching Chinese example): Unlock a specific device:
 
 `kdeconnect-cli --name "{{device_name}}" --unlock`
 
-- Simulate a key press on a specific device:
+- EN (no matching Chinese example): Simulate a key press on a specific device:
 
 `kdeconnect-cli --name "{{device_name}}" --send-keys {{key}}`

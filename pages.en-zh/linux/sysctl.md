@@ -1,26 +1,30 @@
 # sysctl
 
-## English
+## English introduction
 
 > List and change kernel runtime variables.
 > More information: <https://manned.org/sysctl.8>.
 
-- Show all available variables and their values:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show all available variables and their values:
 
 `sysctl -a`
 
-- Set a changeable kernel state variable:
+- EN (no matching Chinese example): Set a changeable kernel state variable:
 
 `sysctl -w {{section.tunable}}={{value}}`
 
-- Get currently open file handlers:
+- EN (no matching Chinese example): Get currently open file handlers:
 
 `sysctl fs.file-nr`
 
-- Get limit for simultaneous open files:
+- EN (no matching Chinese example): Get limit for simultaneous open files:
 
 `sysctl fs.file-max`
 
-- Apply changes from `/etc/sysctl.conf`:
+- EN (no matching Chinese example): Apply changes from `/etc/sysctl.conf`:
 
 `sysctl -p`

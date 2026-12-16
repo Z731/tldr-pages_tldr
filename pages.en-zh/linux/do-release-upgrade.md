@@ -1,18 +1,22 @@
 # do-release-upgrade
 
-## English
+## English introduction
 
 > The Ubuntu release upgrader.
 > More information: <https://ubuntu.com/server/docs/upgrade-introduction>.
 
-- Upgrade to the latest release:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Upgrade to the latest release:
 
 `sudo do-release-upgrade`
 
-- Upgrade to the latest development release:
+- EN (no matching Chinese example): Upgrade to the latest development release:
 
 `sudo do-release-upgrade --devel-release`
 
-- Upgrade to the latest proposed release:
+- EN (no matching Chinese example): Upgrade to the latest proposed release:
 
 `sudo do-release-upgrade --proposed`

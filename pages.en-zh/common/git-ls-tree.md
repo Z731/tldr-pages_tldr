@@ -1,18 +1,22 @@
 # git ls-tree
 
-## English
+## English introduction
 
 > List the contents of a tree object.
 > More information: <https://git-scm.com/docs/git-ls-tree>.
 
-- List the contents of the tree on a branch:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List the contents of the tree on a branch:
 
 `git ls-tree {{branch_name}}`
 
-- List the contents of the tree on a commit, recursing into subtrees:
+- EN (no matching Chinese example): List the contents of the tree on a commit, recursing into subtrees:
 
 `git ls-tree -r {{commit_hash}}`
 
-- List only the filenames of the tree on a commit:
+- EN (no matching Chinese example): List only the filenames of the tree on a commit:
 
 `git ls-tree --name-only {{commit_hash}}`

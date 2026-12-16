@@ -1,14 +1,18 @@
 # time
 
-## English
+## English introduction
 
 > Display or set the system time.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/time>.
 
-- Display the current system time and prompt to enter a new time (leave empty to keep unchanged):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the current system time and prompt to enter a new time (leave empty to keep unchanged):
 
 `time`
 
-- Display the current system time without prompting for a new time:
+- EN (no matching Chinese example): Display the current system time without prompting for a new time:
 
 `time /t`

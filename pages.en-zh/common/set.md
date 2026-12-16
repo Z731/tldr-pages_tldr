@@ -1,26 +1,30 @@
 # set
 
-## English
+## English introduction
 
 > Display, set or unset values of shell attributes and positional parameters.
 > More information: <https://manned.org/set>.
 
-- Display the names and values of shell variables:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the names and values of shell variables:
 
 `set`
 
-- Mark variables that are modified or created for export:
+- EN (no matching Chinese example): Mark variables that are modified or created for export:
 
 `set -a`
 
-- Notify of job termination immediately:
+- EN (no matching Chinese example): Notify of job termination immediately:
 
 `set -b`
 
-- Set various options, e.g. enable `vi` style line editing:
+- EN (no matching Chinese example): Set various options, e.g. enable `vi` style line editing:
 
 `set -o {{vi}}`
 
-- Set the shell to exit as soon as the first error is encountered (mostly used in scripts):
+- EN (no matching Chinese example): Set the shell to exit as soon as the first error is encountered (mostly used in scripts):
 
 `set -e`

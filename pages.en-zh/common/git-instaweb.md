@@ -1,34 +1,38 @@
 # git instaweb
 
-## English
+## English introduction
 
 > Helper to launch a GitWeb server.
 > More information: <https://git-scm.com/docs/git-instaweb>.
 
-- Launch a GitWeb server for the current Git repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch a GitWeb server for the current Git repository:
 
 `git instaweb --start`
 
-- Listen only on localhost:
+- EN (no matching Chinese example): Listen only on localhost:
 
 `git instaweb --start --local`
 
-- Listen on a specific port:
+- EN (no matching Chinese example): Listen on a specific port:
 
 `git instaweb --start --port {{1234}}`
 
-- Use a specified HTTP daemon:
+- EN (no matching Chinese example): Use a specified HTTP daemon:
 
 `git instaweb --start --httpd {{lighttpd|apache2|mongoose|plackup|webrick}}`
 
-- Also auto-launch a web browser:
+- EN (no matching Chinese example): Also auto-launch a web browser:
 
 `git instaweb --start --browser`
 
-- Stop the currently running GitWeb server:
+- EN (no matching Chinese example): Stop the currently running GitWeb server:
 
 `git instaweb --stop`
 
-- Restart the currently running GitWeb server:
+- EN (no matching Chinese example): Restart the currently running GitWeb server:
 
 `git instaweb --restart`

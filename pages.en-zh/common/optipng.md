@@ -1,30 +1,34 @@
 # optipng
 
-## English
+## English introduction
 
 > PNG file optimization utility.
 > More information: <https://optipng.sourceforge.net>.
 
-- Compress a PNG with default settings:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compress a PNG with default settings:
 
 `optipng {{path/to/file.png}}`
 
-- Compress a PNG with the best compression:
+- EN (no matching Chinese example): Compress a PNG with the best compression:
 
 `optipng -o{{7}} {{path/to/file.png}}`
 
-- Compress a PNG with the fastest compression:
+- EN (no matching Chinese example): Compress a PNG with the fastest compression:
 
 `optipng -o{{0}} {{path/to/file.png}}`
 
-- Compress a PNG and add interlacing:
+- EN (no matching Chinese example): Compress a PNG and add interlacing:
 
 `optipng -i {{1}} {{path/to/file.png}}`
 
-- Compress a PNG and preserve all metadata (including file timestamps):
+- EN (no matching Chinese example): Compress a PNG and preserve all metadata (including file timestamps):
 
 `optipng -preserve {{path/to/file.png}}`
 
-- Compress a PNG and remove all metadata:
+- EN (no matching Chinese example): Compress a PNG and remove all metadata:
 
 `optipng -strip all {{path/to/file.png}}`

@@ -1,38 +1,42 @@
 # zig
 
-## English
+## English introduction
 
 > The Zig compiler and toolchain.
 > More information: <https://ziglang.org>.
 
-- Compile the project in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compile the project in the current directory:
 
 `zig build`
 
-- Compile and run the project in the current directory:
+- EN (no matching Chinese example): Compile and run the project in the current directory:
 
 `zig build run`
 
-- Initialize a `zig build` application:
+- EN (no matching Chinese example): Initialize a `zig build` application:
 
 `zig init-exe`
 
-- Initialize a `zig build` library:
+- EN (no matching Chinese example): Initialize a `zig build` library:
 
 `zig init-lib`
 
-- Create and run a test build:
+- EN (no matching Chinese example): Create and run a test build:
 
 `zig test {{path/to/file.zig}}`
 
-- Reformat Zig source into canonical form:
+- EN (no matching Chinese example): Reformat Zig source into canonical form:
 
 `zig fmt {{path/to/file.zig}}`
 
-- Use Zig as a drop-in C compiler:
+- EN (no matching Chinese example): Use Zig as a drop-in C compiler:
 
 `zig cc {{path/to/file.c}}`
 
-- Use Zig as a drop-in C++ compiler:
+- EN (no matching Chinese example): Use Zig as a drop-in C++ compiler:
 
 `zig c++ {{path/to/file.cpp}}`

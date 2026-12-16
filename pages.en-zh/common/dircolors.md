@@ -1,26 +1,30 @@
 # dircolors
 
-## English
+## English introduction
 
 > Output commands to set the LS_COLOR environment variable and style `ls`, `dir`, etc.
 > More information: <https://www.gnu.org/software/coreutils/dircolors>.
 
-- Output commands to set LS_COLOR using default colors:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Output commands to set LS_COLOR using default colors:
 
 `dircolors`
 
-- Output commands to set LS_COLOR using colors from a file:
+- EN (no matching Chinese example): Output commands to set LS_COLOR using colors from a file:
 
 `dircolors {{path/to/file}}`
 
-- Output commands for Bourne shell:
+- EN (no matching Chinese example): Output commands for Bourne shell:
 
 `dircolors --bourne-shell`
 
-- Output commands for C shell:
+- EN (no matching Chinese example): Output commands for C shell:
 
 `dircolors --c-shell`
 
-- View the default colors for file types and extensions:
+- EN (no matching Chinese example): View the default colors for file types and extensions:
 
 `dircolors --print-data`

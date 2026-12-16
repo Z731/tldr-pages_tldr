@@ -1,38 +1,42 @@
 # gh extension
 
-## English
+## English introduction
 
 > Manage extensions for the GitHub CLI.
 > More information: <https://cli.github.com/manual/gh_extension>.
 
-- Initialize a new GitHub CLI extension project in a directory of the same name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new GitHub CLI extension project in a directory of the same name:
 
 `gh extension create {{extension_name}}`
 
-- Install an extension from a GitHub repository:
+- EN (no matching Chinese example): Install an extension from a GitHub repository:
 
 `gh extension install {{owner}}/{{repository}}`
 
-- List installed extensions:
+- EN (no matching Chinese example): List installed extensions:
 
 `gh extension list`
 
-- Upgrade a specific extension:
+- EN (no matching Chinese example): Upgrade a specific extension:
 
 `gh extension upgrade {{extension_name}}`
 
-- Upgrade all extensions:
+- EN (no matching Chinese example): Upgrade all extensions:
 
 `gh extension upgrade --all`
 
-- List installed extensions:
+- EN (no matching Chinese example): List installed extensions:
 
 `gh extension list`
 
-- Remove an extension:
+- EN (no matching Chinese example): Remove an extension:
 
 `gh extension remove {{extension_name}}`
 
-- Display help about a subcommand:
+- EN (no matching Chinese example): Display help about a subcommand:
 
 `gh extension {{subcommand}} --help`

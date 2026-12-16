@@ -1,22 +1,26 @@
 # fswebcam
 
-## English
+## English introduction
 
 > Small and simple webcam for *nix.
 > More information: <https://www.sanslogic.co.uk/fswebcam>.
 
-- Take a picture:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Take a picture:
 
 `fswebcam {{filename}}`
 
-- Take a picture with custom resolution:
+- EN (no matching Chinese example): Take a picture with custom resolution:
 
 `fswebcam -r {{width}}x{{height}} {{filename}}`
 
-- Take a picture from selected device(Default is `/dev/video0`):
+- EN (no matching Chinese example): Take a picture from selected device(Default is `/dev/video0`):
 
 `fswebcam -d {{device}} {{filename}}`
 
-- Take a picture with timestamp(timestamp string is formatted by strftime):
+- EN (no matching Chinese example): Take a picture with timestamp(timestamp string is formatted by strftime):
 
 `fswebcam --timestamp {{timestamp}} {{filename}}`

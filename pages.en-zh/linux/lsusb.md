@@ -1,26 +1,30 @@
 # lsusb
 
-## English
+## English introduction
 
 > Display information about USB buses and devices connected to them.
 > More information: <https://manned.org/lsusb>.
 
-- List all the USB devices available:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all the USB devices available:
 
 `lsusb`
 
-- List the USB hierarchy as a tree:
+- EN (no matching Chinese example): List the USB hierarchy as a tree:
 
 `lsusb -t`
 
-- List verbose information about USB devices:
+- EN (no matching Chinese example): List verbose information about USB devices:
 
 `lsusb --verbose`
 
-- List detailed information about a USB device:
+- EN (no matching Chinese example): List detailed information about a USB device:
 
 `lsusb -D {{device}}`
 
-- List devices with a specified vendor and product ID only:
+- EN (no matching Chinese example): List devices with a specified vendor and product ID only:
 
 `lsusb -d {{vendor}}:{{product}}`

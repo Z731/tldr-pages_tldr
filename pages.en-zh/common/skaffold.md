@@ -1,26 +1,30 @@
 # skaffold
 
-## English
+## English introduction
 
 > A tool that facilitates continuous development for Kubernetes applications.
 > More information: <https://skaffold.dev>.
 
-- Build the artifacts:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Build the artifacts:
 
 `skaffold build -f {{skaffold.yaml}}`
 
-- Build and deploy your app every time your code changes:
+- EN (no matching Chinese example): Build and deploy your app every time your code changes:
 
 `skaffold dev -f {{skaffold.yaml}}`
 
-- Run a pipeline file:
+- EN (no matching Chinese example): Run a pipeline file:
 
 `skaffold run -f {{skaffold.yaml}}`
 
-- Run a diagnostic on Skaffold:
+- EN (no matching Chinese example): Run a diagnostic on Skaffold:
 
 `skaffold diagnose -f {{skaffold.yaml}}`
 
-- Deploy the artifacts:
+- EN (no matching Chinese example): Deploy the artifacts:
 
 `skaffold deploy -f {{skaffold.yaml}}`

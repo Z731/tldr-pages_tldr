@@ -1,15 +1,19 @@
 # dconf read
 
-## English
+## English introduction
 
 > Read key values from dconf databases.
 > See also: `dconf`.
 > More information: <https://manned.org/dconf>.
 
-- Print a specific key value:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print a specific key value:
 
 `dconf read {{/path/to/key}}`
 
-- Print a specific key [d]efault value:
+- EN (no matching Chinese example): Print a specific key [d]efault value:
 
 `dconf read -d {{/path/to/key}}`

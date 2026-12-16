@@ -1,18 +1,22 @@
 # uuidd
 
-## English
+## English introduction
 
 > Daemon for generating UUIDs.
 > More information: <https://manned.org/uuidd>.
 
-- Generate a random UUID:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a random UUID:
 
 `uuidd --random`
 
-- Generate a bulk number of random UUIDs:
+- EN (no matching Chinese example): Generate a bulk number of random UUIDs:
 
 `uuidd --random --uuids {{number_of_uuids}}`
 
-- Generate a time-based UUID, based on the current time and MAC address of the system:
+- EN (no matching Chinese example): Generate a time-based UUID, based on the current time and MAC address of the system:
 
 `uuidd --time`

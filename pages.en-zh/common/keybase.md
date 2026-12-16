@@ -1,34 +1,38 @@
 # keybase
 
-## English
+## English introduction
 
 > Key directory that maps social media identities to encryption keys in a publicly auditable manner.
 > More information: <https://keybase.io/docs/command_line>.
 
-- Follow another user:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Follow another user:
 
 `keybase follow {{username}}`
 
-- Add a new proof:
+- EN (no matching Chinese example): Add a new proof:
 
 `keybase prove {{service}} {{service_username}}`
 
-- Sign a file:
+- EN (no matching Chinese example): Sign a file:
 
 `keybase sign --infile {{input_file}} --outfile {{output_file}}`
 
-- Verify a signed file:
+- EN (no matching Chinese example): Verify a signed file:
 
 `keybase verify --infile {{input_file}} --outfile {{output_file}}`
 
-- Encrypt a file:
+- EN (no matching Chinese example): Encrypt a file:
 
 `keybase encrypt --infile {{input_file}} --outfile {{output_file}} {{receiver}}`
 
-- Decrypt a file:
+- EN (no matching Chinese example): Decrypt a file:
 
 `keybase decrypt --infile {{input_file}} --outfile {{output_file}}`
 
-- Revoke current device, log out, and delete local data:
+- EN (no matching Chinese example): Revoke current device, log out, and delete local data:
 
 `keybase deprovision`

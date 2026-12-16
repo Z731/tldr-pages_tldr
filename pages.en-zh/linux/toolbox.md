@@ -1,23 +1,27 @@
 # toolbox
 
-## English
+## English introduction
 
 > Tool for containerized command line environments on Linux.
 > Some subcommands such as `toolbox create` have their own usage documentation.
 > More information: <https://manned.org/toolbox.1>.
 
-- Run a `toolbox` subcommand:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run a `toolbox` subcommand:
 
 `toolbox {{subcommand}}`
 
-- Show help for a `toolbox` subcommand (such as `create`, `enter`, `rm`, `rmi`, etc.):
+- EN (no matching Chinese example): Show help for a `toolbox` subcommand (such as `create`, `enter`, `rm`, `rmi`, etc.):
 
 `toolbox help {{subcommand}}`
 
-- Show general help:
+- EN (no matching Chinese example): Show general help:
 
 `toolbox --help`
 
-- Show the `toolbox` version:
+- EN (no matching Chinese example): Show the `toolbox` version:
 
 `toolbox --version`

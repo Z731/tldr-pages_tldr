@@ -1,22 +1,26 @@
 # hdiutil
 
-## English
+## English introduction
 
 > Utility to create and manage disk images.
 > More information: <https://ss64.com/osx/hdiutil.html>.
 
-- Mount an image:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Mount an image:
 
 `hdiutil attach {{path/to/image_file}}`
 
-- Unmount an image:
+- EN (no matching Chinese example): Unmount an image:
 
 `hdiutil detach /Volumes/{{volume_name}}`
 
-- List mounted images:
+- EN (no matching Chinese example): List mounted images:
 
 `hdiutil info`
 
-- Create an ISO image from the contents of a directory:
+- EN (no matching Chinese example): Create an ISO image from the contents of a directory:
 
 `hdiutil makehybrid -o {{path/to/output_file}} {{path/to/directory}}`

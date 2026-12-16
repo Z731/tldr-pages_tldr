@@ -1,38 +1,42 @@
 # nudoku
 
-## English
+## English introduction
 
 > Sudoku game in terminal.
 > More information: <https://jubalh.github.io/nudoku/>.
 
-- Start a sudoku game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a sudoku game:
 
 `nudoku`
 
-- Choose the difficulty of the game:
+- EN (no matching Chinese example): Choose the difficulty of the game:
 
 `nudoku -d {{easy|normal|hard}}`
 
-- Navigate the board:
+- EN (no matching Chinese example): Navigate the board:
 
 `{{h|j|k|l}} OR {{Left|Down|Up|Right}} arrow key`
 
-- Delete a number:
+- EN (no matching Chinese example): Delete a number:
 
 `{{Backspace|x}}`
 
-- Get a hint:
+- EN (no matching Chinese example): Get a hint:
 
 `H`
 
-- See the complete solution:
+- EN (no matching Chinese example): See the complete solution:
 
 `S`
 
-- Create a new puzzle:
+- EN (no matching Chinese example): Create a new puzzle:
 
 `N`
 
-- Quit the game:
+- EN (no matching Chinese example): Quit the game:
 
 `Q`

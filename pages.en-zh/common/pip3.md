@@ -1,38 +1,42 @@
 # pip3
 
-## English
+## English introduction
 
 > Python package manager.
 > More information: <https://pip.pypa.io>.
 
-- Find available packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Find available packages:
 
 `pip3 search {{package_name}}`
 
-- Install a package:
+- EN (no matching Chinese example): Install a package:
 
 `pip3 install {{package_name}}`
 
-- Install a specific version of a package:
+- EN (no matching Chinese example): Install a specific version of a package:
 
 `pip3 install {{package_name}}=={{package_version}}`
 
-- Upgrade a package:
+- EN (no matching Chinese example): Upgrade a package:
 
 `pip3 install --upgrade {{package_name}}`
 
-- Uninstall a package:
+- EN (no matching Chinese example): Uninstall a package:
 
 `pip3 uninstall {{package_name}}`
 
-- Save the list of installed packages to a file:
+- EN (no matching Chinese example): Save the list of installed packages to a file:
 
 `pip3 freeze > {{requirements.txt}}`
 
-- Install packages from a file:
+- EN (no matching Chinese example): Install packages from a file:
 
 `pip3 install --requirement {{requirements.txt}}`
 
-- Show installed package info:
+- EN (no matching Chinese example): Show installed package info:
 
 `pip3 show {{package_name}}`

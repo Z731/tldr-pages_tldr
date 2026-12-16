@@ -1,26 +1,30 @@
 # keychain
 
-## English
+## English introduction
 
 > Re-use ssh-agent and/or gpg-agent between logins.
 > More information: <https://funtoo.org/Keychain>.
 
-- Check for a running ssh-agent, and start one if needed:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check for a running ssh-agent, and start one if needed:
 
 `keychain`
 
-- Also check for gpg-agent:
+- EN (no matching Chinese example): Also check for gpg-agent:
 
 `keychain --agents "{{gpg,ssh}}"`
 
-- List signatures of all active keys:
+- EN (no matching Chinese example): List signatures of all active keys:
 
 `keychain --list`
 
-- List fingerprints of all active keys:
+- EN (no matching Chinese example): List fingerprints of all active keys:
 
 `keychain --list-fp`
 
-- Add a timeout for identities added to the agent, in minutes:
+- EN (no matching Chinese example): Add a timeout for identities added to the agent, in minutes:
 
 `keychain --timeout {{minutes}}`

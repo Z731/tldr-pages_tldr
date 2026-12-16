@@ -1,30 +1,34 @@
 # nvram
 
-## English
+## English introduction
 
 > Manipulate firmware variables.
 > More information: <https://ss64.com/osx/nvram.html>.
 
-- [p]rint all the variables stored in the NVRAM:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): [p]rint all the variables stored in the NVRAM:
 
 `nvram -p`
 
-- [p]rint all the variables stored in the NVRAM using [x]ML format:
+- EN (no matching Chinese example): [p]rint all the variables stored in the NVRAM using [x]ML format:
 
 `nvram -xp`
 
-- Modify the value of a firmware variable:
+- EN (no matching Chinese example): Modify the value of a firmware variable:
 
 `sudo nvram {{name}}="{{value}}"`
 
-- [d]elete a firmware variable:
+- EN (no matching Chinese example): [d]elete a firmware variable:
 
 `sudo nvram -d {{name}}`
 
-- [c]lear all the firmware variables:
+- EN (no matching Chinese example): [c]lear all the firmware variables:
 
 `sudo nvram -c`
 
-- Set a firmware variable from a specific [x]ML [f]ile:
+- EN (no matching Chinese example): Set a firmware variable from a specific [x]ML [f]ile:
 
 `sudo nvram -xf {{path/to/file.xml}}`

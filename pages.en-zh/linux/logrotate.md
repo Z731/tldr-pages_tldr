@@ -1,26 +1,30 @@
 # logrotate
 
-## English
+## English introduction
 
 > Rotates, compresses, and mails system logs.
 > More information: <https://manned.org/logrotate>.
 
-- Trigger a run manually:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Trigger a run manually:
 
 `logrotate {{path/to/logrotate.conf}} --force`
 
-- Run using a specific command to mail reports:
+- EN (no matching Chinese example): Run using a specific command to mail reports:
 
 `logrotate {{path/to/logrotate.conf}} --mail {{/usr/bin/mail_command}}`
 
-- Run without using a state (lock) file:
+- EN (no matching Chinese example): Run without using a state (lock) file:
 
 `logrotate {{path/to/logrotate.conf}} --state /dev/null`
 
-- Run and skip the state (lock) file check:
+- EN (no matching Chinese example): Run and skip the state (lock) file check:
 
 `logrotate {{path/to/logrotate.conf}} --skip-state-lock`
 
-- Tell `logrotate` to log verbose output into the log file:
+- EN (no matching Chinese example): Tell `logrotate` to log verbose output into the log file:
 
 `logrotate {{path/to/logrotate.conf}} --log {{path/to/log_file}}`

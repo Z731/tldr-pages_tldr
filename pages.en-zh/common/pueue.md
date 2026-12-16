@@ -1,19 +1,23 @@
 # pueue
 
-## English
+## English introduction
 
 > Pueue is a command-line task management tool for sequential and parallel execution of long-running tasks.
 > Some subcommands such as `pueue add` have their own usage documentation.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Show general help and available subcommands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show general help and available subcommands:
 
 `pueue --help`
 
-- Check the version of pueue:
+- EN (no matching Chinese example): Check the version of pueue:
 
 `pueue --version`
 
-- Execute a pueue subcommand:
+- EN (no matching Chinese example): Execute a pueue subcommand:
 
 `pueue {{subcommand}}`

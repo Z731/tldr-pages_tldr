@@ -1,38 +1,42 @@
 # deluge-console
 
-## English
+## English introduction
 
 > An interactive interface for the Deluge BitTorrent client.
 > More information: <https://deluge-torrent.org>.
 
-- Start the interactive console interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the interactive console interface:
 
 `deluge-console`
 
-- Connect to a Deluge daemon instance:
+- EN (no matching Chinese example): Connect to a Deluge daemon instance:
 
 `connect {{hostname}}:{{port}}`
 
-- Add a torrent to the daemon:
+- EN (no matching Chinese example): Add a torrent to the daemon:
 
 `add {{url|magnet|path/to/file}}`
 
-- Display information about all torrents:
+- EN (no matching Chinese example): Display information about all torrents:
 
 `info`
 
-- Display information about a specific torrent:
+- EN (no matching Chinese example): Display information about a specific torrent:
 
 `info {{torrent_id}}`
 
-- Pause a torrent:
+- EN (no matching Chinese example): Pause a torrent:
 
 `pause {{torrent_id}}`
 
-- Resume a torrent:
+- EN (no matching Chinese example): Resume a torrent:
 
 `resume {{torrent_id}}`
 
-- Remove a torrent from the daemon:
+- EN (no matching Chinese example): Remove a torrent from the daemon:
 
 `rm {{torrent_id}}`

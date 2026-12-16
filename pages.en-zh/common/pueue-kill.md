@@ -1,26 +1,30 @@
 # pueue kill
 
-## English
+## English introduction
 
 > Kill running tasks or whole groups.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Kill all tasks in the default group:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Kill all tasks in the default group:
 
 `pueue kill`
 
-- Kill a specific task:
+- EN (no matching Chinese example): Kill a specific task:
 
 `pueue kill {{task_id}}`
 
-- Kill a task and terminate all its child processes:
+- EN (no matching Chinese example): Kill a task and terminate all its child processes:
 
 `pueue kill --children {{task_id}}`
 
-- Kill all tasks in a group and pause the group:
+- EN (no matching Chinese example): Kill all tasks in a group and pause the group:
 
 `pueue kill --group {{group_name}}`
 
-- Kill all tasks across all groups and pause all groups:
+- EN (no matching Chinese example): Kill all tasks across all groups and pause all groups:
 
 `pueue kill --all`

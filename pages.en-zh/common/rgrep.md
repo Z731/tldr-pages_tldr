@@ -1,27 +1,31 @@
 # rgrep
 
-## English
+## English introduction
 
 > Recursively find patterns in files using regular expressions.
 > Equivalent to `grep -r`.
 > More information: <https://www.gnu.org/software/grep/manual/grep.html>.
 
-- Recursively search for a pattern in the current working directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Recursively search for a pattern in the current working directory:
 
 `rgrep "{{search_pattern}}"`
 
-- Recursively search for a case-insensitive pattern in the current working directory:
+- EN (no matching Chinese example): Recursively search for a case-insensitive pattern in the current working directory:
 
 `rgrep --ignore-case "{{search_pattern}}"`
 
-- Recursively search for an extended regular expression pattern (supports `?`, `+`, `{}`, `()` and `|`) in the current working directory:
+- EN (no matching Chinese example): Recursively search for an extended regular expression pattern (supports `?`, `+`, `{}`, `()` and `|`) in the current working directory:
 
 `rgrep --extended-regexp "{{search_pattern}}"`
 
-- Recursively search for an exact string (disables regular expressions) in the current working directory:
+- EN (no matching Chinese example): Recursively search for an exact string (disables regular expressions) in the current working directory:
 
 `rgrep --fixed-strings "{{exact_string}}"`
 
-- Recursively search for a pattern in a specified directory (or file):
+- EN (no matching Chinese example): Recursively search for a pattern in a specified directory (or file):
 
 `rgrep "{{search_pattern}}" {{path/to/file_or_directory}}`

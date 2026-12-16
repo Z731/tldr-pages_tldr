@@ -1,31 +1,35 @@
 # w3m
 
-## English
+## English introduction
 
 > A text-based web browser.
 > Supports SSL and mouse input, even over SSH.
 > More information: <https://w3m.sourceforge.net>.
 
-- Open a URL:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a URL:
 
 `w3m {{https://example.com}}`
 
-- Open a URL in monochrome mode:
+- EN (no matching Chinese example): Open a URL in monochrome mode:
 
 `w3m {{https://example.com}} -M`
 
-- Open a URL without mouse support:
+- EN (no matching Chinese example): Open a URL without mouse support:
 
 `w3m {{https://example.com}} --no-mouse`
 
-- Open a new browser tab:
+- EN (no matching Chinese example): Open a new browser tab:
 
 `Shift + T`
 
-- Display your browser history:
+- EN (no matching Chinese example): Display your browser history:
 
 `Ctrl + H`
 
-- Quit w3m:
+- EN (no matching Chinese example): Quit w3m:
 
 `'q' then 'y'`

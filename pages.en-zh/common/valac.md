@@ -1,19 +1,23 @@
 # valac
 
-## English
+## English introduction
 
 > Vala code compiler.
 > Tutorial: <https://wiki.gnome.org/Projects/Vala/Tutorial>.
 > More information: <https://valadoc.org/>.
 
-- Compile a vala file, with gtk+:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compile a vala file, with gtk+:
 
 `valac {{path/to/file.vala}} --pkg {{gtk+-3.0}}`
 
-- Display version info:
+- EN (no matching Chinese example): Display version info:
 
 `valac --version`
 
-- Display helper message:
+- EN (no matching Chinese example): Display helper message:
 
 `valac --help`

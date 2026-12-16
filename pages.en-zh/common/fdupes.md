@@ -1,34 +1,38 @@
 # fdupes
 
-## English
+## English introduction
 
 > Finds duplicate files in a given set of directories.
 > More information: <https://github.com/adrianlopezroche/fdupes>.
 
-- Search a single directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search a single directory:
 
 `fdupes {{path/to/directory}}`
 
-- Search multiple directories:
+- EN (no matching Chinese example): Search multiple directories:
 
 `fdupes {{directory1}} {{directory2}}`
 
-- Search a directory recursively:
+- EN (no matching Chinese example): Search a directory recursively:
 
 `fdupes -r {{path/to/directory}}`
 
-- Search multiple directories, one recursively:
+- EN (no matching Chinese example): Search multiple directories, one recursively:
 
 `fdupes {{directory1}} -R {{directory2}}`
 
-- Search recursively and replace duplicates with hardlinks:
+- EN (no matching Chinese example): Search recursively and replace duplicates with hardlinks:
 
 `fdupes -rH {{path/to/directory}}`
 
-- Search recursively for duplicates and display interactive prompt to pick which ones to keep, deleting the others:
+- EN (no matching Chinese example): Search recursively for duplicates and display interactive prompt to pick which ones to keep, deleting the others:
 
 `fdupes -rd {{path/to/directory}}`
 
-- Search recursively and delete duplicates without prompting:
+- EN (no matching Chinese example): Search recursively and delete duplicates without prompting:
 
 `fdupes -rdN {{path/to/directory}}`

@@ -1,22 +1,26 @@
 # sensible-editor
 
-## English
+## English introduction
 
 > Open the default editor.
 > More information: <https://manned.org/sensible-editor>.
 
-- Open a file in the default editor:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a file in the default editor:
 
 `sensible-editor {{path/to/file}}`
 
-- Open a file in the default editor, with the cursor at the end of the file:
+- EN (no matching Chinese example): Open a file in the default editor, with the cursor at the end of the file:
 
 `sensible-editor + {{path/to/file}}`
 
-- Open a file in the default editor, with the cursor at the beginning of line 10:
+- EN (no matching Chinese example): Open a file in the default editor, with the cursor at the beginning of line 10:
 
 `sensible-editor +10 {{path/to/file}}`
 
-- Open 3 files in vertically split editor windows at the same time:
+- EN (no matching Chinese example): Open 3 files in vertically split editor windows at the same time:
 
 `sensible-editor -O3 {{file_1}} {{file_2}} {{file_3}}`

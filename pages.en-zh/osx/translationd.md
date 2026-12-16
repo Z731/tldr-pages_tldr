@@ -1,10 +1,14 @@
 # translationd
 
-## English
+## English introduction
 
 > Enables Translation features.
 > It should not be invoked manually.
 
-- Start the daemon:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the daemon:
 
 `translationd`

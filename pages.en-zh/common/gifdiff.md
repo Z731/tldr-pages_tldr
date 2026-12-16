@@ -1,15 +1,19 @@
 # gifdiff
 
-## English
+## English introduction
 
 > Compare two GIFs for identical visual appearance.
 > See also: `gifsicle`.
 > More information: <https://www.lcdf.org/gifsicle>.
 
-- Check how GIFs differ:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check how GIFs differ:
 
 `gifdiff {{path/to/first.gif}} {{path/to/second.gif}}`
 
-- Check if GIFs differ:
+- EN (no matching Chinese example): Check if GIFs differ:
 
 `gifdiff --brief {{path/to/first.gif}} {{path/to/second.gif}}`

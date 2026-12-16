@@ -1,34 +1,38 @@
 # tea
 
-## English
+## English introduction
 
 > A command-line tool to interact with Gitea servers.
 > More information: <https://gitea.com/gitea/tea>.
 
-- Log into a Gitea server:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Log into a Gitea server:
 
 `tea login add --name "{{name}}" --url "{{url}}" --token "{{token}}"`
 
-- Display all repositories:
+- EN (no matching Chinese example): Display all repositories:
 
 `tea repos ls`
 
-- Display a list of issues:
+- EN (no matching Chinese example): Display a list of issues:
 
 `tea issues ls`
 
-- Display a list of issues for a specific repository:
+- EN (no matching Chinese example): Display a list of issues for a specific repository:
 
 `tea issues ls --repo "{{repository}}"`
 
-- Create a new issue:
+- EN (no matching Chinese example): Create a new issue:
 
 `tea issues create --title "{{title}}" --body "{{body}}"`
 
-- Display a list of open pull requests:
+- EN (no matching Chinese example): Display a list of open pull requests:
 
 `tea pulls ls`
 
-- Open the current repository in a browser:
+- EN (no matching Chinese example): Open the current repository in a browser:
 
 `tea open`

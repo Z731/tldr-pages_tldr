@@ -1,26 +1,30 @@
 # flash
 
-## English
+## English introduction
 
 > Flash cards in the terminal.
 > More information: <https://github.com/tallguyjenks/fla.sh>.
 
-- Open a menu of available flashcard decks for selection:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a menu of available flashcard decks for selection:
 
 `flash`
 
-- Display the program version:
+- EN (no matching Chinese example): Display the program version:
 
 `flash -v`
 
-- Display information about the flashcard system:
+- EN (no matching Chinese example): Display information about the flashcard system:
 
 `flash -i`
 
-- Display a list of available commands:
+- EN (no matching Chinese example): Display a list of available commands:
 
 `flash -h`
 
-- Change the previewer from default `bat` to `cat`:
+- EN (no matching Chinese example): Change the previewer from default `bat` to `cat`:
 
 `flash -p {{cat}}`

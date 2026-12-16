@@ -1,34 +1,38 @@
 # bastet
 
-## English
+## English introduction
 
 > Clone of the game Tetris in the terminal.
 > More information: <https://fph.altervista.org/prog/bastet.html>.
 
-- Start a Tetris game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a Tetris game:
 
 `bastet`
 
-- Navigate the piece horizontally:
+- EN (no matching Chinese example): Navigate the piece horizontally:
 
 `{{Left|Right}} arrow key`
 
-- Rotate the piece clockwise or counterclockwise:
+- EN (no matching Chinese example): Rotate the piece clockwise or counterclockwise:
 
 `{{Spacebar|Up arrow key}}`
 
-- Soft drop the piece:
+- EN (no matching Chinese example): Soft drop the piece:
 
 `Down arrow key`
 
-- Hard drop the piece:
+- EN (no matching Chinese example): Hard drop the piece:
 
 `Enter`
 
-- Pause the game:
+- EN (no matching Chinese example): Pause the game:
 
 `p`
 
-- Quit the game:
+- EN (no matching Chinese example): Quit the game:
 
 `Ctrl + C`

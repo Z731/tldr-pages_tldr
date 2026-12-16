@@ -1,30 +1,34 @@
 # sam
 
-## English
+## English introduction
 
 > AWS Serverless Application Model (SAM) CLI.
 > More information: <https://github.com/awslabs/aws-sam-cli>.
 
-- Initialize a serverless application:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a serverless application:
 
 `sam init`
 
-- Initialize a serverless application with a specific runtime:
+- EN (no matching Chinese example): Initialize a serverless application with a specific runtime:
 
 `sam init --runtime {{python3.7}}`
 
-- Package a SAM application:
+- EN (no matching Chinese example): Package a SAM application:
 
 `sam package`
 
-- Build your Lambda function code:
+- EN (no matching Chinese example): Build your Lambda function code:
 
 `sam build`
 
-- Run your serverless application locally:
+- EN (no matching Chinese example): Run your serverless application locally:
 
 `sam local start-api`
 
-- Deploy an AWS SAM application:
+- EN (no matching Chinese example): Deploy an AWS SAM application:
 
 `sam deploy`

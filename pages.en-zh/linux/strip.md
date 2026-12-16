@@ -1,18 +1,22 @@
 # strip
 
-## English
+## English introduction
 
 > Discard symbols from executables or object files.
 > More information: <https://manned.org/strip>.
 
-- Replace the input file with its stripped version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Replace the input file with its stripped version:
 
 `strip {{path/to/file}}`
 
-- Strip symbols from a file, saving the output to a specific file:
+- EN (no matching Chinese example): Strip symbols from a file, saving the output to a specific file:
 
 `strip {{path/to/input_file}} -o {{path/to/output_file}}`
 
-- Strip debug symbols only:
+- EN (no matching Chinese example): Strip debug symbols only:
 
 `strip --strip-debug {{path/to/file.o}}`

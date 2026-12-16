@@ -1,18 +1,22 @@
 # funzip
 
-## English
+## English introduction
 
 > Print the content of the first (non-directory) member in an archive without extraction.
 > More information: <https://manned.org/funzip>.
 
-- Print the content of the first member in a `.zip` archive:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print the content of the first member in a `.zip` archive:
 
 `funzip {{path/to/archive.zip}}`
 
-- Print the content in a `.gz` archive:
+- EN (no matching Chinese example): Print the content in a `.gz` archive:
 
 `funzip {{path/to/archive.gz}}`
 
-- Decrypt a `.zip` or `.gz` archive and print the content:
+- EN (no matching Chinese example): Decrypt a `.zip` or `.gz` archive and print the content:
 
 `funzip -password {{password}} {{path/to/archive}}`

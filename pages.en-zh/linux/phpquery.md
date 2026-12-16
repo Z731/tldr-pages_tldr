@@ -1,22 +1,26 @@
 # phpquery
 
-## English
+## English introduction
 
 > PHP extension manager for Debian-based OSes.
 > More information: <https://helpmanual.io/help/phpquery/>.
 
-- List available PHP versions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List available PHP versions:
 
 `sudo phpquery -V`
 
-- List available SAPIs for PHP 7.3:
+- EN (no matching Chinese example): List available SAPIs for PHP 7.3:
 
 `sudo phpquery -v {{7.3}} -S`
 
-- List enabled extensions for PHP 7.3 with the cli SAPI:
+- EN (no matching Chinese example): List enabled extensions for PHP 7.3 with the cli SAPI:
 
 `sudo phpquery -v {{7.3}} -s {{cli}} -M`
 
-- Check if the JSON extension is enabled for PHP 7.3 with the apache2 SAPI:
+- EN (no matching Chinese example): Check if the JSON extension is enabled for PHP 7.3 with the apache2 SAPI:
 
 `sudo phpquery -v {{7.3}} -s {{apache2}} -m {{json}}`

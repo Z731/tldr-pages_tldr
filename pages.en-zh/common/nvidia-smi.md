@@ -1,18 +1,22 @@
 # nvidia-smi
 
-## English
+## English introduction
 
 > Aid the management and monitoring of NVIDIA GPU devices.
 > More information: <https://developer.nvidia.com/nvidia-system-management-interface>.
 
-- Display information on all available GPUs and processes using them:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display information on all available GPUs and processes using them:
 
 `nvidia-smi`
 
-- Display more detailed GPU information:
+- EN (no matching Chinese example): Display more detailed GPU information:
 
 `nvidia-smi --query`
 
-- Monitor overall GPU usage with 1-second update interval:
+- EN (no matching Chinese example): Monitor overall GPU usage with 1-second update interval:
 
 `nvidia-smi dmon`

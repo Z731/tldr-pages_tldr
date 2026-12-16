@@ -1,14 +1,18 @@
 # pio boards
 
-## English
+## English introduction
 
 > List pre-configured embedded boards available in PlatformIO.
 > More information: <https://docs.platformio.org/en/latest/core/userguide/cmd_boards.html>.
 
-- List all available boards:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all available boards:
 
 `pio boards`
 
-- List only boards from installed platforms:
+- EN (no matching Chinese example): List only boards from installed platforms:
 
 `pio boards --installed`

@@ -1,26 +1,30 @@
 # trans
 
-## English
+## English introduction
 
 > Translate Shell is a command-line translator.
 > More information: <https://github.com/soimort/translate-shell>.
 
-- Translate a word (language is detected automatically):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Translate a word (language is detected automatically):
 
 `trans "{{word_or_sentence_to_translate}}"`
 
-- Get a brief translation:
+- EN (no matching Chinese example): Get a brief translation:
 
 `trans --brief "{{word_or_sentence_to_translate}}"`
 
-- Translate a word into french:
+- EN (no matching Chinese example): Translate a word into french:
 
 `trans :{{fr}} {{word}}`
 
-- Translate a word from German to English:
+- EN (no matching Chinese example): Translate a word from German to English:
 
 `trans {{de}}:{{en}} {{Schmetterling}}`
 
-- Behave like a dictionary to get the meaning of a word:
+- EN (no matching Chinese example): Behave like a dictionary to get the meaning of a word:
 
 `trans -d {{word}}`

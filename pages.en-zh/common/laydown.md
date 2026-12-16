@@ -1,26 +1,30 @@
 # laydown
 
-## English
+## English introduction
 
 > Command line application to prepare for Daily Standup.
 > More information: <https://github.com/badjr13/laydown>.
 
-- Add an item to DID section:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Add an item to DID section:
 
 `laydown did {{item}}`
 
-- Add an item to DOING section:
+- EN (no matching Chinese example): Add an item to DOING section:
 
 `laydown doing {{item}}`
 
-- Clear all items:
+- EN (no matching Chinese example): Clear all items:
 
 `laydown clear`
 
-- Use an editor to edit current data:
+- EN (no matching Chinese example): Use an editor to edit current data:
 
 `laydown edit`
 
-- Archive and clear current data:
+- EN (no matching Chinese example): Archive and clear current data:
 
 `laydown archive`

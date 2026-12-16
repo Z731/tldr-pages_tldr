@@ -1,22 +1,26 @@
 # berks
 
-## English
+## English introduction
 
 > Chef cookbook dependency manager.
 > More information: <https://docs.chef.io/berkshelf.html>.
 
-- Install cookbook dependencies into a local repo:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install cookbook dependencies into a local repo:
 
 `berks install`
 
-- Update a specific cookbook and its dependencies:
+- EN (no matching Chinese example): Update a specific cookbook and its dependencies:
 
 `berks update {{cookbook}}`
 
-- Upload a cookbook to the Chef server:
+- EN (no matching Chinese example): Upload a cookbook to the Chef server:
 
 `berks upload {{cookbook}}`
 
-- View the dependencies of a cookbook:
+- EN (no matching Chinese example): View the dependencies of a cookbook:
 
 `berks contingent {{cookbook}}`

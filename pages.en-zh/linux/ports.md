@@ -1,18 +1,22 @@
 # ports
 
-## English
+## English introduction
 
 > Update/list the ports tree on a CRUX system.
 > More information: <https://manned.org/ports>.
 
-- Update the ports tree:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update the ports tree:
 
 `ports -u`
 
-- List the ports in the current tree:
+- EN (no matching Chinese example): List the ports in the current tree:
 
 `ports -l`
 
-- Check the differences between installed packages and the ports tree:
+- EN (no matching Chinese example): Check the differences between installed packages and the ports tree:
 
 `ports -d`

@@ -1,22 +1,26 @@
 # sdkmanager
 
-## English
+## English introduction
 
 > Tool to install packages for the Android SDK.
 > More information: <https://developer.android.com/studio/command-line/sdkmanager>.
 
-- List available packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List available packages:
 
 `sdkmanager --list`
 
-- Install a package:
+- EN (no matching Chinese example): Install a package:
 
 `sdkmanager {{package}}`
 
-- Update every installed package:
+- EN (no matching Chinese example): Update every installed package:
 
 `sdkmanager --update`
 
-- Uninstall a package:
+- EN (no matching Chinese example): Uninstall a package:
 
 `sdkmanager --uninstall {{package}}`

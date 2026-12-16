@@ -1,15 +1,19 @@
 # git merge-repo
 
-## English
+## English introduction
 
 > Merge two repository histories.
 > Part of `git-extras`.
 > More information: <https://github.com/tj/git-extras/blob/master/Commands.md#git-merge-repo>.
 
-- Merge a repository's branch into the current repository's directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Merge a repository's branch into the current repository's directory:
 
 `git merge-repo {{path/to/repo}} {{branch_name}} {{path/to/directory}}`
 
-- Merge a remote repository's branch into the current repository's directory, not preserving history:
+- EN (no matching Chinese example): Merge a remote repository's branch into the current repository's directory, not preserving history:
 
 `git merge-repo {{path/to/remote_repo}} {{branch_name}} .`

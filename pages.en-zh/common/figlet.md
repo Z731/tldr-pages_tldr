@@ -1,27 +1,31 @@
 # figlet
 
-## English
+## English introduction
 
 > Generate ASCII banners from user input.
 > See also: `showfigfonts`.
 > More information: <https://www.figlet.org/figlet-man.html>.
 
-- Generate by directly inputting text:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate by directly inputting text:
 
 `figlet {{input_text}}`
 
-- Use a custom font file:
+- EN (no matching Chinese example): Use a custom font file:
 
 `figlet {{input_text}} -f {{path/to/font_file.flf}}`
 
-- Use a font from the default font directory (the extension can be omitted):
+- EN (no matching Chinese example): Use a font from the default font directory (the extension can be omitted):
 
 `figlet {{input_text}} -f {{font_filename}}`
 
-- Pipe command output through FIGlet:
+- EN (no matching Chinese example): Pipe command output through FIGlet:
 
 `{{command}} | figlet`
 
-- Show available FIGlet fonts:
+- EN (no matching Chinese example): Show available FIGlet fonts:
 
 `showfigfonts {{optional_string_to_display}}`

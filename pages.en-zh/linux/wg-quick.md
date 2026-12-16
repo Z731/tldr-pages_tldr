@@ -1,14 +1,18 @@
 # wg-quick
 
-## English
+## English introduction
 
 > Quickly set up WireGuard tunnels based on config files.
 > More information: <https://www.wireguard.com/quickstart/>.
 
-- Set up a VPN tunnel:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Set up a VPN tunnel:
 
 `wg-quick up {{interface_name}}`
 
-- Delete a VPN tunnel:
+- EN (no matching Chinese example): Delete a VPN tunnel:
 
 `wg-quick down {{interface_name}}`

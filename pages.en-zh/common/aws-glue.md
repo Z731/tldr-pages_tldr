@@ -1,31 +1,35 @@
 # aws glue
 
-## English
+## English introduction
 
 > CLI for AWS Glue.
 > Defines the public endpoint for the AWS Glue service.
 > More information: <https://docs.aws.amazon.com/cli/latest/reference/glue/>.
 
-- List jobs:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List jobs:
 
 `aws glue list-jobs`
 
-- Start a job:
+- EN (no matching Chinese example): Start a job:
 
 `aws glue start-job-run --job-name {{job_name}}`
 
-- Start running a workflow:
+- EN (no matching Chinese example): Start running a workflow:
 
 `aws glue start-workflow-run --name {{workflow_name}}`
 
-- List triggers:
+- EN (no matching Chinese example): List triggers:
 
 `aws glue list-triggers`
 
-- Start a trigger:
+- EN (no matching Chinese example): Start a trigger:
 
 `aws glue start-trigger --name {{trigger_name}}`
 
-- Create a dev endpoint:
+- EN (no matching Chinese example): Create a dev endpoint:
 
 `aws glue create-dev-endpoint --endpoint-name {{name}} --role-arn {{role_arn_used_by_endpoint}}`

@@ -1,27 +1,29 @@
 # a2enmod
 
-## English
+## English introduction
 
 > Enable an Apache module on Debian-based OSes.
 > More information: <https://manpages.debian.org/latest/apache2/a2enmod.8.en.html>.
 
-- Enable a module:
-
-`sudo a2enmod {{module}}`
-
-- Don't show informative messages:
-
-`sudo a2enmod --quiet {{module}}`
-
-## 中文
+## 中文介绍
 
 > 在基于 Debian 的操作系统上启用 Apache 模块。
 > 更多信息：<https://manpages.debian.org/latest/apache2/a2enmod.8.en.html>.
 
-- 启用模块：
+## Command examples
+
+- EN: Enable a module:
+
+`sudo a2enmod {{module}}`
+
+- 中文：启用模块：
 
 `sudo a2enmod {{模块名}}`
 
-- 不显示信息性消息：
+- EN: Don't show informative messages:
+
+`sudo a2enmod --quiet {{module}}`
+
+- 中文：不显示信息性消息：
 
 `sudo a2enmod --quiet {{模块名}}`

@@ -1,22 +1,26 @@
 # ltrace
 
-## English
+## English introduction
 
 > Display dynamic library calls of a process.
 > More information: <https://manned.org/ltrace>.
 
-- Print (trace) library calls of a program binary:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print (trace) library calls of a program binary:
 
 `ltrace ./{{program}}`
 
-- Count library calls. Print a handy summary at the bottom:
+- EN (no matching Chinese example): Count library calls. Print a handy summary at the bottom:
 
 `ltrace -c {{path/to/program}}`
 
-- Trace calls to malloc and free, omit those done by libc:
+- EN (no matching Chinese example): Trace calls to malloc and free, omit those done by libc:
 
 `ltrace -e malloc+free-@libc.so* {{path/to/program}}`
 
-- Write to file instead of terminal:
+- EN (no matching Chinese example): Write to file instead of terminal:
 
 `ltrace -o {{file}} {{path/to/program}}`

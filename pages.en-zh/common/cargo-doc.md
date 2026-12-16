@@ -1,22 +1,26 @@
 # cargo doc
 
-## English
+## English introduction
 
 > Build and view Rust package documentation offline.
 > More information: <https://doc.rust-lang.org/cargo/commands/cargo-doc.html>.
 
-- Build and view the default package documentation in the browser:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Build and view the default package documentation in the browser:
 
 `cargo doc --open`
 
-- Build documentation without accessing the network:
+- EN (no matching Chinese example): Build documentation without accessing the network:
 
 `cargo doc --offline`
 
-- View a particular package's documentation:
+- EN (no matching Chinese example): View a particular package's documentation:
 
 `cargo doc --open --package {{package}}`
 
-- View a particular package's documentation offline:
+- EN (no matching Chinese example): View a particular package's documentation offline:
 
 `cargo doc --open --offline --package {{package}}`

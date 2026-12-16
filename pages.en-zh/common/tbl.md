@@ -1,15 +1,19 @@
 # tbl
 
-## English
+## English introduction
 
 > Table preprocessor for the groff (GNU Troff) document formatting system.
 > See also `groff` and `troff`.
 > More information: <https://manned.org/tbl>.
 
-- Process input with tables, saving the output for future typesetting with groff to PostScript:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Process input with tables, saving the output for future typesetting with groff to PostScript:
 
 `tbl {{path/to/input_file}} > {{path/to/output.roff}}`
 
-- Typeset input with tables to PDF using the [me] macro package:
+- EN (no matching Chinese example): Typeset input with tables to PDF using the [me] macro package:
 
 `tbl -T {{pdf}} {{path/to/input.tbl}} | groff -{{me}} -T {{pdf}} > {{path/to/output.pdf}}`

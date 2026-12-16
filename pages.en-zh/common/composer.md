@@ -1,38 +1,42 @@
 # composer
 
-## English
+## English introduction
 
 > A package-based dependency manager for PHP projects.
 > More information: <https://getcomposer.org/>.
 
-- Interactively create a `composer.json` file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Interactively create a `composer.json` file:
 
 `composer init`
 
-- Add a package as a dependency for this project, adding it to `composer.json`:
+- EN (no matching Chinese example): Add a package as a dependency for this project, adding it to `composer.json`:
 
 `composer require {{user/package_name}}`
 
-- Install all the dependencies in this project's `composer.json` and create `composer.lock`:
+- EN (no matching Chinese example): Install all the dependencies in this project's `composer.json` and create `composer.lock`:
 
 `composer install`
 
-- Uninstall a package from this project, removing it as a dependency from `composer.json`:
+- EN (no matching Chinese example): Uninstall a package from this project, removing it as a dependency from `composer.json`:
 
 `composer remove {{user/package_name}}`
 
-- Update all the dependencies in this project's `composer.json` and note versions in `composer.lock` file:
+- EN (no matching Chinese example): Update all the dependencies in this project's `composer.json` and note versions in `composer.lock` file:
 
 `composer update`
 
-- Update composer lock only after updating `composer.json` manually:
+- EN (no matching Chinese example): Update composer lock only after updating `composer.json` manually:
 
 `composer update --lock`
 
-- Learn more about why a dependency can't be installed:
+- EN (no matching Chinese example): Learn more about why a dependency can't be installed:
 
 `composer why-not {{user/package_name}}`
 
-- Update composer to its latest version:
+- EN (no matching Chinese example): Update composer to its latest version:
 
 `composer self-update`

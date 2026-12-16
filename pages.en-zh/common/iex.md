@@ -1,18 +1,22 @@
 # iex
 
-## English
+## English introduction
 
 > IEx is the interactive shell for Elixir.
 > More information: <https://hexdocs.pm/iex>.
 
-- Start an interactive session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive session:
 
 `iex`
 
-- Start a session that remembers history:
+- EN (no matching Chinese example): Start a session that remembers history:
 
 `iex --erl "-kernel shell_history enabled"`
 
-- Start and load Mix project files:
+- EN (no matching Chinese example): Start and load Mix project files:
 
 `iex -S mix`

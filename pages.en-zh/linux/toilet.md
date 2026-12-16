@@ -1,22 +1,26 @@
 # toilet
 
-## English
+## English introduction
 
 > A tool to display ASCII-art fonts.
 > More information: <https://caca.zoy.org/wiki/toilet>.
 
-- Generate ASCII art for a given text:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate ASCII art for a given text:
 
 `toilet {{input_text}}`
 
-- Generate ASCII art using a custom font file:
+- EN (no matching Chinese example): Generate ASCII art using a custom font file:
 
 `toilet {{input_text}} -f {{font_filename}}`
 
-- Generate ASCII art using a filter:
+- EN (no matching Chinese example): Generate ASCII art using a filter:
 
 `toilet {{input_text}} --filter {{filter_name}}`
 
-- Show available toilet filters:
+- EN (no matching Chinese example): Show available toilet filters:
 
 `toilet --filter list `

@@ -1,18 +1,22 @@
 # hr
 
-## English
+## English introduction
 
 > Print a horizontal rule in the terminal.
 > More information: <https://github.com/LuRsT/hr>.
 
-- Print a horizontal rule:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print a horizontal rule:
 
 `hr`
 
-- Print a horizontal rule with a custom string:
+- EN (no matching Chinese example): Print a horizontal rule with a custom string:
 
 `hr {{string}}`
 
-- Print a multiline horizontal rule:
+- EN (no matching Chinese example): Print a multiline horizontal rule:
 
 `hr {{string_a}} {{string_b}} {{string_c}}`

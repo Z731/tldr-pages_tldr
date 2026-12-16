@@ -1,35 +1,39 @@
 # oc
 
-## English
+## English introduction
 
 > The OpenShift Container Platform CLI.
 > Allows for application and container management.
 > More information: <https://docs.openshift.com/container-platform/3.11/cli_reference/get_started_cli.html>.
 
-- Log in to the OpenShift Container Platform server:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Log in to the OpenShift Container Platform server:
 
 `oc login`
 
-- Create a new project:
+- EN (no matching Chinese example): Create a new project:
 
 `oc new-project {{project_name}}`
 
-- Switch to an existing project:
+- EN (no matching Chinese example): Switch to an existing project:
 
 `oc project {{project_name}}`
 
-- Add a new application to a project:
+- EN (no matching Chinese example): Add a new application to a project:
 
 `oc new-app {{repo_url}} --name {{application}}`
 
-- Open a remote shell session to a container:
+- EN (no matching Chinese example): Open a remote shell session to a container:
 
 `oc rsh {{pod_name}}`
 
-- List pods in a project:
+- EN (no matching Chinese example): List pods in a project:
 
 `oc get pods`
 
-- Log out from the current session:
+- EN (no matching Chinese example): Log out from the current session:
 
 `oc logout`

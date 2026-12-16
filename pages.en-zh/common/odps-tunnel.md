@@ -1,23 +1,27 @@
 # odps tunnel
 
-## English
+## English introduction
 
 > Data tunnel in ODPS (Open Data Processing Service).
 > See also `odps`.
 > More information: <https://www.alibabacloud.com/help/doc-detail/27971.htm>.
 
-- Download table to local file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Download table to local file:
 
 `tunnel download {{table_name}} {{path/to/file}};`
 
-- Upload local file to a table partition:
+- EN (no matching Chinese example): Upload local file to a table partition:
 
 `tunnel upload {{path/to/file}} {{table_name}}/{{partition_spec}};`
 
-- Upload table specifying field and record delimiters:
+- EN (no matching Chinese example): Upload table specifying field and record delimiters:
 
 `tunnel upload {{path/to/file}} {{table_name}} -fd {{field_delim}} -rd {{record_delim}};`
 
-- Upload table using multiple threads:
+- EN (no matching Chinese example): Upload table using multiple threads:
 
 `tunnel upload {{path/to/file}} {{table_name}} -threads {{num}};`

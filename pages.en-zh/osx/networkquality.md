@@ -1,22 +1,26 @@
 # networkQuality
 
-## English
+## English introduction
 
 > Measure the network quality by connecting to the internet.
 > More information: <https://support.apple.com/HT212313>.
 
-- Test the network quality for the default interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Test the network quality for the default interface:
 
 `networkQuality`
 
-- Test the upload and download speeds sequentially instead of in parallel:
+- EN (no matching Chinese example): Test the upload and download speeds sequentially instead of in parallel:
 
 `networkQuality -s`
 
-- Test a specified network interface:
+- EN (no matching Chinese example): Test a specified network interface:
 
 `networkQuality -I {{en0}}`
 
-- Test the network quality with verbose output:
+- EN (no matching Chinese example): Test the network quality with verbose output:
 
 `networkQuality -v`

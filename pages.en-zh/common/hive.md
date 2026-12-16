@@ -1,22 +1,26 @@
 # hive
 
-## English
+## English introduction
 
 > CLI tool for Apache Hive.
 > More information: <https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Cli>.
 
-- Start a Hive interactive shell:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a Hive interactive shell:
 
 `hive`
 
-- Run HiveQL:
+- EN (no matching Chinese example): Run HiveQL:
 
 `hive -e "{{hiveql_query}}"`
 
-- Run a HiveQL file with a variable substitution:
+- EN (no matching Chinese example): Run a HiveQL file with a variable substitution:
 
 `hive --define {{key}}={{value}} -f {{path/to/file.sql}}`
 
-- Run a HiveQL with HiveConfig (e.g. `mapred.reduce.tasks=32`):
+- EN (no matching Chinese example): Run a HiveQL with HiveConfig (e.g. `mapred.reduce.tasks=32`):
 
 `hive --hiveconf {{conf_name}}={{conf_value}}`

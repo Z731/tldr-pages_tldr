@@ -1,26 +1,30 @@
 # fin
 
-## English
+## English introduction
 
 > Docksal command-line utility.
 > More information: <https://docs.docksal.io/fin/fin/>.
 
-- Start the project in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the project in the current directory:
 
 `fin project start`
 
-- Stop the project in the current directory:
+- EN (no matching Chinese example): Stop the project in the current directory:
 
 `fin project stop`
 
-- Open a shell into a specific container:
+- EN (no matching Chinese example): Open a shell into a specific container:
 
 `fin bash {{container_name}}`
 
-- Display logs of a specific container:
+- EN (no matching Chinese example): Display logs of a specific container:
 
 `fin logs {{container_name}}`
 
-- Display logs of a specific container and follow the log:
+- EN (no matching Chinese example): Display logs of a specific container and follow the log:
 
 `fin logs -f {{container_name}}`

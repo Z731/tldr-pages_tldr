@@ -1,27 +1,31 @@
 # csvformat
 
-## English
+## English introduction
 
 > Convert a CSV file to a custom output format.
 > Included in csvkit.
 > More information: <https://csvkit.readthedocs.io/en/latest/scripts/csvformat.html>.
 
-- Convert to a tab-delimited file (TSV):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Convert to a tab-delimited file (TSV):
 
 `csvformat -T {{data.csv}}`
 
-- Convert delimiters to a custom character:
+- EN (no matching Chinese example): Convert delimiters to a custom character:
 
 `csvformat -D "{{custom_character}}" {{data.csv}}`
 
-- Convert line endings to carriage return (^M) + line feed:
+- EN (no matching Chinese example): Convert line endings to carriage return (^M) + line feed:
 
 `csvformat -M "{{\r\n}}" {{data.csv}}`
 
-- Minimize use of quote characters:
+- EN (no matching Chinese example): Minimize use of quote characters:
 
 `csvformat -U 0 {{data.csv}}`
 
-- Maximize use of quote characters:
+- EN (no matching Chinese example): Maximize use of quote characters:
 
 `csvformat -U 1 {{data.csv}}`

@@ -1,26 +1,30 @@
 # help2man
 
-## English
+## English introduction
 
 > Produce simple man pages from an executable's `--help` and `--version` output.
 > More information: <https://www.gnu.org/software/help2man>.
 
-- Generate a man page for an executable:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a man page for an executable:
 
 `help2man {{executable}}`
 
-- Specify the "name" paragraph in the man page:
+- EN (no matching Chinese example): Specify the "name" paragraph in the man page:
 
 `help2man {{executable}} --name {{name}}`
 
-- Specify the section for the man page (defaults to 1):
+- EN (no matching Chinese example): Specify the section for the man page (defaults to 1):
 
 `help2man {{executable}} --section {{section}}`
 
-- Output to a file instead of `stdout`:
+- EN (no matching Chinese example): Output to a file instead of `stdout`:
 
 `help2man {{executable}} --output {{path/to/file}}`
 
-- Display detailed help:
+- EN (no matching Chinese example): Display detailed help:
 
 `help2man --help`

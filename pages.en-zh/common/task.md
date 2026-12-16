@@ -1,38 +1,42 @@
 # task
 
-## English
+## English introduction
 
 > Command-line to-do list manager.
 > More information: <https://taskwarrior.org/docs/>.
 
-- Add a new task which is due tomorrow:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Add a new task which is due tomorrow:
 
 `task add {{description}} due:{{tomorrow}}`
 
-- Update a task's priority:
+- EN (no matching Chinese example): Update a task's priority:
 
 `task {{task_id}} modify priority:{{H|M|L}}`
 
-- Complete a task:
+- EN (no matching Chinese example): Complete a task:
 
 `task {{task_id}} done`
 
-- Delete a task:
+- EN (no matching Chinese example): Delete a task:
 
 `task {{task_id}} delete`
 
-- List all open tasks:
+- EN (no matching Chinese example): List all open tasks:
 
 `task list`
 
-- List open tasks due before the end of the week:
+- EN (no matching Chinese example): List open tasks due before the end of the week:
 
 `task list due.before:{{eow}}`
 
-- Show a graphical burndown chart, by day:
+- EN (no matching Chinese example): Show a graphical burndown chart, by day:
 
 `task burndown.daily`
 
-- List all reports:
+- EN (no matching Chinese example): List all reports:
 
 `task reports`

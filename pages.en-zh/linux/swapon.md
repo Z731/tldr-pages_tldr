@@ -1,26 +1,30 @@
 # swapon
 
-## English
+## English introduction
 
 > Enables device or file for swapping.
 > More information: <https://manned.org/swapon>.
 
-- Get swap information:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Get swap information:
 
 `swapon -s`
 
-- Enable a given swap partition:
+- EN (no matching Chinese example): Enable a given swap partition:
 
 `swapon {{/dev/sdb7}}`
 
-- Enable a given swap file:
+- EN (no matching Chinese example): Enable a given swap file:
 
 `swapon {{path/to/file}}`
 
-- Enable all swap areas:
+- EN (no matching Chinese example): Enable all swap areas:
 
 `swapon -a`
 
-- Enable swap by label of a device or file:
+- EN (no matching Chinese example): Enable swap by label of a device or file:
 
 `swapon -L {{swap1}}`

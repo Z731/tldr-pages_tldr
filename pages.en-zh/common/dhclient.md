@@ -1,14 +1,18 @@
 # dhclient
 
-## English
+## English introduction
 
 > DHCP client.
 > More information: <https://manned.org/dhclient>.
 
-- Get an IP address for the `eth0` interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Get an IP address for the `eth0` interface:
 
 `sudo dhclient {{eth0}}`
 
-- Release an IP address for the `eth0` interface:
+- EN (no matching Chinese example): Release an IP address for the `eth0` interface:
 
 `sudo dhclient -r {{eth0}}`

@@ -1,34 +1,38 @@
 # qmmp
 
-## English
+## English introduction
 
 > An audio player.
 > More information: <https://qmmp.ylsoftware.com>.
 
-- Launch qmmp:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch qmmp:
 
 `qmmp`
 
-- Start or stop the currently playing audio:
+- EN (no matching Chinese example): Start or stop the currently playing audio:
 
 `qmmp --play-pause`
 
-- Seek forwards or backward a specific amount of time in seconds:
+- EN (no matching Chinese example): Seek forwards or backward a specific amount of time in seconds:
 
 `qmmp --seek-{{fwd|bwd}} {{time_in_seconds}}`
 
-- Play the next audio file:
+- EN (no matching Chinese example): Play the next audio file:
 
 `qmmp --next`
 
-- Play the previous audio file:
+- EN (no matching Chinese example): Play the previous audio file:
 
 `qmmp --previous`
 
-- Print the current volume:
+- EN (no matching Chinese example): Print the current volume:
 
 `qmmp --volume-status`
 
-- Increase or decrease the volume of the currently playing audio by 5 steps:
+- EN (no matching Chinese example): Increase or decrease the volume of the currently playing audio by 5 steps:
 
 `qmmp --volume-{{inc|dec}}`

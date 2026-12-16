@@ -1,26 +1,30 @@
 # pi
 
-## English
+## English introduction
 
 > Compute decimal Archimedes' constant Pi on the command-line.
 > More information: <https://manned.org/pi>.
 
-- Display 100 decimal digits of Archimedes' constant Pi:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display 100 decimal digits of Archimedes' constant Pi:
 
 `pi`
 
-- Display a specified number of decimal digits of Archimedes' constant Pi:
+- EN (no matching Chinese example): Display a specified number of decimal digits of Archimedes' constant Pi:
 
 `pi {{number}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `pi --help`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `pi --version`
 
-- Display recommended readings:
+- EN (no matching Chinese example): Display recommended readings:
 
 `pi --bibliography`

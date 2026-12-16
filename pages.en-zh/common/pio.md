@@ -1,19 +1,23 @@
 # pio
 
-## English
+## English introduction
 
 > Development environment for embedded boards.
 > Some subcommands such as `pio run` have their own usage documentation.
 > More information: <https://docs.platformio.org/en/latest/core/userguide/>.
 
-- Show help and list subcommands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show help and list subcommands:
 
 `pio --help`
 
-- Print the version number and exit:
+- EN (no matching Chinese example): Print the version number and exit:
 
 `pio --version`
 
-- Show help for a specific subcommand:
+- EN (no matching Chinese example): Show help for a specific subcommand:
 
 `pio {{subcommand}} --help`

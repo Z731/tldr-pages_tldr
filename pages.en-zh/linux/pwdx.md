@@ -1,10 +1,14 @@
 # pwdx
 
-## English
+## English introduction
 
 > Print working directory of a process.
 > More information: <https://manned.org/pwdx>.
 
-- Print current working directory of a process:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print current working directory of a process:
 
 `pwdx {{process_id}}`

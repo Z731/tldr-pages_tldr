@@ -1,30 +1,34 @@
 # raco
 
-## English
+## English introduction
 
 > Racket command-line tools.
 > More information: <https://docs.racket-lang.org/raco/>.
 
-- Install a package, automatically installing dependencies:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a package, automatically installing dependencies:
 
 `raco pkg install --auto {{package_source}}`
 
-- Install the current directory as a package:
+- EN (no matching Chinese example): Install the current directory as a package:
 
 `raco pkg install`
 
-- Build (or rebuild) bytecode, documentation, executables, and metadata indexes for collections:
+- EN (no matching Chinese example): Build (or rebuild) bytecode, documentation, executables, and metadata indexes for collections:
 
 `raco setup {{collection1 collection2 ...}}`
 
-- Run tests in files:
+- EN (no matching Chinese example): Run tests in files:
 
 `raco test {{path/to/tests1.rkt path/to/tests2.rkt ...}}`
 
-- Search local documentation:
+- EN (no matching Chinese example): Search local documentation:
 
 `raco docs {{search_terms ...}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `raco help`

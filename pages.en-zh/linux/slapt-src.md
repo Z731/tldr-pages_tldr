@@ -1,27 +1,31 @@
 # slapt-src
 
-## English
+## English introduction
 
 > A utility to automate building of slackbuilds.
 > SlackBuild sources need to be configured in the slapt-srcrc file.
 > More information: <https://github.com/jaos/slapt-src>.
 
-- Update the list of available slackbuilds and versions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update the list of available slackbuilds and versions:
 
 `slapt-src --update`
 
-- List all available slackbuilds:
+- EN (no matching Chinese example): List all available slackbuilds:
 
 `slapt-src --list`
 
-- Fetch, build and install the specified slackbuild(s):
+- EN (no matching Chinese example): Fetch, build and install the specified slackbuild(s):
 
 `slapt-src --install {{slackbuild_name}}`
 
-- Locate slackbuilds by their name or description:
+- EN (no matching Chinese example): Locate slackbuilds by their name or description:
 
 `slapt-src --search {{search_term}}`
 
-- Display information about a slackbuild:
+- EN (no matching Chinese example): Display information about a slackbuild:
 
 `slapt-src --show {{slackbuild_name}}`

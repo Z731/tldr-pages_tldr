@@ -1,14 +1,18 @@
 # ivpn
 
-## English
+## English introduction
 
 > Command-line interface for the IVPN client.
 > More information: <https://www.ivpn.net>.
 
-- Print the current state of IVPN, including the connection and firewall status:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print the current state of IVPN, including the connection and firewall status:
 
 `ivpn status`
 
-- Print a list of available servers to connect to:
+- EN (no matching Chinese example): Print a list of available servers to connect to:
 
 `ivpn servers`

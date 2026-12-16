@@ -1,34 +1,38 @@
 # swupd
 
-## English
+## English introduction
 
 > Package management utility for Clear Linux.
 > More information: <https://docs.01.org/clearlinux/latest/guides/clear/swupd.html>.
 
-- Update to the latest version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update to the latest version:
 
 `sudo swupd update`
 
-- Show current version, and check whether a newer one exists:
+- EN (no matching Chinese example): Show current version, and check whether a newer one exists:
 
 `swupd check-update`
 
-- List installed bundles:
+- EN (no matching Chinese example): List installed bundles:
 
 `swupd bundle-list`
 
-- Locate the bundle where a wanted package exists:
+- EN (no matching Chinese example): Locate the bundle where a wanted package exists:
 
 `swupd search -b {{package}}`
 
-- Install a new bundle:
+- EN (no matching Chinese example): Install a new bundle:
 
 `sudo swupd bundle-add {{bundle}}`
 
-- Remove a bundle:
+- EN (no matching Chinese example): Remove a bundle:
 
 `sudo swupd bundle-remove {{bundle}}`
 
-- Correct broken or missing files:
+- EN (no matching Chinese example): Correct broken or missing files:
 
 `sudo swupd verify`

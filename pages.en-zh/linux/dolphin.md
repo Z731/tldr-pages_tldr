@@ -1,34 +1,38 @@
 # dolphin
 
-## English
+## English introduction
 
 > KDE's file manager to manage files and directories.
 > More information: <https://apps.kde.org/dolphin/>.
 
-- Launch the file manager:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the file manager:
 
 `dolphin`
 
-- Open specific directories:
+- EN (no matching Chinese example): Open specific directories:
 
 `dolphin {{path/to/directory1 path/to/directory2 ...}}`
 
-- Open with specific files or directories selected:
+- EN (no matching Chinese example): Open with specific files or directories selected:
 
 `dolphin --select {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}`
 
-- Open a new window:
+- EN (no matching Chinese example): Open a new window:
 
 `dolphin --new-window`
 
-- Open specific directories in split view:
+- EN (no matching Chinese example): Open specific directories in split view:
 
 `dolphin --split {{path/to/directory1}} {{path/to/directory2}}`
 
-- Launch the daemon (only required to use the DBus interface):
+- EN (no matching Chinese example): Launch the daemon (only required to use the DBus interface):
 
 `dolphin --daemon`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `dolphin --help`

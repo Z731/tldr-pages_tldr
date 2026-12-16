@@ -1,10 +1,14 @@
 # machine
 
-## English
+## English introduction
 
 > Print machine type.
 > More information: <https://manned.org/machine>.
 
-- Print CPU architecture:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print CPU architecture:
 
 `machine`

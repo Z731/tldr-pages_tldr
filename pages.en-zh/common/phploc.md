@@ -1,34 +1,38 @@
 # phploc
 
-## English
+## English introduction
 
 > A tool for quickly measuring the size and analyzing the structure of a PHP project.
 > More information: <https://github.com/sebastianbergmann/phploc>.
 
-- Analyze a directory and print the result:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Analyze a directory and print the result:
 
 `phploc {{path/to/directory}}`
 
-- Include only specific files from a comma-separated list (globs are allowed):
+- EN (no matching Chinese example): Include only specific files from a comma-separated list (globs are allowed):
 
 `phploc {{path/to/directory}} --names {{files}}`
 
-- Exclude specific files from a comma-separated list (globs are allowed):
+- EN (no matching Chinese example): Exclude specific files from a comma-separated list (globs are allowed):
 
 `phploc {{path/to/directory}} --names-exclude {{files}}`
 
-- Exclude a specific directory from analysis:
+- EN (no matching Chinese example): Exclude a specific directory from analysis:
 
 `phploc {{path/to/directory}} --exclude {{path/to/exclude_directory}}`
 
-- Log the results to a specific CSV file:
+- EN (no matching Chinese example): Log the results to a specific CSV file:
 
 `phploc {{path/to/directory}} --log-csv {{path/to/file}}`
 
-- Log the results to a specific XML file:
+- EN (no matching Chinese example): Log the results to a specific XML file:
 
 `phploc {{path/to/directory}} --log-xml {{path/to/file}}`
 
-- Count PHPUnit test case classes and test methods:
+- EN (no matching Chinese example): Count PHPUnit test case classes and test methods:
 
 `phploc {{path/to/directory}} --count-tests`

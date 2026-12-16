@@ -1,30 +1,34 @@
 # monodevelop
 
-## English
+## English introduction
 
 > Cross platform IDE for C#, F# and more.
 > More information: <https://www.monodevelop.com/>.
 
-- Start MonoDevelop:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start MonoDevelop:
 
 `monodevelop`
 
-- Open a specific file:
+- EN (no matching Chinese example): Open a specific file:
 
 `monodevelop {{path/to/file}}`
 
-- Open a specific file with the caret at a specific position:
+- EN (no matching Chinese example): Open a specific file with the caret at a specific position:
 
 `monodevelop {{path/to/file}};{{line_number}};{{column_number}}`
 
-- Force opening a new window instead of switching to an existing one:
+- EN (no matching Chinese example): Force opening a new window instead of switching to an existing one:
 
 `monodevelop --new-window`
 
-- Disable redirection of `stdout` and `stderr` to a log file:
+- EN (no matching Chinese example): Disable redirection of `stdout` and `stderr` to a log file:
 
 `monodevelop --no-redirect`
 
-- Enable performance monitoring:
+- EN (no matching Chinese example): Enable performance monitoring:
 
 `monodevelop --perf-log`

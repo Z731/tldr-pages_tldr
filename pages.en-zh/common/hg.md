@@ -1,23 +1,27 @@
 # hg
 
-## English
+## English introduction
 
 > A command-line interface for Mercurial, a distributed source control management system.
 > Some subcommands such as `hg commit` have their own usage documentation.
 > More information: <https://www.mercurial-scm.org>.
 
-- Execute Mercurial command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Execute Mercurial command:
 
 `hg {{command}}`
 
-- Call general help:
+- EN (no matching Chinese example): Call general help:
 
 `hg help`
 
-- Call help on a command:
+- EN (no matching Chinese example): Call help on a command:
 
 `hg help {{command}}`
 
-- Check the Mercurial version:
+- EN (no matching Chinese example): Check the Mercurial version:
 
 `hg --version`

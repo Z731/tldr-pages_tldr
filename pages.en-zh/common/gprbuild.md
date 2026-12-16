@@ -1,22 +1,26 @@
 # gprbuild
 
-## English
+## English introduction
 
 > A high-level build tool for projects written in Ada and other languages (C/C++/Fortran).
 > More information: <https://docs.adacore.com/gprbuild-docs/html/gprbuild_ug.html>.
 
-- Build a project (assuming only one `*.gpr` file exists in the current directory):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Build a project (assuming only one `*.gpr` file exists in the current directory):
 
 `gprbuild`
 
-- Build a specific [P]roject file:
+- EN (no matching Chinese example): Build a specific [P]roject file:
 
 `gprbuild -P{{project_name}}`
 
-- Clean up the build workspace:
+- EN (no matching Chinese example): Clean up the build workspace:
 
 `gprclean`
 
-- Install compiled binaries:
+- EN (no matching Chinese example): Install compiled binaries:
 
 `gprinstall --prefix {{path/to/installation/dir}}`

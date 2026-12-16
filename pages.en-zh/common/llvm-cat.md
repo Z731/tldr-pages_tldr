@@ -1,10 +1,14 @@
 # llvm-cat
 
-## English
+## English introduction
 
 > Concatenate LLVM Bitcode (`.bc`) files.
 > More information: <https://github.com/llvm/llvm-project/blob/main/llvm/tools/llvm-cat/llvm-cat.cpp>.
 
-- Concatenate Bitcode files:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Concatenate Bitcode files:
 
 `llvm-cat {{path/to/file1.bc}} {{path/to/file2.bc}} -o {{path/to/out.bc}}`

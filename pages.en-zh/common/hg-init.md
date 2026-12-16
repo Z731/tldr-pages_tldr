@@ -1,14 +1,18 @@
 # hg init
 
-## English
+## English introduction
 
 > Create a new repository in the specified directory.
 > More information: <https://www.mercurial-scm.org/doc/hg.1.html#init>.
 
-- Initialize a new repository in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new repository in the current directory:
 
 `hg init`
 
-- Initialize a new repository in the specified directory:
+- EN (no matching Chinese example): Initialize a new repository in the specified directory:
 
 `hg init {{path/to/directory}}`

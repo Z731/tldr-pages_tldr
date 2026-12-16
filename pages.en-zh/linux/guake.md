@@ -1,30 +1,34 @@
 # guake
 
-## English
+## English introduction
 
 > A drop-down terminal for GNOME.
 > More information: <https://guake-project.org/>.
 
-- Toggle Guake visibility:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Toggle Guake visibility:
 
 `F12`
 
-- Toggle fullscreen mode:
+- EN (no matching Chinese example): Toggle fullscreen mode:
 
 `F11`
 
-- Open a new tab:
+- EN (no matching Chinese example): Open a new tab:
 
 `Ctrl+Shift+T`
 
-- Close the terminal:
+- EN (no matching Chinese example): Close the terminal:
 
 `Super+X`
 
-- Go to the previous tab:
+- EN (no matching Chinese example): Go to the previous tab:
 
 `Ctrl+PageUp`
 
-- Search the selected text in the browser:
+- EN (no matching Chinese example): Search the selected text in the browser:
 
 `Shift+Ctrl+L`

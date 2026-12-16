@@ -1,30 +1,34 @@
 # mandb
 
-## English
+## English introduction
 
 > Manage the pre-formatted manual page database.
 > More information: <https://man7.org/linux/man-pages/man8/mandb.8.html>.
 
-- Purge and process manual pages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Purge and process manual pages:
 
 `mandb`
 
-- Update a single entry:
+- EN (no matching Chinese example): Update a single entry:
 
 `mandb --filename {{path/to/file}}`
 
-- Create entries from scratch instead of updating:
+- EN (no matching Chinese example): Create entries from scratch instead of updating:
 
 `mandb --create`
 
-- Only process user databases:
+- EN (no matching Chinese example): Only process user databases:
 
 `mandb --user-db`
 
-- Do not purge obsolete entries:
+- EN (no matching Chinese example): Do not purge obsolete entries:
 
 `mandb --no-purge`
 
-- Check the validity of manual pages:
+- EN (no matching Chinese example): Check the validity of manual pages:
 
 `mandb --test`

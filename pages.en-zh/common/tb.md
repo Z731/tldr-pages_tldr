@@ -1,30 +1,34 @@
 # tb
 
-## English
+## English introduction
 
 > CLI for managing tasks and notes across multiple boards.
 > More information: <https://github.com/klaussinani/taskbook>.
 
-- Add a new task to a board:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Add a new task to a board:
 
 `tb --task {{task_description}} @{{board_name}}`
 
-- Add a new note to a board:
+- EN (no matching Chinese example): Add a new note to a board:
 
 `tb --note {{note_description}} @{{board_name}}`
 
-- Edit item's priority:
+- EN (no matching Chinese example): Edit item's priority:
 
 `tb --priority @{{item_id}} {{priority}}`
 
-- Check/uncheck item:
+- EN (no matching Chinese example): Check/uncheck item:
 
 `tb --check {{item_id}}`
 
-- Archive all checked items:
+- EN (no matching Chinese example): Archive all checked items:
 
 `tb --clear`
 
-- Move item to a board:
+- EN (no matching Chinese example): Move item to a board:
 
 `tb --move @{{item_id}} {{board_name}}`

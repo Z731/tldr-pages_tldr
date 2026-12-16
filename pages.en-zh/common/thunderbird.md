@@ -1,18 +1,22 @@
 # thunderbird
 
-## English
+## English introduction
 
 > Email client and RSS reader.
 > More information: <https://thunderbird.net>.
 
-- Open thunderbird:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open thunderbird:
 
 `thunderbird`
 
-- Use a specific user profile:
+- EN (no matching Chinese example): Use a specific user profile:
 
 `thunderbird -P {{profile_name}}`
 
-- Use a specific user profile directory:
+- EN (no matching Chinese example): Use a specific user profile directory:
 
 `thunderbird --profile {{path/to/profile/directory}}`

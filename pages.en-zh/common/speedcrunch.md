@@ -1,38 +1,42 @@
 # speedcrunch
 
-## English
+## English introduction
 
 > A high-precision scientific calculator.
 > More information: <https://www.speedcrunch.org>.
 
-- Start speedcrunch:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start speedcrunch:
 
 `speedcrunch`
 
-- Copy the result of the most recent calculation:
+- EN (no matching Chinese example): Copy the result of the most recent calculation:
 
 `Ctrl + R`
 
-- Open the formula book:
+- EN (no matching Chinese example): Open the formula book:
 
 `Ctrl + 1`
 
-- Clear the calculator of recent calculations:
+- EN (no matching Chinese example): Clear the calculator of recent calculations:
 
 `Ctrl + N`
 
-- Wrap highlighted in parentheses (defaults to wrapping all if nothing selected):
+- EN (no matching Chinese example): Wrap highlighted in parentheses (defaults to wrapping all if nothing selected):
 
 `Ctrl + P`
 
-- Load a speedcrunch session:
+- EN (no matching Chinese example): Load a speedcrunch session:
 
 `Ctrl + L`
 
-- Save a speedcrunch session:
+- EN (no matching Chinese example): Save a speedcrunch session:
 
 `Ctrl + S`
 
-- Toggle keypad:
+- EN (no matching Chinese example): Toggle keypad:
 
 `Ctrl + K`

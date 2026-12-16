@@ -1,22 +1,26 @@
 # cmatrix
 
-## English
+## English introduction
 
 > Shows a scrolling Matrix like screen in the terminal.
 > More information: <https://github.com/abishekvashok/cmatrix>.
 
-- Enable asynchronous scrolling:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Enable asynchronous scrolling:
 
 `cmatrix -a`
 
-- Display red text:
+- EN (no matching Chinese example): Display red text:
 
 `cmatrix -C {{red}}`
 
-- Enable rainbow mode:
+- EN (no matching Chinese example): Enable rainbow mode:
 
 `cmatrix -r`
 
-- Set screen update delay to 2 centiseconds (20 milliseconds):
+- EN (no matching Chinese example): Set screen update delay to 2 centiseconds (20 milliseconds):
 
 `cmatrix -u {{2}}`

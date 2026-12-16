@@ -1,14 +1,18 @@
 # mate-calc
 
-## English
+## English introduction
 
 > Calculate mathematic expressions in MATE desktop environment.
 > More information: <https://manned.org/mate-calc>.
 
-- Start the calculator:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the calculator:
 
 `mate-calc`
 
-- Calculate a specific mathematic expression:
+- EN (no matching Chinese example): Calculate a specific mathematic expression:
 
 `mate-calc --solve {{2 + 5}}`

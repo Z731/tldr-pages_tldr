@@ -1,17 +1,19 @@
 # gcp
 
-## English
+## English introduction
 
 > This command is an alias of GNU `cp`.
 
-- View documentation for the original command:
-
-`tldr -p linux cp`
-
-## 中文
+## 中文介绍
 
 > 这是 `-p linux cp` 命令的一个别名。
 
-- 原命令的文档在：
+## Command examples
+
+- EN: View documentation for the original command:
+
+`tldr -p linux cp`
+
+- 中文：原命令的文档在：
 
 `tldr -p linux cp`

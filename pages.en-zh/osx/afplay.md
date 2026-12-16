@@ -1,22 +1,26 @@
 # afplay
 
-## English
+## English introduction
 
 > Command-line audio player.
 > More information: <https://ss64.com/osx/afplay.html>.
 
-- Play a sound file (waits until playback ends):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Play a sound file (waits until playback ends):
 
 `afplay {{path/to/file}}`
 
-- Play a sound file at 2x speed (playback rate):
+- EN (no matching Chinese example): Play a sound file at 2x speed (playback rate):
 
 `afplay --rate {{2}} {{path/to/file}}`
 
-- Play a sound file at half speed:
+- EN (no matching Chinese example): Play a sound file at half speed:
 
 `afplay --rate {{0.5}} {{path/to/file}}`
 
-- Play the first N seconds of a sound file:
+- EN (no matching Chinese example): Play the first N seconds of a sound file:
 
 `afplay --time {{seconds}} {{path/to/file}}`

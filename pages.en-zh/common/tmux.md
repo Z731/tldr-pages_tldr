@@ -1,39 +1,43 @@
 # tmux
 
-## English
+## English introduction
 
 > Terminal multiplexer. It allows multiple sessions with windows, panes, and more.
 > See also `zellij` and `screen`.
 > More information: <https://github.com/tmux/tmux>.
 
-- Start a new session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a new session:
 
 `tmux`
 
-- Start a new named session:
+- EN (no matching Chinese example): Start a new named session:
 
 `tmux new -s {{name}}`
 
-- List existing sessions:
+- EN (no matching Chinese example): List existing sessions:
 
 `tmux ls`
 
-- Attach to the most recently used session:
+- EN (no matching Chinese example): Attach to the most recently used session:
 
 `tmux attach`
 
-- Detach from the current session (inside a tmux session):
+- EN (no matching Chinese example): Detach from the current session (inside a tmux session):
 
 `Ctrl-B d`
 
-- Create a new window (inside a tmux session):
+- EN (no matching Chinese example): Create a new window (inside a tmux session):
 
 `Ctrl-B c`
 
-- Switch between sessions and windows (inside a tmux session):
+- EN (no matching Chinese example): Switch between sessions and windows (inside a tmux session):
 
 `Ctrl-B w`
 
-- Kill a session by name:
+- EN (no matching Chinese example): Kill a session by name:
 
 `tmux kill-session -t {{name}}`

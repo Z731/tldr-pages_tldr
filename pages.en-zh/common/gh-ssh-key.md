@@ -1,22 +1,26 @@
 # gh ssh-key
 
-## English
+## English introduction
 
 > Manage GitHub SSH keys from the command-line.
 > More information: <https://cli.github.com/manual/gh_ssh-key>.
 
-- Display help:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display help:
 
 `gh ssh-key`
 
-- List SSH keys for the currently authenticated user:
+- EN (no matching Chinese example): List SSH keys for the currently authenticated user:
 
 `gh ssh-key list`
 
-- Add an SSH key to the currently authenticated user's account:
+- EN (no matching Chinese example): Add an SSH key to the currently authenticated user's account:
 
 `gh ssh-key add {{path/to/key.pub}}`
 
-- Add an SSH key to the currently authenticated user's account with a specific title:
+- EN (no matching Chinese example): Add an SSH key to the currently authenticated user's account with a specific title:
 
 `gh ssh-key add --title {{title}} {{path/to/key.pub}}`

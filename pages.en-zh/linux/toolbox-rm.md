@@ -1,19 +1,23 @@
 # toolbox rm
 
-## English
+## English introduction
 
 > Remove one or more `toolbox` containers.
 > See also: `toolbox rmi`.
 > More information: <https://manned.org/toolbox-rm.1>.
 
-- Remove a toolbox container:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Remove a toolbox container:
 
 `toolbox rm {{container_name}}`
 
-- Remove all `toolbox` containers:
+- EN (no matching Chinese example): Remove all `toolbox` containers:
 
 `toolbox rm --all`
 
-- Force the removal of a currently active `toolbox` container:
+- EN (no matching Chinese example): Force the removal of a currently active `toolbox` container:
 
 `toolbox rm --force {{container_name}}`

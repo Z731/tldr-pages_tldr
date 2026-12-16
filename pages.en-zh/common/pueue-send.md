@@ -1,14 +1,18 @@
 # pueue send
 
-## English
+## English introduction
 
 > Send input to a task.
 > More information: <https://github.com/Nukesor/pueue>.
 
-- Send input to a running command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Send input to a running command:
 
 `pueue send {{task_id}} "{{input}}"`
 
-- Send confirmation to a task expecting y/N (e.g. apt, cp):
+- EN (no matching Chinese example): Send confirmation to a task expecting y/N (e.g. apt, cp):
 
 `pueue send {{task_id}} {{y}}`

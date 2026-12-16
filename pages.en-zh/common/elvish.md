@@ -1,19 +1,23 @@
 # elvish
 
-## English
+## English introduction
 
 > Expressive programming language and a versatile interactive shell.
 > See also: `nu`.
 > More information: <https://elv.sh>.
 
-- Start an interactive shell session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive shell session:
 
 `elvish`
 
-- Execute specific [c]ommands:
+- EN (no matching Chinese example): Execute specific [c]ommands:
 
 `elvish -c "{{echo 'elvish is executed'}}"`
 
-- Execute a specific script:
+- EN (no matching Chinese example): Execute a specific script:
 
 `elvish {{path/to/script.elv}}`

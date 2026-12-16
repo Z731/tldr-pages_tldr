@@ -1,30 +1,34 @@
 # dotnet restore
 
-## English
+## English introduction
 
 > Restores the dependencies and tools of a .NET project.
 > More information: <https://learn.microsoft.com/dotnet/core/tools/dotnet-restore>.
 
-- Restore dependencies for a .NET project or solution in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Restore dependencies for a .NET project or solution in the current directory:
 
 `dotnet restore`
 
-- Restore dependencies for a .NET project or solution in a specific location:
+- EN (no matching Chinese example): Restore dependencies for a .NET project or solution in a specific location:
 
 `dotnet restore {{path/to/project_or_solution}}`
 
-- Restore dependencies without caching the HTTP requests:
+- EN (no matching Chinese example): Restore dependencies without caching the HTTP requests:
 
 `dotnet restore --no-cache`
 
-- Force all dependencies to be resolved even if the last restore was successful:
+- EN (no matching Chinese example): Force all dependencies to be resolved even if the last restore was successful:
 
 `dotnet restore --force`
 
-- Restore dependencies using package source failures as warnings:
+- EN (no matching Chinese example): Restore dependencies using package source failures as warnings:
 
 `dotnet restore --ignore-failed-sources`
 
-- Restore dependencies with a specific verbosity level:
+- EN (no matching Chinese example): Restore dependencies with a specific verbosity level:
 
 `dotnet restore --verbosity {{quiet|minimal|normal|detailed|diagnostic}}`

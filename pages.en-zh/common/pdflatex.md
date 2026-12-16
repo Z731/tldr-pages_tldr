@@ -1,18 +1,22 @@
 # pdflatex
 
-## English
+## English introduction
 
 > Compile a PDF document from LaTeX source files.
 > More information: <https://manned.org/pdflatex>.
 
-- Compile a PDF document:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compile a PDF document:
 
 `pdflatex {{source.tex}}`
 
-- Compile a PDF document specifying an output directory:
+- EN (no matching Chinese example): Compile a PDF document specifying an output directory:
 
 `pdflatex -output-directory={{path/to/directory}} {{source.tex}}`
 
-- Compile a PDF document, exiting on each error:
+- EN (no matching Chinese example): Compile a PDF document, exiting on each error:
 
 `pdflatex -halt-on-error {{source.tex}}`

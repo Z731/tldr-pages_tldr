@@ -1,18 +1,22 @@
 # caffeine
 
-## English
+## English introduction
 
 > Prevent desktop idleness in full-screen mode.
 > More information: <https://manned.org/caffeine>.
 
-- Start a caffeine server:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a caffeine server:
 
 `caffeine`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `caffeine --help`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `caffeine --version`

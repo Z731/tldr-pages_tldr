@@ -1,22 +1,26 @@
 # mpd
 
-## English
+## English introduction
 
 > Music Player Daemon.
 > More information: <https://www.musicpd.org/>.
 
-- Start MPD:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start MPD:
 
 `mpd`
 
-- Start MPD but don't read from the configuration file:
+- EN (no matching Chinese example): Start MPD but don't read from the configuration file:
 
 `mpd --no-config`
 
-- Start MPD and don't detach it from the console:
+- EN (no matching Chinese example): Start MPD and don't detach it from the console:
 
 `mpd --no-daemon`
 
-- Kill the currently running MPD session:
+- EN (no matching Chinese example): Kill the currently running MPD session:
 
 `mpd --kill`

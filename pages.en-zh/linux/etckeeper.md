@@ -1,26 +1,30 @@
 # etckeeper
 
-## English
+## English introduction
 
 > Track system configuration files in Git.
 > More information: <https://etckeeper.branchable.com/>.
 
-- Set up a Git repo and perform various setup tasks (run from `/etc`):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Set up a Git repo and perform various setup tasks (run from `/etc`):
 
 `sudo etckeeper init`
 
-- Commit all changes in `/etc`:
+- EN (no matching Chinese example): Commit all changes in `/etc`:
 
 `sudo etckeeper commit {{message}}`
 
-- Run arbitrary Git commands:
+- EN (no matching Chinese example): Run arbitrary Git commands:
 
 `sudo etckeeper vcs {{status}}`
 
-- Check if there are uncommitted changes (only returns an exit code):
+- EN (no matching Chinese example): Check if there are uncommitted changes (only returns an exit code):
 
 `sudo etckeeper unclean`
 
-- Destroy existing repo and stop tracking changes:
+- EN (no matching Chinese example): Destroy existing repo and stop tracking changes:
 
 `sudo etckeeper uninit`

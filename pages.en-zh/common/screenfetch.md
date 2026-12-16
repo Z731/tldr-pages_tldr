@@ -1,26 +1,30 @@
 # screenfetch
 
-## English
+## English introduction
 
 > Display system information.
 > More information: <https://github.com/KittyKatt/screenFetch>.
 
-- Start screenfetch:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start screenfetch:
 
 `screenfetch`
 
-- Take a screenshot (requires 'scrot'):
+- EN (no matching Chinese example): Take a screenshot (requires 'scrot'):
 
 `screenfetch -s`
 
-- Specify distribution logo:
+- EN (no matching Chinese example): Specify distribution logo:
 
 `screenfetch -A '{{distribution_name}}'`
 
-- Specify distribution logo and text:
+- EN (no matching Chinese example): Specify distribution logo and text:
 
 `screenfetch -D '{{distribution_name}}'`
 
-- Strip all color:
+- EN (no matching Chinese example): Strip all color:
 
 `screenfetch -N`

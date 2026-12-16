@@ -1,14 +1,18 @@
 # vipw
 
-## English
+## English introduction
 
 > Edit the password file.
 > More information: <https://manned.org/vipw>.
 
-- Edit the password file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Edit the password file:
 
 `vipw`
 
-- Display the current version of `vipw`:
+- EN (no matching Chinese example): Display the current version of `vipw`:
 
 `vipw --version`

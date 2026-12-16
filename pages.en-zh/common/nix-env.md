@@ -1,38 +1,42 @@
 # nix-env
 
-## English
+## English introduction
 
 > Manipulate or query Nix user environments.
 > More information: <https://nixos.org/manual/nix/stable/#sec-nix-env>.
 
-- List all installed packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all installed packages:
 
 `nix-env -q`
 
-- Query installed packages:
+- EN (no matching Chinese example): Query installed packages:
 
 `nix-env -q {{search_term}}`
 
-- Query available packages:
+- EN (no matching Chinese example): Query available packages:
 
 `nix-env -qa {{search_term}}`
 
-- Install package:
+- EN (no matching Chinese example): Install package:
 
 `nix-env -iA nixpkgs.{{pkg_name}}`
 
-- Install a package from a URL:
+- EN (no matching Chinese example): Install a package from a URL:
 
 `nix-env -i {{pkg_name}} --file {{example.com}}`
 
-- Uninstall package:
+- EN (no matching Chinese example): Uninstall package:
 
 `nix-env -e {{pkg_name}}`
 
-- Upgrade one package:
+- EN (no matching Chinese example): Upgrade one package:
 
 `nix-env -u {{pkg_name}}`
 
-- Upgrade all packages:
+- EN (no matching Chinese example): Upgrade all packages:
 
 `nix-env -u`

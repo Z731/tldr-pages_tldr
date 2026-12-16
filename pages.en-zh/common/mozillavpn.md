@@ -1,38 +1,42 @@
 # mozillavpn
 
-## English
+## English introduction
 
 > A Virtual Private Network from the makers of Firefox.
 > More information: <https://github.com/mozilla-mobile/mozilla-vpn-client/wiki/Command-line-interface>.
 
-- Log in with an interactive prompt:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Log in with an interactive prompt:
 
 `mozillavpn login`
 
-- Connect to Mozilla VPN:
+- EN (no matching Chinese example): Connect to Mozilla VPN:
 
 `mozillavpn activate`
 
-- Display the connection status:
+- EN (no matching Chinese example): Display the connection status:
 
 `mozillavpn status`
 
-- List available servers:
+- EN (no matching Chinese example): List available servers:
 
 `mozillavpn servers`
 
-- Select a specific server:
+- EN (no matching Chinese example): Select a specific server:
 
 `mozillavpn select {{server_name}}`
 
-- Disconnect from Mozilla VPN:
+- EN (no matching Chinese example): Disconnect from Mozilla VPN:
 
 `mozillavpn deactivate`
 
-- Log out:
+- EN (no matching Chinese example): Log out:
 
 `mozillavpn logout`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `mozillavpn {{subcommand}} --help`

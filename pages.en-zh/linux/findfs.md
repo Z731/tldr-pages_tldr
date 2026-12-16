@@ -1,22 +1,26 @@
 # findfs
 
-## English
+## English introduction
 
 > Finds a filesystem by label or UUID.
 > More information: <https://mirrors.edge.kernel.org/pub/linux/utils/util-linux>.
 
-- Search block devices by filesystem label:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search block devices by filesystem label:
 
 `findfs LABEL={{label}}`
 
-- Search by filesystem UUID:
+- EN (no matching Chinese example): Search by filesystem UUID:
 
 `findfs UUID={{uuid}}`
 
-- Search by partition label (GPT or MAC partition table):
+- EN (no matching Chinese example): Search by partition label (GPT or MAC partition table):
 
 `findfs PARTLABEL={{partition_label}}`
 
-- Search by partition UUID (GPT partition table only):
+- EN (no matching Chinese example): Search by partition UUID (GPT partition table only):
 
 `findfs PARTUUID={{partition_uuid}}`

@@ -1,15 +1,19 @@
 # dhcp6d
 
-## English
+## English introduction
 
 > Stateless DHCPv6 server. See also: `InternetSharing`.
 > It should not be invoked manually.
 > More information: <https://www.manpagez.com/man/8/dhcp6d/>.
 
-- Start the daemon:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the daemon:
 
 `dhcp6d`
 
-- Use a custom configuration:
+- EN (no matching Chinese example): Use a custom configuration:
 
 `dhcp6d {{path/to/config}}`

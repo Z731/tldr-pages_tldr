@@ -1,27 +1,31 @@
 # xcode-select
 
-## English
+## English introduction
 
 > Switch between different versions of Xcode and the included developer tools.
 > Also used to update the path to Xcode if it is moved after installation.
 > More information: <https://developer.apple.com/library/archive/technotes/tn2339/_index.html>.
 
-- Install Xcode's command-line tools:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install Xcode's command-line tools:
 
 `xcode-select --install`
 
-- Select a given path as the active developer directory:
+- EN (no matching Chinese example): Select a given path as the active developer directory:
 
 `xcode-select --switch {{path/to/Xcode.app/Contents/Developer}}`
 
-- Select a given Xcode instance and use its developer directory as the active one:
+- EN (no matching Chinese example): Select a given Xcode instance and use its developer directory as the active one:
 
 `xcode-select --switch {{path/to/Xcode.app}}`
 
-- Print the currently selected developer directory:
+- EN (no matching Chinese example): Print the currently selected developer directory:
 
 `xcode-select --print-path`
 
-- Discard any user-specified developer directory so that it will be found via the default search mechanism:
+- EN (no matching Chinese example): Discard any user-specified developer directory so that it will be found via the default search mechanism:
 
 `sudo xcode-select --reset`

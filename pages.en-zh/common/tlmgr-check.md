@@ -1,30 +1,34 @@
 # tlmgr check
 
-## English
+## English introduction
 
 > Check the consistency of a TeX Live installation.
 > More information: <https://www.tug.org/texlive/tlmgr.html>.
 
-- Check the consistency of the whole TeX Live installation:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check the consistency of the whole TeX Live installation:
 
 `tlmgr check all`
 
-- Check the consistency of the whole TeX Live information in verbose mode:
+- EN (no matching Chinese example): Check the consistency of the whole TeX Live information in verbose mode:
 
 `tlmgr check all -v`
 
-- Check for missing dependencies:
+- EN (no matching Chinese example): Check for missing dependencies:
 
 `tlmgr check depends`
 
-- Check if all TeX Live executables are present:
+- EN (no matching Chinese example): Check if all TeX Live executables are present:
 
 `tlmgr check executes`
 
-- Check if all files listed in the local TLPDB are present:
+- EN (no matching Chinese example): Check if all files listed in the local TLPDB are present:
 
 `tlmgr check files`
 
-- Check for duplicate filenames in the runfiles sections:
+- EN (no matching Chinese example): Check for duplicate filenames in the runfiles sections:
 
 `tlmgr check runfiles`

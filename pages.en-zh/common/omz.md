@@ -1,34 +1,38 @@
 # omz
 
-## English
+## English introduction
 
 > Oh My Zsh command-line tool.
 > More information: <https://github.com/ohmyzsh/ohmyzsh>.
 
-- Update Oh My Zsh:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update Oh My Zsh:
 
 `omz update`
 
-- Print the changes from the latest update of Oh My Zsh:
+- EN (no matching Chinese example): Print the changes from the latest update of Oh My Zsh:
 
 `omz changelog`
 
-- Restart the current Zsh session and Oh My Zsh:
+- EN (no matching Chinese example): Restart the current Zsh session and Oh My Zsh:
 
 `omz reload`
 
-- List all available plugins:
+- EN (no matching Chinese example): List all available plugins:
 
 `omz plugin list`
 
-- Enable/Disable an Oh My Zsh plugin:
+- EN (no matching Chinese example): Enable/Disable an Oh My Zsh plugin:
 
 `omz plugin {{enable|disable}} {{plugin}}`
 
-- List all available themes:
+- EN (no matching Chinese example): List all available themes:
 
 `omz theme list`
 
-- Set an Oh My Zsh theme in `~/.zshrc`:
+- EN (no matching Chinese example): Set an Oh My Zsh theme in `~/.zshrc`:
 
 `omz theme set {{theme}}`

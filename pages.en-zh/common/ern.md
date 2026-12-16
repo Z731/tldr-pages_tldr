@@ -1,34 +1,38 @@
 # ern
 
-## English
+## English introduction
 
 > Electrode Native platform command line client.
 > More information: <https://native.electrode.io/reference/index-6>.
 
-- Create a new `ern` application (`MiniApp`):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new `ern` application (`MiniApp`):
 
 `ern create-miniapp {{application_name}}`
 
-- Run one or more `MiniApps` in the iOS / Android Runner application:
+- EN (no matching Chinese example): Run one or more `MiniApps` in the iOS / Android Runner application:
 
 `ern run-{{ios|android}}`
 
-- Create an Electrode Native container:
+- EN (no matching Chinese example): Create an Electrode Native container:
 
 `ern create-container --miniapps {{/path/to/miniapp_directory}} --platform {{ios|android}}`
 
-- Publish an Electrode Native container to a local Maven repository:
+- EN (no matching Chinese example): Publish an Electrode Native container to a local Maven repository:
 
 `ern publish-container --publisher {{maven}} --platform {{android}} --extra {{'{"groupId":"com.walmart.ern","artifactId":"quickstart"}'}}`
 
-- Transform an iOS container into a pre-compiled binary framework:
+- EN (no matching Chinese example): Transform an iOS container into a pre-compiled binary framework:
 
 `ern transform-container --platform {{ios}} --transformer {{xcframework}}`
 
-- List all installed versions of Electrode Native:
+- EN (no matching Chinese example): List all installed versions of Electrode Native:
 
 `ern platform versions`
 
-- Set a logging level:
+- EN (no matching Chinese example): Set a logging level:
 
 `ern platform config set logLevel {{trace|debug}}`

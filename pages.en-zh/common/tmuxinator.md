@@ -1,26 +1,30 @@
 # tmuxinator
 
-## English
+## English introduction
 
 > Create and manage tmux sessions easily.
 > More information: <https://github.com/tmuxinator/tmuxinator>.
 
-- Create a new project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new project:
 
 `tmuxinator new {{project}}`
 
-- Edit a project:
+- EN (no matching Chinese example): Edit a project:
 
 `tmuxinator edit {{project}}`
 
-- List projects:
+- EN (no matching Chinese example): List projects:
 
 `tmuxinator list`
 
-- Start a tmux session based on project:
+- EN (no matching Chinese example): Start a tmux session based on project:
 
 `tmuxinator start {{project}}`
 
-- Stop a project's tmux session:
+- EN (no matching Chinese example): Stop a project's tmux session:
 
 `tmuxinator stop {{project}}`

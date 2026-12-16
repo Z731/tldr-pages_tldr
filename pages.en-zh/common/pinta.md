@@ -1,14 +1,18 @@
 # pinta
 
-## English
+## English introduction
 
 > Pinta is a free, open source program for drawing and image editing.
 > More information: <https://www.pinta-project.com/>.
 
-- Start Pinta:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start Pinta:
 
 `pinta`
 
-- Open specific files:
+- EN (no matching Chinese example): Open specific files:
 
 `pinta {{path/to/image1 path/to/image2 ...}}`

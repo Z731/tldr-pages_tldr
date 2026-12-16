@@ -1,26 +1,30 @@
 # wrangler
 
-## English
+## English introduction
 
 > Cloudflare Workers command-line tool.
 > More information: <https://developers.cloudflare.com/workers/>.
 
-- Initialize a project with a skeleton configuration:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a project with a skeleton configuration:
 
 `wrangler init {{project_name}}`
 
-- Authenticate with Cloudflare:
+- EN (no matching Chinese example): Authenticate with Cloudflare:
 
 `wrangler login`
 
-- Start a local development server:
+- EN (no matching Chinese example): Start a local development server:
 
 `wrangler dev --host {{hostname}}`
 
-- Publish the worker script:
+- EN (no matching Chinese example): Publish the worker script:
 
 `wrangler publish`
 
-- Aggregate logs from the production worker:
+- EN (no matching Chinese example): Aggregate logs from the production worker:
 
 `wrangler tail`

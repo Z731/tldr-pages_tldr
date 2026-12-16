@@ -1,27 +1,31 @@
 # nrm
 
-## English
+## English introduction
 
 > npm registry manager.
 > Helps to easily switch between different npm registries.
 > More information: <https://github.com/Pana/nrm>.
 
-- List all registries:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all registries:
 
 `nrm ls`
 
-- Change to a particular registry:
+- EN (no matching Chinese example): Change to a particular registry:
 
 `nrm use {{registry}}`
 
-- Show the response time for all registries:
+- EN (no matching Chinese example): Show the response time for all registries:
 
 `nrm test`
 
-- Add a custom registry:
+- EN (no matching Chinese example): Add a custom registry:
 
 `nrm add {{registry}} {{url}}`
 
-- Delete a registry:
+- EN (no matching Chinese example): Delete a registry:
 
 `nrm del {{registry}}`

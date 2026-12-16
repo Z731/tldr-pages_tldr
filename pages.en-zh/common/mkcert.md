@@ -1,26 +1,30 @@
 # mkcert
 
-## English
+## English introduction
 
 > Tool for making locally-trusted development certificates.
 > More information: <https://github.com/FiloSottile/mkcert>.
 
-- Install the local CA in the system trust store:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install the local CA in the system trust store:
 
 `mkcert -install`
 
-- Generate certificate and private key for a given domain:
+- EN (no matching Chinese example): Generate certificate and private key for a given domain:
 
 `mkcert {{example.org}}`
 
-- Generate certificate and private key for multiple domains:
+- EN (no matching Chinese example): Generate certificate and private key for multiple domains:
 
 `mkcert {{example.org}} {{myapp.dev}} {{127.0.0.1}}`
 
-- Generate wildcard certificate and private key for a given domain and its subdomains:
+- EN (no matching Chinese example): Generate wildcard certificate and private key for a given domain and its subdomains:
 
 `mkcert "{{*.example.it}}"`
 
-- Uninstall the local CA:
+- EN (no matching Chinese example): Uninstall the local CA:
 
 `mkcert -uninstall`

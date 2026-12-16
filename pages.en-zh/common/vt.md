@@ -1,39 +1,43 @@
 # vt
 
-## English
+## English introduction
 
 > Command-line interface for VirusTotal.
 > API key from a VirusTotal account is required for this command.
 > More information: <https://github.com/VirusTotal/vt-cli>.
 
-- Scan a specific file for viruses:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Scan a specific file for viruses:
 
 `vt scan file {{path/to/file}}`
 
-- Scan a URL for viruses:
+- EN (no matching Chinese example): Scan a URL for viruses:
 
 `vt scan url {{url}}`
 
-- Display information from a specific analysis:
+- EN (no matching Chinese example): Display information from a specific analysis:
 
 `vt analysis {{file_id|analysis_id}}`
 
-- Download files in encrypted `.zip` format (requires premium account):
+- EN (no matching Chinese example): Download files in encrypted `.zip` format (requires premium account):
 
 `vt download {{file_id}} --output {{path/to/directory}} --zip --zip-password {{password}}`
 
-- Initialize or re-initialize `vt` to enter API key interactively:
+- EN (no matching Chinese example): Initialize or re-initialize `vt` to enter API key interactively:
 
 `vt init`
 
-- Display information about a domain:
+- EN (no matching Chinese example): Display information about a domain:
 
 `vt domain {{url}}`
 
-- Display information for a specific URL:
+- EN (no matching Chinese example): Display information for a specific URL:
 
 `vt url {{url}}`
 
-- Display information for a specific IP address:
+- EN (no matching Chinese example): Display information for a specific IP address:
 
 `vt domain {{ip_address}}`

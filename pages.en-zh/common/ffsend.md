@@ -1,26 +1,30 @@
 # ffsend
 
-## English
+## English introduction
 
 > Easily and securely share files from command-line.
 > More information: <https://gitlab.com/timvisee/ffsend>.
 
-- Upload a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Upload a file:
 
 `ffsend upload {{path/to/file}}`
 
-- Download a file:
+- EN (no matching Chinese example): Download a file:
 
 `ffsend download {{url}}`
 
-- Upload a file with password:
+- EN (no matching Chinese example): Upload a file with password:
 
 `ffsend upload {{path/to/file}} -p {{password}}`
 
-- Download a file protected by password:
+- EN (no matching Chinese example): Download a file protected by password:
 
 `ffsend download {{path/to/file}} -p {{password}}`
 
-- Upload a file and allow 4 downloads:
+- EN (no matching Chinese example): Upload a file and allow 4 downloads:
 
 `ffsend upload {{path/to/file}} -d {{4}}`

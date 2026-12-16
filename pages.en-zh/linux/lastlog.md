@@ -1,22 +1,26 @@
 # lastlog
 
-## English
+## English introduction
 
 > Show the most recent login of all users or of a given user.
 > More information: <https://manned.org/lastlog>.
 
-- Display the most recent login of all users:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the most recent login of all users:
 
 `lastlog`
 
-- Display the lastlog record of the specified user:
+- EN (no matching Chinese example): Display the lastlog record of the specified user:
 
 `lastlog --user {{username}}`
 
-- Display records older than 7 days:
+- EN (no matching Chinese example): Display records older than 7 days:
 
 `lastlog --before {{7}}`
 
-- Display records more recent than 3 days:
+- EN (no matching Chinese example): Display records more recent than 3 days:
 
 `lastlog -time {{3}}`

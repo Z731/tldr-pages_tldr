@@ -1,18 +1,22 @@
 # fuck
 
-## English
+## English introduction
 
 > Corrects your previous console command.
 > More information: <https://github.com/nvbn/thefuck>.
 
-- Set the `fuck` alias to `thefuck` tool:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Set the `fuck` alias to `thefuck` tool:
 
 `eval "$(thefuck --alias)"`
 
-- Try to match a rule for the previous command:
+- EN (no matching Chinese example): Try to match a rule for the previous command:
 
 `fuck`
 
-- Confirm the first choice immediately (correct argument depends on level of annoyance):
+- EN (no matching Chinese example): Confirm the first choice immediately (correct argument depends on level of annoyance):
 
 `fuck --{{yes|yeah|hard}}`

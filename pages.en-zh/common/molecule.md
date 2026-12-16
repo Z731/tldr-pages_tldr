@@ -1,26 +1,30 @@
 # molecule
 
-## English
+## English introduction
 
 > Molecule helps testing Ansible roles.
 > More information: <https://molecule.readthedocs.io>.
 
-- Create a new Ansible role:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new Ansible role:
 
 `molecule init role --role-name {{role_name}}`
 
-- Run tests:
+- EN (no matching Chinese example): Run tests:
 
 `molecule test`
 
-- Start the instance:
+- EN (no matching Chinese example): Start the instance:
 
 `molecule create`
 
-- Configure the instance:
+- EN (no matching Chinese example): Configure the instance:
 
 `molecule converge`
 
-- Log in into the instance:
+- EN (no matching Chinese example): Log in into the instance:
 
 `molecule login`

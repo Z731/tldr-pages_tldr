@@ -1,18 +1,22 @@
 # ldconfig
 
-## English
+## English introduction
 
 > Configure symlinks and cache for shared library dependencies.
 > More information: <https://manned.org/ldconfig>.
 
-- Update symlinks and rebuild the cache (usually run when a new library is installed):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update symlinks and rebuild the cache (usually run when a new library is installed):
 
 `sudo ldconfig`
 
-- Update the symlinks for a given directory:
+- EN (no matching Chinese example): Update the symlinks for a given directory:
 
 `sudo ldconfig -n {{path/to/directory}}`
 
-- Print the libraries in the cache and check whether a given library is present:
+- EN (no matching Chinese example): Print the libraries in the cache and check whether a given library is present:
 
 `ldconfig -p | grep {{library_name}}`

@@ -1,17 +1,19 @@
 # grlogin
 
-## English
+## English introduction
 
 > This command is an alias of GNU `rlogin`.
 
-- View documentation for the original command:
-
-`tldr -p linux rlogin`
-
-## 中文
+## 中文介绍
 
 > 这是 `-p linux rlogin` 命令的一个别名。
 
-- 原命令的文档在：
+## Command examples
+
+- EN: View documentation for the original command:
+
+`tldr -p linux rlogin`
+
+- 中文：原命令的文档在：
 
 `tldr -p linux rlogin`

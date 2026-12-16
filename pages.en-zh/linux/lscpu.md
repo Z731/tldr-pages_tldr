@@ -1,18 +1,22 @@
 # lscpu
 
-## English
+## English introduction
 
 > Displays information about the CPU architecture.
 > More information: <https://manned.org/lscpu>.
 
-- Display information about all CPUs:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display information about all CPUs:
 
 `lscpu`
 
-- Display information in a table:
+- EN (no matching Chinese example): Display information in a table:
 
 `lscpu --extended`
 
-- Display only information about offline CPUs in a table:
+- EN (no matching Chinese example): Display only information about offline CPUs in a table:
 
 `lscpu --extended --offline`

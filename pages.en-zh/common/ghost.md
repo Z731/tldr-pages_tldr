@@ -1,38 +1,42 @@
 # ghost
 
-## English
+## English introduction
 
 > A blogging platform and headless CMS.
 > More information: <https://ghost.org>.
 
-- Install Ghost in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install Ghost in the current directory:
 
 `ghost install`
 
-- Start an instance of Ghost:
+- EN (no matching Chinese example): Start an instance of Ghost:
 
 `ghost start`
 
-- Restart the Ghost instance:
+- EN (no matching Chinese example): Restart the Ghost instance:
 
 `ghost restart`
 
-- Check the system for any potential hiccups while installing or updating Ghost:
+- EN (no matching Chinese example): Check the system for any potential hiccups while installing or updating Ghost:
 
 `ghost doctor`
 
-- View the logs of a Ghost instance:
+- EN (no matching Chinese example): View the logs of a Ghost instance:
 
 `ghost log {{name}}`
 
-- Run a Ghost instance directly (used by process managers and for debugging):
+- EN (no matching Chinese example): Run a Ghost instance directly (used by process managers and for debugging):
 
 `ghost run`
 
-- View running Ghost processes:
+- EN (no matching Chinese example): View running Ghost processes:
 
 `ghost ls`
 
-- View or edit Ghost configuration:
+- EN (no matching Chinese example): View or edit Ghost configuration:
 
 `ghost config {{key}} {{value}}`

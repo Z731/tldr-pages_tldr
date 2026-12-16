@@ -1,22 +1,26 @@
 # gpupdate
 
-## English
+## English introduction
 
 > A tool to check and apply Windows Group Policy settings.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/gpupdate>.
 
-- Check and apply updated Group Policy settings:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check and apply updated Group Policy settings:
 
 `gpupdate`
 
-- Specify the target Group Policy settings to check for update:
+- EN (no matching Chinese example): Specify the target Group Policy settings to check for update:
 
 `gpupdate /target:{{computer|user}}`
 
-- Force all Group Policy settings to be reapplied:
+- EN (no matching Chinese example): Force all Group Policy settings to be reapplied:
 
 `gpupdate /force`
 
-- Display detailed usage information:
+- EN (no matching Chinese example): Display detailed usage information:
 
 `gpupdate /?`

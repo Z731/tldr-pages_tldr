@@ -1,31 +1,35 @@
 # gimp
 
-## English
+## English introduction
 
 > GNU image manipulation program.
 > See also: `krita`.
 > More information: <https://docs.gimp.org/en/gimp-fire-up.html#gimp-concepts-running-command-line>.
 
-- Start GIMP:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start GIMP:
 
 `gimp`
 
-- Open specific files:
+- EN (no matching Chinese example): Open specific files:
 
 `gimp {{path/to/image1 path/to/image2 ...}}`
 
-- Open specific files in a new window:
+- EN (no matching Chinese example): Open specific files in a new window:
 
 `gimp --new-instance {{path/to/image1 path/to/image2 ...}}`
 
-- Start without a splash screen:
+- EN (no matching Chinese example): Start without a splash screen:
 
 `gimp --no-splash`
 
-- Print errors and warnings to the console instead of showing them in a dialog box:
+- EN (no matching Chinese example): Print errors and warnings to the console instead of showing them in a dialog box:
 
 `gimp --console-messages`
 
-- Enable debugging signal handlers:
+- EN (no matching Chinese example): Enable debugging signal handlers:
 
 `gimp --debug-handlers`

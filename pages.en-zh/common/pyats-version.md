@@ -1,22 +1,26 @@
 # pyats version
 
-## English
+## English introduction
 
 > View and upgrade the pyATS installation.
 > More information: <https://developer.cisco.com/pyats/>.
 
-- Display version of all packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display version of all packages:
 
 `pyats version check`
 
-- Display outdated packages:
+- EN (no matching Chinese example): Display outdated packages:
 
 `pyats version check --outdated`
 
-- Update packages to the most recent version:
+- EN (no matching Chinese example): Update packages to the most recent version:
 
 `pyats version update`
 
-- Update or downgrade packages to a specific version:
+- EN (no matching Chinese example): Update or downgrade packages to a specific version:
 
 `pyats version update {{version}}`

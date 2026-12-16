@@ -1,38 +1,42 @@
 # less
 
-## English
+## English introduction
 
 > Open a file for interactive reading, allowing scrolling and search.
 > More information: <https://greenwoodsoftware.com/less/>.
 
-- Open a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a file:
 
 `less {{source_file}}`
 
-- Page down / up:
+- EN (no matching Chinese example): Page down / up:
 
 `<Space> (down), b (up)`
 
-- Go to end / start of file:
+- EN (no matching Chinese example): Go to end / start of file:
 
 `G (end), g (start)`
 
-- Forward search for a string (press `n`/`N` to go to next/previous match):
+- EN (no matching Chinese example): Forward search for a string (press `n`/`N` to go to next/previous match):
 
 `/{{something}}`
 
-- Backward search for a string (press `n`/`N` to go to next/previous match):
+- EN (no matching Chinese example): Backward search for a string (press `n`/`N` to go to next/previous match):
 
 `?{{something}}`
 
-- Follow the output of the currently opened file:
+- EN (no matching Chinese example): Follow the output of the currently opened file:
 
 `F`
 
-- Open the current file in an editor:
+- EN (no matching Chinese example): Open the current file in an editor:
 
 `v`
 
-- Exit:
+- EN (no matching Chinese example): Exit:
 
 `q`

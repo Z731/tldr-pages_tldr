@@ -1,23 +1,27 @@
 # csh
 
-## English
+## English introduction
 
 > The shell (command interpreter) with C-like syntax.
 > See also: `tcsh`.
 > More information: <https://www.mkssoftware.com/docs/man1/csh.1.asp>.
 
-- Start an interactive shell session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive shell session:
 
 `csh`
 
-- Start an interactive shell session without loading startup configs:
+- EN (no matching Chinese example): Start an interactive shell session without loading startup configs:
 
 `csh -f`
 
-- Execute specific [c]ommands:
+- EN (no matching Chinese example): Execute specific [c]ommands:
 
 `csh -c "{{echo 'csh is executed'}}"`
 
-- Execute a specific script:
+- EN (no matching Chinese example): Execute a specific script:
 
 `csh {{path/to/script.csh}}`

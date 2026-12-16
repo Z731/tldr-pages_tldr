@@ -1,38 +1,42 @@
 # most
 
-## English
+## English introduction
 
 > Open one or several files for interactive reading, allowing scrolling and search.
 > More information: <https://manned.org/most>.
 
-- Open a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a file:
 
 `most {{path/to/file}}`
 
-- Open several files:
+- EN (no matching Chinese example): Open several files:
 
 `most {{path/to/file1}} {{path/to/file2}}`
 
-- Open a file at the first occurrence of "string":
+- EN (no matching Chinese example): Open a file at the first occurrence of "string":
 
 `most {{path/to/file}} +/{{string}}`
 
-- Move through opened files:
+- EN (no matching Chinese example): Move through opened files:
 
 `:O n`
 
-- Jump to the 100th line:
+- EN (no matching Chinese example): Jump to the 100th line:
 
 `{{100}}j`
 
-- Edit current file:
+- EN (no matching Chinese example): Edit current file:
 
 `e`
 
-- Split the current window in half:
+- EN (no matching Chinese example): Split the current window in half:
 
 `<CTRL-x> o`
 
-- Exit:
+- EN (no matching Chinese example): Exit:
 
 `Q`

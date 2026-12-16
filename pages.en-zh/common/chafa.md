@@ -1,27 +1,31 @@
 # chafa
 
-## English
+## English introduction
 
 > Image printing in the terminal.
 > See also: `catimg`, `pixterm`.
 > More information: <https://hpjansson.org/chafa>.
 
-- Render an image directly in the terminal:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Render an image directly in the terminal:
 
 `chafa {{path/to/file}}`
 
-- Render an image with 24-bit [c]olor:
+- EN (no matching Chinese example): Render an image with 24-bit [c]olor:
 
 `chafa -c full {{path/to/file}}`
 
-- Improve image rendering with small color palettes using dithering:
+- EN (no matching Chinese example): Improve image rendering with small color palettes using dithering:
 
 `chafa -c 16 --dither ordered {{path/to/file}}`
 
-- Render an image, making it appear pixelated:
+- EN (no matching Chinese example): Render an image, making it appear pixelated:
 
 `chafa --symbols vhalf {{path/to/file}}`
 
-- Render a monochrome image with only braille characters:
+- EN (no matching Chinese example): Render a monochrome image with only braille characters:
 
 `chafa -c none --symbols braille {{path/to/file}}`

@@ -1,30 +1,34 @@
 # swift
 
-## English
+## English introduction
 
 > Create, run and build Swift projects.
 > More information: <https://swift.org>.
 
-- Start a REPL (interactive shell):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a REPL (interactive shell):
 
 `swift`
 
-- Execute a program:
+- EN (no matching Chinese example): Execute a program:
 
 `swift {{file.swift}}`
 
-- Start a new project with the package manager:
+- EN (no matching Chinese example): Start a new project with the package manager:
 
 `swift package init`
 
-- Generate an Xcode project file:
+- EN (no matching Chinese example): Generate an Xcode project file:
 
 `swift package generate-xcodeproj`
 
-- Update dependencies:
+- EN (no matching Chinese example): Update dependencies:
 
 `swift package update`
 
-- Compile project for release:
+- EN (no matching Chinese example): Compile project for release:
 
 `swift build -c release`

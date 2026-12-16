@@ -1,18 +1,22 @@
 # dvc init
 
-## English
+## English introduction
 
 > Initialize a new local DVC repository.
 > More information: <https://dvc.org/doc/command-reference/init>.
 
-- Initialize a new local repository:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new local repository:
 
 `dvc init`
 
-- Initialize DVC without Git:
+- EN (no matching Chinese example): Initialize DVC without Git:
 
 `dvc init --no-scm`
 
-- Initialize DVC in a subdirectory:
+- EN (no matching Chinese example): Initialize DVC in a subdirectory:
 
 `cd {{path/to/subdir}} && dvc init --sudir`

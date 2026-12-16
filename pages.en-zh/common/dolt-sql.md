@@ -1,14 +1,18 @@
 # dolt sql
 
-## English
+## English introduction
 
 > Run a SQL query. Multiple SQL statements must be separated by semicolons.
 > More information: <https://docs.dolthub.com/cli-reference/cli#dolt-sql>.
 
-- Run a single query:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run a single query:
 
 `dolt sql --query "{{INSERT INTO t values (1, 3);}}"`
 
-- List all saved queries:
+- EN (no matching Chinese example): List all saved queries:
 
 `dolt sql --list-saved`

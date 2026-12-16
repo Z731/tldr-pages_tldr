@@ -1,34 +1,38 @@
 # audacious
 
-## English
+## English introduction
 
 > An open-source audio player.
 > More information: <https://audacious-media-player.org>.
 
-- Launch the program:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the program:
 
 `audacious`
 
-- Enqueue a specific directory of audio files:
+- EN (no matching Chinese example): Enqueue a specific directory of audio files:
 
 `audacious --enqueue {{path/to/directory}}`
 
-- Start or stop playback:
+- EN (no matching Chinese example): Start or stop playback:
 
 `audacious --play-pause`
 
-- Skip forwards or backwards in the playlist:
+- EN (no matching Chinese example): Skip forwards or backwards in the playlist:
 
 `audacious --{{fwd|rew}}`
 
-- Stop playback:
+- EN (no matching Chinese example): Stop playback:
 
 `audacious --stop`
 
-- Start a headless version:
+- EN (no matching Chinese example): Start a headless version:
 
 `audacious --headless`
 
-- Exit as soon as playback stops or there is nothing to playback:
+- EN (no matching Chinese example): Exit as soon as playback stops or there is nothing to playback:
 
 `audacious --quit-after-play`

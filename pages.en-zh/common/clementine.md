@@ -1,38 +1,42 @@
 # clementine
 
-## English
+## English introduction
 
 > A modern music player and library organizer.
 > More information: <https://www.clementine-player.org>.
 
-- Open Clementine:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open Clementine:
 
 `clementine`
 
-- Start playing a music file:
+- EN (no matching Chinese example): Start playing a music file:
 
 `clementine {{url/or/path/to/file.ext}}`
 
-- Toggle between pausing and playing:
+- EN (no matching Chinese example): Toggle between pausing and playing:
 
 `clementine --play-pause`
 
-- Stop playback:
+- EN (no matching Chinese example): Stop playback:
 
 `clementine --stop`
 
-- Skip to the next track:
+- EN (no matching Chinese example): Skip to the next track:
 
 `clementine --next`
 
-- Skip to the previous track:
+- EN (no matching Chinese example): Skip to the previous track:
 
 `clementine --previous`
 
-- Load a playlist file:
+- EN (no matching Chinese example): Load a playlist file:
 
 `clementine --load {{path/to/playlist.ext}}`
 
-- Play the 5th track in the currently loaded playlist:
+- EN (no matching Chinese example): Play the 5th track in the currently loaded playlist:
 
 `clementine --play-track {{5}}`

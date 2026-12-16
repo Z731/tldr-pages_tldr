@@ -1,18 +1,22 @@
 # tlmgr dump-tlpdb
 
-## English
+## English introduction
 
 > Dump the TeX Live package database.
 > More information: <https://www.tug.org/texlive/tlmgr.html>.
 
-- Dump the local package database:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Dump the local package database:
 
 `tlmgr dump-tlpdb --local`
 
-- Dump the remote package database:
+- EN (no matching Chinese example): Dump the remote package database:
 
 `tlmgr dump-tlpdb --remote`
 
-- Dump the local package database as JSON:
+- EN (no matching Chinese example): Dump the local package database as JSON:
 
 `tlmgr dump-tlpdb --local --json`

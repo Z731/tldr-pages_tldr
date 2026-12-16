@@ -1,31 +1,35 @@
 # omf
 
-## English
+## English introduction
 
 > Oh My Fish, the Fishshell Framework.
 > Install packages to extend and modify the fish shell.
 > More information: <https://github.com/oh-my-fish/oh-my-fish>.
 
-- Install one or more packages:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install one or more packages:
 
 `omf install {{name}}`
 
-- List installed packages:
+- EN (no matching Chinese example): List installed packages:
 
 `omf list`
 
-- List available themes:
+- EN (no matching Chinese example): List available themes:
 
 `omf theme`
 
-- Apply a theme:
+- EN (no matching Chinese example): Apply a theme:
 
 `omf theme {{name}}`
 
-- Remove a theme or package:
+- EN (no matching Chinese example): Remove a theme or package:
 
 `omf remove {{name}}`
 
-- Uninstall Oh My Fish:
+- EN (no matching Chinese example): Uninstall Oh My Fish:
 
 `omf destroy`

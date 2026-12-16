@@ -1,34 +1,38 @@
 # sherlock
 
-## English
+## English introduction
 
 > Find usernames across social networks.
 > More information: <https://github.com/sherlock-project/sherlock>.
 
-- Search for a specific username on social networks saving the results to a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search for a specific username on social networks saving the results to a file:
 
 `sherlock {{username}} --output {{path/to/file}}`
 
-- Search for specific usernames on social networks saving the results into a directory:
+- EN (no matching Chinese example): Search for specific usernames on social networks saving the results into a directory:
 
 `sherlock {{username1 username2 ...}} --folderoutput {{path/to/directory}}`
 
-- Search for a specific username on social networks using the Tor network:
+- EN (no matching Chinese example): Search for a specific username on social networks using the Tor network:
 
 `sherlock --tor {{username}}`
 
-- Make requests over Tor with a new Tor circuit after each request:
+- EN (no matching Chinese example): Make requests over Tor with a new Tor circuit after each request:
 
 `sherlock --unique-tor {{username}}`
 
-- Search for a specific username on social networks using a proxy:
+- EN (no matching Chinese example): Search for a specific username on social networks using a proxy:
 
 `sherlock {{username}} --proxy {{proxy_url}}`
 
-- Search for a specific username on social networks and open results in the default web browser:
+- EN (no matching Chinese example): Search for a specific username on social networks and open results in the default web browser:
 
 `sherlock {{username}} --browse`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `sherlock --help`

@@ -1,34 +1,38 @@
 # diskpart
 
-## English
+## English introduction
 
 > Disk, volume and partition manager.
 > More information: <https://learn.microsoft.com/windows-server/administration/windows-commands/diskpart>.
 
-- Run diskpart by itself in an administrative command prompt to enter its command line:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run diskpart by itself in an administrative command prompt to enter its command line:
 
 `diskpart`
 
-- List all disks:
+- EN (no matching Chinese example): List all disks:
 
 `list disk`
 
-- Select a volume:
+- EN (no matching Chinese example): Select a volume:
 
 `select volume {{volume}}`
 
-- Assign a drive letter to the selected volume:
+- EN (no matching Chinese example): Assign a drive letter to the selected volume:
 
 `assign letter {{letter}}`
 
-- Create a new partition:
+- EN (no matching Chinese example): Create a new partition:
 
 `create partition primary`
 
-- Activate the selected volume:
+- EN (no matching Chinese example): Activate the selected volume:
 
 `active`
 
-- Exit diskpart:
+- EN (no matching Chinese example): Exit diskpart:
 
 `exit`

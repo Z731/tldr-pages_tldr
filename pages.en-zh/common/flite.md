@@ -1,30 +1,34 @@
 # flite
 
-## English
+## English introduction
 
 > Speech synthesis engine.
 > More information: <https://www.festvox.org/flite/doc/>.
 
-- List all available voices:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all available voices:
 
 `flite -lv`
 
-- Convert a text string to speech:
+- EN (no matching Chinese example): Convert a text string to speech:
 
 `flite -t "{{string}}"`
 
-- Convert the contents of a file to speech:
+- EN (no matching Chinese example): Convert the contents of a file to speech:
 
 `flite -f {{path/to/file.txt}}`
 
-- Specify which voice to use:
+- EN (no matching Chinese example): Specify which voice to use:
 
 `flite -voice {{file://path/to/filename.flitevox|url}}`
 
-- Store output into a wav file:
+- EN (no matching Chinese example): Store output into a wav file:
 
 `flite -voice {{file://path/to/filename.flitevox|url}} -f {{path/to/file.txt}} -o {{output.wav}}`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `flite --version`

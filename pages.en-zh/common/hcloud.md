@@ -1,18 +1,22 @@
 # hcloud
 
-## English
+## English introduction
 
 > Show how to use the CLI for Hetzner Cloud.
 > More information: <https://github.com/hetznercloud/cli>.
 
-- Show available commands and flags:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show available commands and flags:
 
 `hcloud`
 
-- Show help for `hcloud`:
+- EN (no matching Chinese example): Show help for `hcloud`:
 
 `hcloud -h`
 
-- Show available commands and flags for `hcloud` contexts:
+- EN (no matching Chinese example): Show available commands and flags for `hcloud` contexts:
 
 `hcloud context`

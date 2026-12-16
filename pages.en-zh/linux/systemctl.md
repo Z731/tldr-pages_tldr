@@ -1,38 +1,42 @@
 # systemctl
 
-## English
+## English introduction
 
 > Control the systemd system and service manager.
 > More information: <https://www.freedesktop.org/software/systemd/man/systemctl.html>.
 
-- Show all running services:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show all running services:
 
 `systemctl status`
 
-- List failed units:
+- EN (no matching Chinese example): List failed units:
 
 `systemctl --failed`
 
-- Start/Stop/Restart/Reload a service:
+- EN (no matching Chinese example): Start/Stop/Restart/Reload a service:
 
 `systemctl {{start|stop|restart|reload}} {{unit}}`
 
-- Show the status of a unit:
+- EN (no matching Chinese example): Show the status of a unit:
 
 `systemctl status {{unit}}`
 
-- Enable/Disable a unit to be started on bootup:
+- EN (no matching Chinese example): Enable/Disable a unit to be started on bootup:
 
 `systemctl {{enable|disable}} {{unit}}`
 
-- Mask/Unmask a unit to prevent enablement and manual activation:
+- EN (no matching Chinese example): Mask/Unmask a unit to prevent enablement and manual activation:
 
 `systemctl {{mask|unmask}} {{unit}}`
 
-- Reload systemd, scanning for new or changed units:
+- EN (no matching Chinese example): Reload systemd, scanning for new or changed units:
 
 `systemctl daemon-reload`
 
-- Check if a unit is enabled:
+- EN (no matching Chinese example): Check if a unit is enabled:
 
 `systemctl is-enabled {{unit}}`

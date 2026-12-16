@@ -1,19 +1,23 @@
 # calligrasheets
 
-## English
+## English introduction
 
 > Calligra's spreadsheet application.
 > See also: `calligraflow`, `calligrastage`, `calligrawords`.
 > More information: <https://manned.org/calligrasheets>.
 
-- Launch the spreadsheet application:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the spreadsheet application:
 
 `calligrasheets`
 
-- Open a specific spreadsheet:
+- EN (no matching Chinese example): Open a specific spreadsheet:
 
 `calligrasheets {{path/to/spreadsheet}}`
 
-- Display help or version:
+- EN (no matching Chinese example): Display help or version:
 
 `calligrasheets --{{help|version}}`

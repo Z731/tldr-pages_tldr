@@ -1,53 +1,55 @@
 # btrfs
 
-## English
+## English introduction
 
 > A filesystem based on the copy-on-write (COW) principle for Linux.
 > Some subcommands such as `btrfs device` have their own usage documentation.
 > More information: <https://btrfs.readthedocs.io/en/latest/btrfs.html>.
 
-- Create subvolume:
-
-`sudo btrfs subvolume create {{path/to/subvolume}}`
-
-- List subvolumes:
-
-`sudo btrfs subvolume list {{path/to/mount_point}}`
-
-- Show space usage information:
-
-`sudo btrfs filesystem df {{path/to/mount_point}}`
-
-- Enable quota:
-
-`sudo btrfs quota enable {{path/to/subvolume}}`
-
-- Show quota:
-
-`sudo btrfs qgroup show {{path/to/subvolume}}`
-
-## 中文
+## 中文介绍
 
 > 一种基于写时复制（COW）原理的 Linux 文件系统。
 > 此命令也有关于其子命令的文件，例如：`btrfs device`.
 > 更多信息：<https://btrfs.readthedocs.io/en/latest/btrfs.html>.
 
-- 创建子卷：
+## Command examples
+
+- EN: Create subvolume:
+
+`sudo btrfs subvolume create {{path/to/subvolume}}`
+
+- 中文：创建子卷：
 
 `sudo btrfs subvolume create {{指向子卷的路径}}`
 
-- 列出子卷：
+- EN: List subvolumes:
+
+`sudo btrfs subvolume list {{path/to/mount_point}}`
+
+- 中文：列出子卷：
 
 `sudo btrfs subvolume list {{指向挂载点的路径}}`
 
-- 显示空间使用情况信息：
+- EN: Show space usage information:
+
+`sudo btrfs filesystem df {{path/to/mount_point}}`
+
+- 中文：显示空间使用情况信息：
 
 `sudo btrfs filesystem df {{指向挂载点的路径}}`
 
-- 启用配额（quota）：
+- EN: Enable quota:
+
+`sudo btrfs quota enable {{path/to/subvolume}}`
+
+- 中文：启用配额（quota）：
 
 `sudo btrfs quota enable {{指向子卷的路径}}`
 
-- 显示配额（quota）：
+- EN: Show quota:
+
+`sudo btrfs qgroup show {{path/to/subvolume}}`
+
+- 中文：显示配额（quota）：
 
 `sudo btrfs qgroup show {{指向子卷的路径}}`

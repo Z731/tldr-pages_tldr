@@ -1,22 +1,26 @@
 # maza
 
-## English
+## English introduction
 
 > Local ad blocker. Like Pi-hole but local and using the operating system.
 > More information: <https://github.com/tanrax/maza-ad-blocking>.
 
-- Update the Maza database:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Update the Maza database:
 
 `maza update`
 
-- Start Maza:
+- EN (no matching Chinese example): Start Maza:
 
 `sudo maza start`
 
-- Stop Maza:
+- EN (no matching Chinese example): Stop Maza:
 
 `sudo maza stop`
 
-- Show the status of Maza:
+- EN (no matching Chinese example): Show the status of Maza:
 
 `maza status`

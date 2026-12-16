@@ -1,15 +1,19 @@
 # git undo
 
-## English
+## English introduction
 
 > Undo recent commits.
 > Part of `git-extras`.
 > More information: <https://github.com/tj/git-extras/blob/master/Commands.md#git-undo>.
 
-- Remove the most recent commit:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Remove the most recent commit:
 
 `git undo`
 
-- Remove a specific number of the most recent commits:
+- EN (no matching Chinese example): Remove a specific number of the most recent commits:
 
 `git undo {{3}}`

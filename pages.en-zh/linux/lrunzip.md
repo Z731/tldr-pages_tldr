@@ -1,27 +1,31 @@
 # lrunzip
 
-## English
+## English introduction
 
 > A large file decompression program.
 > See also `lrzip`, `lrztar`, `lrzuntar`.
 > More information: <https://manned.org/lrunzip>.
 
-- Decompress a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Decompress a file:
 
 `lrunzip {{filename.lrz}}`
 
-- Decompress a file using a specific number of processor threads:
+- EN (no matching Chinese example): Decompress a file using a specific number of processor threads:
 
 `lrunzip -p {{8}} {{filename.lrz}}`
 
-- Decompress a file and silently overwrite files if they exist:
+- EN (no matching Chinese example): Decompress a file and silently overwrite files if they exist:
 
 `lrunzip -f {{filename.lrz}}`
 
-- Keep broken or damaged files instead of deleting them when decompressing:
+- EN (no matching Chinese example): Keep broken or damaged files instead of deleting them when decompressing:
 
 `lrunzip -K {{filename.lrz}}`
 
-- Specify output file name and/or path:
+- EN (no matching Chinese example): Specify output file name and/or path:
 
 `lrunzip -o {{outfilename}} {{filename.lrz}}`

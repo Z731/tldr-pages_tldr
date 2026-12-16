@@ -1,15 +1,19 @@
 # ocamlopt
 
-## English
+## English introduction
 
 > The OCaml native code compiler.
 > Produces native executables, e.g. ELF on Linux.
 > More information: <https://ocaml.org>.
 
-- Compile a source file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compile a source file:
 
 `ocamlopt -o {{path/to/binary}} {{path/to/source_file.ml}}`
 
-- Compile with debugging enabled:
+- EN (no matching Chinese example): Compile with debugging enabled:
 
 `ocamlopt -g -o {{path/to/binary}} {{path/to/source_file.ml}}`

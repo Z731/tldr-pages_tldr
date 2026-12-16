@@ -1,26 +1,30 @@
 # coffee
 
-## English
+## English introduction
 
 > Executes CoffeeScript scripts or compiles them into JavaScript.
 > More information: <https://coffeescript.org#cli>.
 
-- Run a script:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run a script:
 
 `coffee {{path/to/file.coffee}}`
 
-- Compile to JavaScript and save to a file with the same name:
+- EN (no matching Chinese example): Compile to JavaScript and save to a file with the same name:
 
 `coffee --compile {{path/to/file.coffee}}`
 
-- Compile to JavaScript and save to a given output file:
+- EN (no matching Chinese example): Compile to JavaScript and save to a given output file:
 
 `coffee --compile {{path/to/file.coffee}} --output {{path/to/file.js}}`
 
-- Start a REPL (interactive shell):
+- EN (no matching Chinese example): Start a REPL (interactive shell):
 
 `coffee --interactive`
 
-- Watch script for changes and re-run script:
+- EN (no matching Chinese example): Watch script for changes and re-run script:
 
 `coffee --watch {{path/to/file.coffee}}`

@@ -1,26 +1,30 @@
 # pg_ctl
 
-## English
+## English introduction
 
 > Utility for controlling a PostgreSQL server and database cluster.
 > More information: <https://www.postgresql.org/docs/current/app-pg-ctl.html>.
 
-- Initialize a new PostgreSQL database cluster:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new PostgreSQL database cluster:
 
 `pg_ctl -D {{data_directory}} init`
 
-- Start a PostgreSQL server:
+- EN (no matching Chinese example): Start a PostgreSQL server:
 
 `pg_ctl -D {{data_directory}} start`
 
-- Stop a PostgreSQL server:
+- EN (no matching Chinese example): Stop a PostgreSQL server:
 
 `pg_ctl -D {{data_directory}} stop`
 
-- Restart a PostgreSQL server:
+- EN (no matching Chinese example): Restart a PostgreSQL server:
 
 `pg_ctl -D {{data_directory}} restart`
 
-- Reload the PostgreSQL server configuration:
+- EN (no matching Chinese example): Reload the PostgreSQL server configuration:
 
 `pg_ctl -D {{data_directory}} reload`

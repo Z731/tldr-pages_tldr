@@ -1,23 +1,27 @@
 # virsh-connect
 
-## English
+## English introduction
 
 > Connect to a virtual machine hypervisor.
 > See also: `virsh`.
 > More information: <https://manned.org/virsh>.
 
-- Connect to the default hypervisor:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Connect to the default hypervisor:
 
 `virsh connect`
 
-- Connect as root to the local QEMU/KVM hypervisor:
+- EN (no matching Chinese example): Connect as root to the local QEMU/KVM hypervisor:
 
 `virsh connect qemu:///system`
 
-- Launch a new instance of the hypervisor and connect to it as the local user:
+- EN (no matching Chinese example): Launch a new instance of the hypervisor and connect to it as the local user:
 
 `virsh connect qemu:///session`
 
-- Connect as root to a remote hypervisor using ssh:
+- EN (no matching Chinese example): Connect as root to a remote hypervisor using ssh:
 
 `virsh connect qemu+ssh://{{user_name@host_name}}/system`

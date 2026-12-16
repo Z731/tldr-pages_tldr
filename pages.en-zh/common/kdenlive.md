@@ -1,30 +1,34 @@
 # kdenlive
 
-## English
+## English introduction
 
 > KDE's non-linear video editor.
 > More information: <https://manned.org/kdenlive>.
 
-- Start the video editor:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the video editor:
 
 `kdenlive`
 
-- Open a specific file:
+- EN (no matching Chinese example): Open a specific file:
 
 `kdenlive {{path/to/file}}.kdenlive`
 
-- Set a specific path for an MLT environment:
+- EN (no matching Chinese example): Set a specific path for an MLT environment:
 
 `kdenlive --mlt-path {{path/to/directory}}`
 
-- Set a specific log level for an MLT environment:
+- EN (no matching Chinese example): Set a specific log level for an MLT environment:
 
 `kdenlive --mlt-log {{verbose|debug}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `kdenlive --help`
 
-- Display version:
+- EN (no matching Chinese example): Display version:
 
 `kdenlive --version`

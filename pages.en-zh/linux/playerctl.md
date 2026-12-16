@@ -1,34 +1,38 @@
 # playerctl
 
-## English
+## English introduction
 
 > Utility to control different media players.
 > More information: <https://github.com/altdesktop/playerctl>.
 
-- Toggle play:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Toggle play:
 
 `playerctl play-pause`
 
-- Next media:
+- EN (no matching Chinese example): Next media:
 
 `playerctl next`
 
-- Previous media:
+- EN (no matching Chinese example): Previous media:
 
 `playerctl previous`
 
-- List all players:
+- EN (no matching Chinese example): List all players:
 
 `playerctl --list-all`
 
-- Send a command to a specific player:
+- EN (no matching Chinese example): Send a command to a specific player:
 
 `playerctl --player={{player_name}} {{command}}`
 
-- Send a command to all players:
+- EN (no matching Chinese example): Send a command to all players:
 
 `playerctl --all-players {{command}}`
 
-- Show now playing:
+- EN (no matching Chinese example): Show now playing:
 
 `playerctl metadata --format "Now playing: {{artist}} - {{album}} - {{title}}"`

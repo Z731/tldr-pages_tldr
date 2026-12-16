@@ -1,34 +1,38 @@
 # man
 
-## English
+## English introduction
 
 > Format and display manual pages.
 > More information: <https://manned.org/man>.
 
-- Display the man page for a command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the man page for a command:
 
 `man {{command}}`
 
-- Display the man page for a command from section 7:
+- EN (no matching Chinese example): Display the man page for a command from section 7:
 
 `man {{7}} {{command}}`
 
-- List all available sections for a command:
+- EN (no matching Chinese example): List all available sections for a command:
 
 `man --whatis {{command}}`
 
-- Display the path searched for manpages:
+- EN (no matching Chinese example): Display the path searched for manpages:
 
 `man --path`
 
-- Display the location of a manpage rather than the manpage itself:
+- EN (no matching Chinese example): Display the location of a manpage rather than the manpage itself:
 
 `man --where {{command}}`
 
-- Display the man page using a specific locale:
+- EN (no matching Chinese example): Display the man page using a specific locale:
 
 `man --locale={{locale}} {{command}}`
 
-- Search for manpages containing a search string:
+- EN (no matching Chinese example): Search for manpages containing a search string:
 
 `man --apropos "{{search_string}}"`

@@ -1,22 +1,26 @@
 # uptime
 
-## English
+## English introduction
 
 > Tell how long the system has been running and other information.
 > More information: <https://www.gnu.org/software/coreutils/uptime>.
 
-- Print current time, uptime, number of logged-in users and other information:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print current time, uptime, number of logged-in users and other information:
 
 `uptime`
 
-- Show only the amount of time the system has been booted for:
+- EN (no matching Chinese example): Show only the amount of time the system has been booted for:
 
 `uptime --pretty`
 
-- Print the date and time the system booted up at:
+- EN (no matching Chinese example): Print the date and time the system booted up at:
 
 `uptime --since`
 
-- Show version information:
+- EN (no matching Chinese example): Show version information:
 
 `uptime --version`

@@ -1,22 +1,26 @@
 # mytop
 
-## English
+## English introduction
 
 > Display MySQL server performance info like `top`.
 > More information: <https://jeremy.zawodny.com/mysql/mytop/mytop.html>.
 
-- Start mytop:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start mytop:
 
 `mytop`
 
-- Connect with a specified username and password:
+- EN (no matching Chinese example): Connect with a specified username and password:
 
 `mytop -u {{user}} -p {{password}}`
 
-- Connect with a specified username (the user will be prompted for a password):
+- EN (no matching Chinese example): Connect with a specified username (the user will be prompted for a password):
 
 `mytop -u {{user}} --prompt`
 
-- Do not show any idle (sleeping) threads:
+- EN (no matching Chinese example): Do not show any idle (sleeping) threads:
 
 `mytop -u {{user}} -p {{password}} --noidle`

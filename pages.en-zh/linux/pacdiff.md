@@ -1,30 +1,34 @@
 # pacdiff
 
-## English
+## English introduction
 
 > Maintenance utility for `.pacorig`, `.pacnew` and `.pacsave` files created by `pacman`.
 > More information: <https://man.archlinux.org/man/pacdiff>.
 
-- Review files that need maintenance in interactive mode:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Review files that need maintenance in interactive mode:
 
 `pacdiff`
 
-- Use sudo and sudoedit to remove and merge files:
+- EN (no matching Chinese example): Use sudo and sudoedit to remove and merge files:
 
 `pacdiff --sudo`
 
-- Review files needing maintenance, creating `.bak`ups of the original if you `(O)verwrite`:
+- EN (no matching Chinese example): Review files needing maintenance, creating `.bak`ups of the original if you `(O)verwrite`:
 
 `pacdiff --sudo --backup`
 
-- Use a specific editor to view and merge configuration files (default is `vim -d`):
+- EN (no matching Chinese example): Use a specific editor to view and merge configuration files (default is `vim -d`):
 
 `DIFFPROG={{editor}} pacdiff`
 
-- Scan for configuration files with `locate` instead of using pacman database:
+- EN (no matching Chinese example): Scan for configuration files with `locate` instead of using pacman database:
 
 `pacdiff --locate`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `pacdiff --help`

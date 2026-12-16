@@ -1,34 +1,38 @@
 # gnome-extensions
 
-## English
+## English introduction
 
 > Manage gnome extensions from the terminal.
 > More information: <https://wiki.gnome.org/Projects/GnomeShell/Extensions>.
 
-- Display the version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the version:
 
 `gnome-extensions version`
 
-- List all the installed extensions:
+- EN (no matching Chinese example): List all the installed extensions:
 
 `gnome-extensions list`
 
-- Display information about a specific extension:
+- EN (no matching Chinese example): Display information about a specific extension:
 
 `gnome-extensions info "{{extension_id}}"`
 
-- Display help for a subcommand (like `list`):
+- EN (no matching Chinese example): Display help for a subcommand (like `list`):
 
 `gnome-extensions help {{subcommand}}`
 
-- Enable a specific extension:
+- EN (no matching Chinese example): Enable a specific extension:
 
 `gnome-extensions enable "{{extension_id}}"`
 
-- Disable a specific extension:
+- EN (no matching Chinese example): Disable a specific extension:
 
 `gnome-extension disable "{{extension_id}}"`
 
-- Uninstall a specific extension:
+- EN (no matching Chinese example): Uninstall a specific extension:
 
 `gnome-extension uninstall "{{extension_id}}"`

@@ -1,26 +1,30 @@
 # sails
 
-## English
+## English introduction
 
 > Sails.js is a realtime enterprise level MVC framework built on top of Node.js.
 > More information: <https://sailsjs.com>.
 
-- Start Sails:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start Sails:
 
 `sails lift`
 
-- Create new Sails project:
+- EN (no matching Chinese example): Create new Sails project:
 
 `sails new {{projectName}}`
 
-- Generate Sails API:
+- EN (no matching Chinese example): Generate Sails API:
 
 `sails generate {{name}}`
 
-- Generate Sails Controller:
+- EN (no matching Chinese example): Generate Sails Controller:
 
 `sails generate controller {{name}}`
 
-- Generate Sails Model:
+- EN (no matching Chinese example): Generate Sails Model:
 
 `sails generate model {{name}}`

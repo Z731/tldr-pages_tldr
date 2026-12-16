@@ -1,22 +1,26 @@
 # notify-send
 
-## English
+## English introduction
 
 > Uses the current desktop environment's notification system to create a notification.
 > More information: <https://manned.org/notify-send>.
 
-- Show a notification with the title "Test" and the content "This is a test":
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show a notification with the title "Test" and the content "This is a test":
 
 `notify-send "{{Test}}" "{{This is a test}}"`
 
-- Show a notification with a custom icon:
+- EN (no matching Chinese example): Show a notification with a custom icon:
 
 `notify-send -i {{icon.png}} "{{Test}}" "{{This is a test}}"`
 
-- Show a notification for 5 seconds:
+- EN (no matching Chinese example): Show a notification for 5 seconds:
 
 `notify-send -t 5000 "{{Test}}" "{{This is a test}}"`
 
-- Show a notification with an app's icon and name:
+- EN (no matching Chinese example): Show a notification with an app's icon and name:
 
 `notify-send "{{Test}}" --icon={{google-chrome}} --app-name="{{Google Chrome}}"`

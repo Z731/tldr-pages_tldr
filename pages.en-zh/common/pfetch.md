@@ -1,26 +1,30 @@
 # pfetch
 
-## English
+## English introduction
 
 > Display system information.
 > More information: <https://github.com/dylanaraps/pfetch>.
 
-- Display the ASCII art and default fields:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the ASCII art and default fields:
 
 `pfetch`
 
-- Display only the ASCII art and color palette fields:
+- EN (no matching Chinese example): Display only the ASCII art and color palette fields:
 
 `PF_INFO="{{ascii palette}}" pfetch`
 
-- Display all possible fields:
+- EN (no matching Chinese example): Display all possible fields:
 
 `PF_INFO="{{ascii title os host kernel uptime pkgs memory shell editor wm de palette}}" pfetch`
 
-- Display a different username and hostname:
+- EN (no matching Chinese example): Display a different username and hostname:
 
 `USER="{{user}}" HOSTNAME="{{hostname}}" pfetch`
 
-- Display without colors:
+- EN (no matching Chinese example): Display without colors:
 
 `PF_COLOR={{0}} pfetch`

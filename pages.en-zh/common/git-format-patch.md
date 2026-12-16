@@ -1,19 +1,23 @@
 # git format-patch
 
-## English
+## English introduction
 
 > Prepare .patch files. Useful when emailing commits elsewhere.
 > See also `git am`, which can apply generated .patch files.
 > More information: <https://git-scm.com/docs/git-format-patch>.
 
-- Create an auto-named `.patch` file for all the unpushed commits:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create an auto-named `.patch` file for all the unpushed commits:
 
 `git format-patch {{origin}}`
 
-- Write a `.patch` file for all the commits between 2 revisions to `stdout`:
+- EN (no matching Chinese example): Write a `.patch` file for all the commits between 2 revisions to `stdout`:
 
 `git format-patch {{revision_1}}..{{revision_2}}`
 
-- Write a `.patch` file for the 3 latest commits:
+- EN (no matching Chinese example): Write a `.patch` file for the 3 latest commits:
 
 `git format-patch -{{3}}`

@@ -1,26 +1,30 @@
 # go mod
 
-## English
+## English introduction
 
 > Module maintenance.
 > More information: <https://golang.org/cmd/go/#hdr-Module_maintenance>.
 
-- Initialize new module in current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize new module in current directory:
 
 `go mod init {{moduleName}}`
 
-- Download modules to local cache:
+- EN (no matching Chinese example): Download modules to local cache:
 
 `go mod download`
 
-- Add missing and remove unused modules:
+- EN (no matching Chinese example): Add missing and remove unused modules:
 
 `go mod tidy`
 
-- Verify dependencies have expected content:
+- EN (no matching Chinese example): Verify dependencies have expected content:
 
 `go mod verify`
 
-- Copy sources of all dependencies into the vendor directory:
+- EN (no matching Chinese example): Copy sources of all dependencies into the vendor directory:
 
 `go mod vendor`

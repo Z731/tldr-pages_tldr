@@ -1,30 +1,34 @@
 # tput
 
-## English
+## English introduction
 
 > View and modify terminal settings and capabilities.
 > More information: <https://manned.org/tput>.
 
-- Move the cursor to a screen location:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Move the cursor to a screen location:
 
 `tput cup {{row}} {{column}}`
 
-- Set foreground (af) or background (ab) color:
+- EN (no matching Chinese example): Set foreground (af) or background (ab) color:
 
 `tput {{setaf|setab}} {{ansi_color_code}}`
 
-- Show number of columns, lines, or colors:
+- EN (no matching Chinese example): Show number of columns, lines, or colors:
 
 `tput {{cols|lines|colors}}`
 
-- Ring the terminal bell:
+- EN (no matching Chinese example): Ring the terminal bell:
 
 `tput bel`
 
-- Reset all terminal attributes:
+- EN (no matching Chinese example): Reset all terminal attributes:
 
 `tput sgr0`
 
-- Enable or disable word wrap:
+- EN (no matching Chinese example): Enable or disable word wrap:
 
 `tput {{smam|rmam}}`

@@ -1,30 +1,34 @@
 # nixos-option
 
-## English
+## English introduction
 
 > Inspect a NixOS configuration.
 > More information: <https://nixos.org/manual/nixos/stable/index.html#sec-modularity>.
 
-- List all subkeys of a given option key:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all subkeys of a given option key:
 
 `nixos-option {{option_key}}`
 
-- List current boot kernel modules:
+- EN (no matching Chinese example): List current boot kernel modules:
 
 `nixos-option boot.kernelModules`
 
-- List authorized keys for a specific user:
+- EN (no matching Chinese example): List authorized keys for a specific user:
 
 `nixos-option users.users.{{username}}.openssh.authorizedKeys.{{keyFiles|keys}}`
 
-- List all remote builders:
+- EN (no matching Chinese example): List all remote builders:
 
 `nixos-option nix.buildMachines`
 
-- List all subkeys of a given key on another NixOS configuration:
+- EN (no matching Chinese example): List all subkeys of a given key on another NixOS configuration:
 
 `NIXOS_CONFIG={{path_to_configuration.nix}} nixos-option {{option_key}}`
 
-- Show recursively all values of a user:
+- EN (no matching Chinese example): Show recursively all values of a user:
 
 `nixos-option -r users.users.{{user}}`

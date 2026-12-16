@@ -1,14 +1,18 @@
 # aws codecommit
 
-## English
+## English introduction
 
 > AWS CodeCommit is a managed source control service that hosts private Git repositories.
 > More information: <https://docs.aws.amazon.com/cli/latest/reference/codecommit/>.
 
-- Display help for a specific command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display help for a specific command:
 
 `aws codecommit {{command}} help`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `aws codecommit help`

@@ -1,31 +1,35 @@
 # conan
 
-## English
+## English introduction
 
 > The open source, decentralized and cross-platform package manager to create and share all your native binaries.
 > Some subcommands such as `conan frogarian` have their own usage documentation.
 > More information: <https://conan.io/>.
 
-- Install packages based on `conanfile.txt`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install packages based on `conanfile.txt`:
 
 `conan install {{.}}`
 
-- Install packages and create configuration files for a specific generator:
+- EN (no matching Chinese example): Install packages and create configuration files for a specific generator:
 
 `conan install -g {{generator}}`
 
-- Install packages, building from source:
+- EN (no matching Chinese example): Install packages, building from source:
 
 `conan install {{.}} --build`
 
-- Search for locally installed packages:
+- EN (no matching Chinese example): Search for locally installed packages:
 
 `conan search {{package}}`
 
-- Search for remote packages:
+- EN (no matching Chinese example): Search for remote packages:
 
 `conan search {{package}} -r {{remote}}`
 
-- List remotes:
+- EN (no matching Chinese example): List remotes:
 
 `conan remote list`

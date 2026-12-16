@@ -1,26 +1,30 @@
 # f5fpc
 
-## English
+## English introduction
 
 > A proprietary commercial SSL VPN client by BIG-IP Edge.
 > More information: <https://techdocs.f5.com/kb/en-us/products/big-ip_apm/manuals/product/apm-client-configuration-11-4-0/4.html>.
 
-- Open a new VPN connection:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a new VPN connection:
 
 `sudo f5fpc --start`
 
-- Open a new VPN connection to a specific host:
+- EN (no matching Chinese example): Open a new VPN connection to a specific host:
 
 `sudo f5fpc --start --host {{host.example.com}}`
 
-- Specify a username (user will be prompted for a password):
+- EN (no matching Chinese example): Specify a username (user will be prompted for a password):
 
 `sudo f5fpc --start --host {{host.example.com}} --username {{user}}`
 
-- Show the current VPN status:
+- EN (no matching Chinese example): Show the current VPN status:
 
 `sudo f5fpc --info`
 
-- Shutdown the VPN connection:
+- EN (no matching Chinese example): Shutdown the VPN connection:
 
 `sudo f5fpc --stop`

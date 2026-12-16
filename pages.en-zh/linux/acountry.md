@@ -1,18 +1,22 @@
 # acountry
 
-## English
+## English introduction
 
 > Print the country where an IPv4 address or hostname is located.
 > More information: <https://manned.org/acountry>.
 
-- Print a country where an IPv4 address or host is located:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print a country where an IPv4 address or host is located:
 
 `acountry {{example.com}}`
 
-- Print extra [d]ebugging output:
+- EN (no matching Chinese example): Print extra [d]ebugging output:
 
 `acountry -d {{example.com}}`
 
-- Print more [v]erbose information:
+- EN (no matching Chinese example): Print more [v]erbose information:
 
 `acountry -v {{example.com}}`

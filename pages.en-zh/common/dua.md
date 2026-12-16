@@ -1,34 +1,38 @@
 # dua
 
-## English
+## English introduction
 
 > Dua (Disk Usage Analyzer) is a tool to conveniently learn about the usage of disk space of a given directory.
 > More information: <https://github.com/Byron/dua-cli>.
 
-- Analyze specific directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Analyze specific directory:
 
 `dua {{path/to/directory}}`
 
-- Display apparent size instead of disk usage:
+- EN (no matching Chinese example): Display apparent size instead of disk usage:
 
 `dua --apparent-size`
 
-- Count hard-linked files each time they are seen:
+- EN (no matching Chinese example): Count hard-linked files each time they are seen:
 
 `dua --count-hard-links`
 
-- Aggregate the consumed space of one or more directories or files:
+- EN (no matching Chinese example): Aggregate the consumed space of one or more directories or files:
 
 `dua aggregate`
 
-- Launch the terminal user interface:
+- EN (no matching Chinese example): Launch the terminal user interface:
 
 `dua interactive`
 
-- Format printing byte counts:
+- EN (no matching Chinese example): Format printing byte counts:
 
 `dua --format {{metric|binary|bytes|GB|GiB|MB|MiB}}`
 
-- Set the number of threads to be used:
+- EN (no matching Chinese example): Set the number of threads to be used:
 
 `dua --threads {{count}}`

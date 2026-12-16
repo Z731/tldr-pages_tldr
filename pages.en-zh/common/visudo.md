@@ -1,22 +1,26 @@
 # visudo
 
-## English
+## English introduction
 
 > Safely edit the sudoers file.
 > More information: <https://www.sudo.ws/docs/man/visudo.man>.
 
-- Edit the sudoers file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Edit the sudoers file:
 
 `sudo visudo`
 
-- Check the sudoers file for errors:
+- EN (no matching Chinese example): Check the sudoers file for errors:
 
 `sudo visudo -c`
 
-- Edit the sudoers file using a specific editor:
+- EN (no matching Chinese example): Edit the sudoers file using a specific editor:
 
 `sudo EDITOR={{editor}} visudo`
 
-- Display version information:
+- EN (no matching Chinese example): Display version information:
 
 `visudo --version`

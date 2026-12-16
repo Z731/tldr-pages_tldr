@@ -1,39 +1,43 @@
 # opam
 
-## English
+## English introduction
 
 > OCaml Package Manager.
 > Manage OCaml compilers, tools and libraries.
 > More information: <https://opam.ocaml.org/>.
 
-- Initialize opam for first use:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize opam for first use:
 
 `opam init`
 
-- Search for packages:
+- EN (no matching Chinese example): Search for packages:
 
 `opam search {{package_name}}`
 
-- Install a package and all of its dependencies:
+- EN (no matching Chinese example): Install a package and all of its dependencies:
 
 `opam install {{package_name}}`
 
-- Display detailed information about a package:
+- EN (no matching Chinese example): Display detailed information about a package:
 
 `opam show {{package_name}}`
 
-- List all installed packages:
+- EN (no matching Chinese example): List all installed packages:
 
 `opam list`
 
-- Update the local package database:
+- EN (no matching Chinese example): Update the local package database:
 
 `opam update`
 
-- Upgrade all installed packages:
+- EN (no matching Chinese example): Upgrade all installed packages:
 
 `opam upgrade`
 
-- Display all commands:
+- EN (no matching Chinese example): Display all commands:
 
 `opam help`

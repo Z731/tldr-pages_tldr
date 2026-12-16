@@ -1,30 +1,34 @@
 # dart
 
-## English
+## English introduction
 
 > The tool for managing Dart projects.
 > More information: <https://dart.dev/tools/dart-tool>.
 
-- Initialize a new Dart project in a directory of the same name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a new Dart project in a directory of the same name:
 
 `dart create {{project_name}}`
 
-- Run a Dart file:
+- EN (no matching Chinese example): Run a Dart file:
 
 `dart run {{path/to/file.dart}}`
 
-- Download dependencies for the current project:
+- EN (no matching Chinese example): Download dependencies for the current project:
 
 `dart pub get`
 
-- Run unit tests for the current project:
+- EN (no matching Chinese example): Run unit tests for the current project:
 
 `dart test`
 
-- Update an outdated project's dependencies to support null-safety:
+- EN (no matching Chinese example): Update an outdated project's dependencies to support null-safety:
 
 `dart pub upgrade --null-safety`
 
-- Compile a Dart file to a native binary:
+- EN (no matching Chinese example): Compile a Dart file to a native binary:
 
 `dart compile exe {{path/to/file.dart}}`

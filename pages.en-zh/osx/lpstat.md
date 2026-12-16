@@ -1,26 +1,30 @@
 # lpstat
 
-## English
+## English introduction
 
 > Display status information about the current classes, jobs, and printers.
 > More information: <https://ss64.com/osx/lpstat.html>.
 
-- Show a long listing of printers, classes, and jobs:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show a long listing of printers, classes, and jobs:
 
 `lpstat -l`
 
-- Force encryption when connecting to the CUPS server:
+- EN (no matching Chinese example): Force encryption when connecting to the CUPS server:
 
 `lpstat -E`
 
-- Show the ranking of print jobs:
+- EN (no matching Chinese example): Show the ranking of print jobs:
 
 `lpstat -R`
 
-- Show whether or not the CUPS server is running:
+- EN (no matching Chinese example): Show whether or not the CUPS server is running:
 
 `lpstat -r`
 
-- Show all status information:
+- EN (no matching Chinese example): Show all status information:
 
 `lpstat -t`

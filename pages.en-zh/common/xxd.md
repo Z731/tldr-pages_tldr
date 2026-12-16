@@ -1,34 +1,38 @@
 # xxd
 
-## English
+## English introduction
 
 > Create a hexadecimal representation (hexdump) from a binary file, or vice-versa.
 > More information: <https://manned.org/xxd>.
 
-- Generate a hexdump from a binary file and display the output:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a hexdump from a binary file and display the output:
 
 `xxd {{input_file}}`
 
-- Generate a hexdump from a binary file and save it as a text file:
+- EN (no matching Chinese example): Generate a hexdump from a binary file and save it as a text file:
 
 `xxd {{input_file}} {{output_file}}`
 
-- Display a more compact output, replacing consecutive zeros (if any) with a star:
+- EN (no matching Chinese example): Display a more compact output, replacing consecutive zeros (if any) with a star:
 
 `xxd -a {{input_file}}`
 
-- Display the output with 10 columns of one octet (byte) each:
+- EN (no matching Chinese example): Display the output with 10 columns of one octet (byte) each:
 
 `xxd -c {{10}} {{input_file}}`
 
-- Display output only up to a length of 32 bytes:
+- EN (no matching Chinese example): Display output only up to a length of 32 bytes:
 
 `xxd -l {{32}} {{input_file}}`
 
-- Display the output in plain mode, without any gaps between the columns:
+- EN (no matching Chinese example): Display the output in plain mode, without any gaps between the columns:
 
 `xxd -p {{input_file}}`
 
-- Revert a plaintext hexdump back into binary, and save it as a binary file:
+- EN (no matching Chinese example): Revert a plaintext hexdump back into binary, and save it as a binary file:
 
 `xxd -r -p {{input_file}} {{output_file}}`

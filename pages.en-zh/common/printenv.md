@@ -1,18 +1,22 @@
 # printenv
 
-## English
+## English introduction
 
 > Print values of all or specific environment variables.
 > More information: <https://www.gnu.org/software/coreutils/printenv>.
 
-- Display key-value pairs of all environment variables:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display key-value pairs of all environment variables:
 
 `printenv`
 
-- Display the value of a specific variable:
+- EN (no matching Chinese example): Display the value of a specific variable:
 
 `printenv {{HOME}}`
 
-- Display the value of a variable and end with NUL instead of newline:
+- EN (no matching Chinese example): Display the value of a variable and end with NUL instead of newline:
 
 `printenv --null {{HOME}}`

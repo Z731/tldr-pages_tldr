@@ -1,30 +1,34 @@
 # tmpmail
 
-## English
+## English introduction
 
 > A temporary email right from your terminal written in POSIX sh.
 > More information: <https://github.com/sdushantha/tmpmail>.
 
-- Create a temporary inbox:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a temporary inbox:
 
 `tmpmail --generate`
 
-- List messages and their numeric ID:
+- EN (no matching Chinese example): List messages and their numeric ID:
 
 `tmpmail`
 
-- Display the most recent received email:
+- EN (no matching Chinese example): Display the most recent received email:
 
 `tmpmail --recent`
 
-- Open a specific message:
+- EN (no matching Chinese example): Open a specific message:
 
 `tmpmail {{email_id}}`
 
-- View email as raw text without HTML tags:
+- EN (no matching Chinese example): View email as raw text without HTML tags:
 
 `tmpmail --text`
 
-- Open email with a specific browser (default is w3m):
+- EN (no matching Chinese example): Open email with a specific browser (default is w3m):
 
 `tmpmail --browser {{browser}}`

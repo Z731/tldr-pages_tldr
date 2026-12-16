@@ -1,18 +1,22 @@
 # pip uninstall
 
-## English
+## English introduction
 
 > Uninstall Python packages.
 > More information: <https://pip.pypa.io>.
 
-- Uninstall a package:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Uninstall a package:
 
 `pip uninstall {{package_name}}`
 
-- Uninstall packages listed in a specific file:
+- EN (no matching Chinese example): Uninstall packages listed in a specific file:
 
 `pip uninstall --requirement {{path/to/requirements.txt}}`
 
-- Uninstall package without asking for confirmation:
+- EN (no matching Chinese example): Uninstall package without asking for confirmation:
 
 `pip uninstall --yes {{package_name}}`

@@ -1,26 +1,30 @@
 # prosodyctl
 
-## English
+## English introduction
 
 > The control tool for the Prosody XMPP server.
 > More information: <https://prosody.im/doc/prosodyctl>.
 
-- Show the status of the Prosody server:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the status of the Prosody server:
 
 `sudo prosodyctl status`
 
-- Reload the server's configuration files:
+- EN (no matching Chinese example): Reload the server's configuration files:
 
 `sudo prosodyctl reload`
 
-- Add a user to the Prosody XMPP server:
+- EN (no matching Chinese example): Add a user to the Prosody XMPP server:
 
 `sudo prosodyctl adduser {{user@example.com}}`
 
-- Set a user's password:
+- EN (no matching Chinese example): Set a user's password:
 
 `sudo prosodyctl passwd {{user@example.com}}`
 
-- Permanently delete a user:
+- EN (no matching Chinese example): Permanently delete a user:
 
 `sudo prosodyctl deluser {{user@example.com}}`

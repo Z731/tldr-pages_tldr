@@ -1,18 +1,22 @@
 # eopkg
 
-## English
+## English introduction
 
 > Package manager for Solus.
 > More information: <https://getsol.us/articles/package-management/basics/en/>.
 
-- Install a specific package:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a specific package:
 
 `sudo eopkg install {{package_name}}`
 
-- Update all packages:
+- EN (no matching Chinese example): Update all packages:
 
 `sudo eopkg upgrade`
 
-- Search for packages:
+- EN (no matching Chinese example): Search for packages:
 
 `sudo eopkg search {{search_term}}`

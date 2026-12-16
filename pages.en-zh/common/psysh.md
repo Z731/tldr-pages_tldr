@@ -1,18 +1,22 @@
 # psysh
 
-## English
+## English introduction
 
 > A runtime developer console, interactive debugger and REPL for PHP.
 > More information: <https://psysh.org>.
 
-- Open a shell in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a shell in the current directory:
 
 `psysh`
 
-- Open a shell in a specific directory:
+- EN (no matching Chinese example): Open a shell in a specific directory:
 
 `psysh --cwd {{path/to/directory}}`
 
-- Use a specific configuration file:
+- EN (no matching Chinese example): Use a specific configuration file:
 
 `psysh --config {{path/to/file}}`

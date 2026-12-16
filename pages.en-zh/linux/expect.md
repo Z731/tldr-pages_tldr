@@ -1,18 +1,22 @@
 # expect
 
-## English
+## English introduction
 
 > Script executor that interacts with other programs that require user input.
 > More information: <https://manned.org/expect>.
 
-- Execute an expect script from a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Execute an expect script from a file:
 
 `expect {{path/to/file}}`
 
-- Execute a specified expect script:
+- EN (no matching Chinese example): Execute a specified expect script:
 
 `expect -c "{{commands}}"`
 
-- Enter an interactive REPL (use `exit` or Ctrl + D to exit):
+- EN (no matching Chinese example): Enter an interactive REPL (use `exit` or Ctrl + D to exit):
 
 `expect -i`

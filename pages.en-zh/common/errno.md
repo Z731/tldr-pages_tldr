@@ -1,22 +1,26 @@
 # errno
 
-## English
+## English introduction
 
 > Look up errno names and descriptions.
 > More information: <https://joeyh.name/code/moreutils/>.
 
-- Lookup errno description by name or code:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Lookup errno description by name or code:
 
 `errno {{name|code}}`
 
-- List all errno names, codes, and descriptions:
+- EN (no matching Chinese example): List all errno names, codes, and descriptions:
 
 `errno --list`
 
-- Search for code whose description contains all of the given text:
+- EN (no matching Chinese example): Search for code whose description contains all of the given text:
 
 `errno --search {{text}}`
 
-- Search for code whose description contains all of the given text (all locales):
+- EN (no matching Chinese example): Search for code whose description contains all of the given text (all locales):
 
 `errno --search-all-locales {{text}}`

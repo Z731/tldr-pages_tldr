@@ -1,22 +1,26 @@
 # exercism
 
-## English
+## English introduction
 
 > Download and solve problems from the command-line.
 > More information: <https://exercism.org/docs/using/solving-exercises/working-locally>.
 
-- Configure the application token and the preferred workspace for Exercism:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Configure the application token and the preferred workspace for Exercism:
 
 `exercism configure --token={{your-application-token}} --workspace={{/path/to/preferred/workspace}}`
 
-- Download a specific exercise:
+- EN (no matching Chinese example): Download a specific exercise:
 
 `exercism download --exercise={{exercise_slug}} --track={{track_slug}}`
 
-- Submit an exercise:
+- EN (no matching Chinese example): Submit an exercise:
 
 `exercism submit {{path/to/file}}`
 
-- Print the path to the solution workspace:
+- EN (no matching Chinese example): Print the path to the solution workspace:
 
 `exercism workspace`

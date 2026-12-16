@@ -1,38 +1,42 @@
 # git stash
 
-## English
+## English introduction
 
 > Stash local Git changes in a temporary area.
 > More information: <https://git-scm.com/docs/git-stash>.
 
-- Stash current changes, except new (untracked) files:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Stash current changes, except new (untracked) files:
 
 `git stash push -m {{optional_stash_message}}`
 
-- Stash current changes, including new (untracked) files:
+- EN (no matching Chinese example): Stash current changes, including new (untracked) files:
 
 `git stash -u`
 
-- Interactively select parts of changed files for stashing:
+- EN (no matching Chinese example): Interactively select parts of changed files for stashing:
 
 `git stash -p`
 
-- List all stashes (shows stash name, related branch and message):
+- EN (no matching Chinese example): List all stashes (shows stash name, related branch and message):
 
 `git stash list`
 
-- Show the changes as a patch between the stash (default is stash@{0}) and the commit back when stash entry was first created:
+- EN (no matching Chinese example): Show the changes as a patch between the stash (default is stash@{0}) and the commit back when stash entry was first created:
 
 `git stash show -p {{stash@{0}}}`
 
-- Apply a stash (default is the latest, named stash@{0}):
+- EN (no matching Chinese example): Apply a stash (default is the latest, named stash@{0}):
 
 `git stash apply {{optional_stash_name_or_commit}}`
 
-- Drop or apply a stash (default is stash@{0}) and remove it from the stash list if applying doesn't cause conflicts:
+- EN (no matching Chinese example): Drop or apply a stash (default is stash@{0}) and remove it from the stash list if applying doesn't cause conflicts:
 
 `git stash pop {{optional_stash_name}}`
 
-- Drop all stashes:
+- EN (no matching Chinese example): Drop all stashes:
 
 `git stash clear`

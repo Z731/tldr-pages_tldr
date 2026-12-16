@@ -1,26 +1,30 @@
 # swipl
 
-## English
+## English introduction
 
 > SWI-Prolog - A comprehensive free Prolog environment.
 > More information: <https://www.swi-prolog.org/>.
 
-- Start an interactive session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive session:
 
 `swipl`
 
-- Execute a command without showing any output:
+- EN (no matching Chinese example): Execute a command without showing any output:
 
 `swipl --quiet -t "{{command}}"`
 
-- Execute a script:
+- EN (no matching Chinese example): Execute a script:
 
 `swipl {{path/to/file.pl}}`
 
-- Print all shell configuration variables:
+- EN (no matching Chinese example): Print all shell configuration variables:
 
 `swipl --dump-runtime-variables`
 
-- Print the version:
+- EN (no matching Chinese example): Print the version:
 
 `swipl --version`

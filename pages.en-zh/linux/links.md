@@ -1,30 +1,34 @@
 # links
 
-## English
+## English introduction
 
 > Command-line web browser.
 > More information: <https://links.twibright.com/>.
 
-- Visit a website:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Visit a website:
 
 `links {{https://example.com}}`
 
-- Apply restrictions for anonymous account:
+- EN (no matching Chinese example): Apply restrictions for anonymous account:
 
 `links -anonymous {{https://example.com}}`
 
-- Enable Cookies (`1` to enable):
+- EN (no matching Chinese example): Enable Cookies (`1` to enable):
 
 `links -enable-cookies {{0|1}} {{https://example.com}}`
 
-- Navigate forwards and backwards through the links on a page:
+- EN (no matching Chinese example): Navigate forwards and backwards through the links on a page:
 
 `Up arrow key, Down arrow key`
 
-- Go forwards and backwards one page:
+- EN (no matching Chinese example): Go forwards and backwards one page:
 
 `Left arrow key, Right arrow key`
 
-- Exit:
+- EN (no matching Chinese example): Exit:
 
 `q then y`

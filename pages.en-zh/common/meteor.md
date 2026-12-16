@@ -1,30 +1,34 @@
 # meteor
 
-## English
+## English introduction
 
 > Full-stack JavaScript platform for building web applications.
 > More information: <https://meteor.com>.
 
-- Run a meteor project from its root directory in development mode:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run a meteor project from its root directory in development mode:
 
 `meteor`
 
-- Create a project under the given directory:
+- EN (no matching Chinese example): Create a project under the given directory:
 
 `meteor create {{path/to/directory}}`
 
-- Display the list of packages the project is currently using:
+- EN (no matching Chinese example): Display the list of packages the project is currently using:
 
 `meteor list`
 
-- Add a package to the project:
+- EN (no matching Chinese example): Add a package to the project:
 
 `meteor add {{package_name}}`
 
-- Remove a package from the project:
+- EN (no matching Chinese example): Remove a package from the project:
 
 `meteor remove {{package_name}}`
 
-- Create a production build of the project as a tarball under the given directory:
+- EN (no matching Chinese example): Create a production build of the project as a tarball under the given directory:
 
 `meteor build {{path/to/directory}}`

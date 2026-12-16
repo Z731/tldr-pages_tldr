@@ -1,30 +1,34 @@
 # module
 
-## English
+## English introduction
 
 > Modify a users' environment using the module command.
 > More information: <https://lmod.readthedocs.io/en/latest/010_user.html>.
 
-- Display available modules:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display available modules:
 
 `module avail`
 
-- Search for a module by name:
+- EN (no matching Chinese example): Search for a module by name:
 
 `module avail {{module_name}}`
 
-- Load a module:
+- EN (no matching Chinese example): Load a module:
 
 `module load {{module_name}}`
 
-- Display loaded modules:
+- EN (no matching Chinese example): Display loaded modules:
 
 `module list`
 
-- Unload a specific loaded module:
+- EN (no matching Chinese example): Unload a specific loaded module:
 
 `module unload {{module_name}}`
 
-- Unload all loaded modules:
+- EN (no matching Chinese example): Unload all loaded modules:
 
 `module purge`

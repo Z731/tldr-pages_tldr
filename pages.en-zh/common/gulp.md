@@ -1,15 +1,19 @@
 # gulp
 
-## English
+## English introduction
 
 > JavaScript task runner and streaming build system.
 > Tasks are defined within gulpfile.js at the project root.
 > More information: <https://github.com/gulpjs/gulp-cli>.
 
-- Run the default task:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run the default task:
 
 `gulp`
 
-- Run individual tasks:
+- EN (no matching Chinese example): Run individual tasks:
 
 `gulp {{task}} {{othertask}}`

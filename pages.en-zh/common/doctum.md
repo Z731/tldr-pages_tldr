@@ -1,26 +1,30 @@
 # doctum
 
-## English
+## English introduction
 
 > A PHP API documentation generator.
 > More information: <https://github.com/code-lts/doctum>.
 
-- Parse a project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Parse a project:
 
 `doctum parse`
 
-- Render a project:
+- EN (no matching Chinese example): Render a project:
 
 `doctum render`
 
-- Parse then render a project:
+- EN (no matching Chinese example): Parse then render a project:
 
 `doctum update`
 
-- Parse and render only a specific version of a project:
+- EN (no matching Chinese example): Parse and render only a specific version of a project:
 
 `doctum update --only-version={{version}}`
 
-- Parse and render a project using a specific configuration:
+- EN (no matching Chinese example): Parse and render a project using a specific configuration:
 
 `doctum update {{path/to/config.php}}`

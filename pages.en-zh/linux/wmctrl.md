@@ -1,30 +1,34 @@
 # wmctrl
 
-## English
+## English introduction
 
 > CLI for X Window Manager.
 > More information: <https://manned.org/wmctrl>.
 
-- List all windows, managed by the window manager:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all windows, managed by the window manager:
 
 `wmctrl -l`
 
-- Switch to the first window whose (partial) title matches:
+- EN (no matching Chinese example): Switch to the first window whose (partial) title matches:
 
 `wmctrl -a {{window_title}}`
 
-- Move a window to the current workspace, raise it and give it focus:
+- EN (no matching Chinese example): Move a window to the current workspace, raise it and give it focus:
 
 `wmctrl -R {{window_title}}`
 
-- Switch to a workspace:
+- EN (no matching Chinese example): Switch to a workspace:
 
 `wmctrl -s {{workspace_number}}`
 
-- Select a window and toggle fullscreen:
+- EN (no matching Chinese example): Select a window and toggle fullscreen:
 
 `wmctrl -r {{window_title}} -b toggle,fullscreen`
 
-- Select a window a move it to a workspace:
+- EN (no matching Chinese example): Select a window a move it to a workspace:
 
 `wmctrl -r {{window_title}} -t {{workspace_number}}`

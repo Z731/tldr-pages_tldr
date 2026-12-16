@@ -1,14 +1,18 @@
 # qm help
 
-## English
+## English introduction
 
 > Display help for a specific command.
 > More information: <https://pve.proxmox.com/pve-docs/qm.1.html>.
 
-- Display help for a specific command:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display help for a specific command:
 
 `qm help {{command}}`
 
-- Display help for a specific command with detailed information:
+- EN (no matching Chinese example): Display help for a specific command with detailed information:
 
 `qm help {{command}} --verbose {{true|false}}`

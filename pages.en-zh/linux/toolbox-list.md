@@ -1,18 +1,22 @@
 # toolbox list
 
-## English
+## English introduction
 
 > List existing `toolbox` containers and images.
 > More information: <https://manned.org/toolbox-list.1>.
 
-- List all `toolbox` containers and images:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all `toolbox` containers and images:
 
 `toolbox list`
 
-- List only `toolbox` containers:
+- EN (no matching Chinese example): List only `toolbox` containers:
 
 `toolbox list --containers`
 
-- List only `toolbox` images:
+- EN (no matching Chinese example): List only `toolbox` images:
 
 `toolbox list --images`

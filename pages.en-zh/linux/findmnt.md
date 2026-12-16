@@ -1,26 +1,30 @@
 # findmnt
 
-## English
+## English introduction
 
 > Find your filesystem.
 > More information: <https://manned.org/findmnt>.
 
-- List all mounted filesystems:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all mounted filesystems:
 
 `findmnt`
 
-- Search for a device:
+- EN (no matching Chinese example): Search for a device:
 
 `findmnt {{/dev/sdb1}}`
 
-- Search for a mountpoint:
+- EN (no matching Chinese example): Search for a mountpoint:
 
 `findmnt {{/}}`
 
-- Find filesystems in specific type:
+- EN (no matching Chinese example): Find filesystems in specific type:
 
 `findmnt -t {{ext4}}`
 
-- Find filesystems with specific label:
+- EN (no matching Chinese example): Find filesystems with specific label:
 
 `findmnt LABEL={{BigStorage}}`

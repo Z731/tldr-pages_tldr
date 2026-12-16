@@ -1,19 +1,23 @@
 # calligrawords
 
-## English
+## English introduction
 
 > Calligra's word processor application.
 > See also: `calligraflow`, `calligrastage`, `calligrasheets`.
 > More information: <https://manned.org/calligrawords>.
 
-- Launch the word processor application:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Launch the word processor application:
 
 `calligrawords`
 
-- Open a specific document:
+- EN (no matching Chinese example): Open a specific document:
 
 `calligrawords {{path/to/document}}`
 
-- Display help or version:
+- EN (no matching Chinese example): Display help or version:
 
 `calligrawords --{{help|version}}`

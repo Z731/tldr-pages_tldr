@@ -1,30 +1,34 @@
 # git clean
 
-## English
+## English introduction
 
 > Remove untracked files from the working tree.
 > More information: <https://git-scm.com/docs/git-clean>.
 
-- Delete files that are not tracked by Git:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Delete files that are not tracked by Git:
 
 `git clean`
 
-- Interactively delete files that are not tracked by Git:
+- EN (no matching Chinese example): Interactively delete files that are not tracked by Git:
 
 `git clean -i`
 
-- Show what files would be deleted without actually deleting them:
+- EN (no matching Chinese example): Show what files would be deleted without actually deleting them:
 
 `git clean --dry-run`
 
-- Forcefully delete files that are not tracked by Git:
+- EN (no matching Chinese example): Forcefully delete files that are not tracked by Git:
 
 `git clean -f`
 
-- Forcefully delete directories that are not tracked by Git:
+- EN (no matching Chinese example): Forcefully delete directories that are not tracked by Git:
 
 `git clean -fd`
 
-- Delete untracked files, including ignored files in `.gitignore` and `.git/info/exclude`:
+- EN (no matching Chinese example): Delete untracked files, including ignored files in `.gitignore` and `.git/info/exclude`:
 
 `git clean -x`

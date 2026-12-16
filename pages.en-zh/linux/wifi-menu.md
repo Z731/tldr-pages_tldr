@@ -1,18 +1,22 @@
 # wifi-menu
 
-## English
+## English introduction
 
 > Interactively connect to a wireless network.
 > More information: <https://manned.org/wifi-menu>.
 
-- Set up a wireless connection interactively:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Set up a wireless connection interactively:
 
 `wifi-menu`
 
-- Interactively set up a connection to a network and obscure the password:
+- EN (no matching Chinese example): Interactively set up a connection to a network and obscure the password:
 
 `wifi-menu --obscure`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `wifi-menu --help`

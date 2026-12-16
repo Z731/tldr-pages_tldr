@@ -1,26 +1,30 @@
 # icalBuddy
 
-## English
+## English introduction
 
 > Command-line utility for printing events and tasks from the macOS calendar database.
 > More information: <https://hasseg.org/icalBuddy/>.
 
-- Show events later today:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show events later today:
 
 `icalBuddy --includeOnlyEventsFromNowOn eventsToday`
 
-- Show uncompleted tasks:
+- EN (no matching Chinese example): Show uncompleted tasks:
 
 `icalBuddy uncompletedTasks`
 
-- Show a formatted list separated by calendar for all events today:
+- EN (no matching Chinese example): Show a formatted list separated by calendar for all events today:
 
 `icalBuddy --formatOutput --separateByCalendar eventsToday`
 
-- Show tasks for a specified number of days:
+- EN (no matching Chinese example): Show tasks for a specified number of days:
 
 `icalBuddy --includeOnlyEventsFromNowOn "tasksDueBefore:today+{{days}}"`
 
-- Show events in a time range:
+- EN (no matching Chinese example): Show events in a time range:
 
 `icalBuddy eventsFrom:{{start_date}} to:{{end_date}}`

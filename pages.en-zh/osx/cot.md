@@ -1,26 +1,30 @@
 # cot
 
-## English
+## English introduction
 
 > The Plain-Text Editor for macOS.
 > More information: <https://coteditor.com/>.
 
-- Start CotEditor:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start CotEditor:
 
 `cot`
 
-- Open specific files:
+- EN (no matching Chinese example): Open specific files:
 
 `cot {{path/to/file1 path/to/file2 ...}}`
 
-- Open a new blank document:
+- EN (no matching Chinese example): Open a new blank document:
 
 `cot --new`
 
-- Open a specific file and block the terminal until it is closed:
+- EN (no matching Chinese example): Open a specific file and block the terminal until it is closed:
 
 `cot --wait {{path/to/file}}`
 
-- Open a specific file with the cursor at a specific line and column:
+- EN (no matching Chinese example): Open a specific file with the cursor at a specific line and column:
 
 `cot --line {{line_number}} --column {{column_number}} {{path/to/file}}`

@@ -1,22 +1,26 @@
 # netlify
 
-## English
+## English introduction
 
 > Deploy sites and configure continuous deployment to the Netlify platform.
 > More information: <https://cli.netlify.com>.
 
-- Log in to the Netlify account:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Log in to the Netlify account:
 
 `netlify login`
 
-- Deploy the contents of a directory to Netlify:
+- EN (no matching Chinese example): Deploy the contents of a directory to Netlify:
 
 `netlify deploy`
 
-- Configure continuous deployment for a new or an existing site:
+- EN (no matching Chinese example): Configure continuous deployment for a new or an existing site:
 
 `netlify init`
 
-- Start a local dev server:
+- EN (no matching Chinese example): Start a local dev server:
 
 `netlify dev`

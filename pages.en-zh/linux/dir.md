@@ -1,27 +1,31 @@
 # dir
 
-## English
+## English introduction
 
 > List directory contents using one line per file, special characters are represented by backslash escape sequences.
 > Works as `ls -C --escape`.
 > More information: <https://manned.org/dir>.
 
-- List all files, including hidden files:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all files, including hidden files:
 
 `dir -all`
 
-- List files including their author (`-l` is required):
+- EN (no matching Chinese example): List files including their author (`-l` is required):
 
 `dir -l --author`
 
-- List files excluding those that match a specified blob pattern:
+- EN (no matching Chinese example): List files excluding those that match a specified blob pattern:
 
 `dir --hide={{pattern}}`
 
-- List subdirectories recursively:
+- EN (no matching Chinese example): List subdirectories recursively:
 
 `dir --recursive`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `dir --help`

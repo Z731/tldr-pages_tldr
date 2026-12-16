@@ -1,22 +1,26 @@
 # hn
 
-## English
+## English introduction
 
 > Command-line interface for Hacker News.
 > More information: <https://github.com/rafaelrinaldi/hn-cli>.
 
-- View stories on Hacker News:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View stories on Hacker News:
 
 `hn`
 
-- View _number_ of stories on Hacker News:
+- EN (no matching Chinese example): View _number_ of stories on Hacker News:
 
 `hn --limit {{number}}`
 
-- View stories on Hacker News, and keep the list open after selecting a link:
+- EN (no matching Chinese example): View stories on Hacker News, and keep the list open after selecting a link:
 
 `hn --keep-open`
 
-- View stories on Hacker News sorted by submission date:
+- EN (no matching Chinese example): View stories on Hacker News sorted by submission date:
 
 `hn --latest`

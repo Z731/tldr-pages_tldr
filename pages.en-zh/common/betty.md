@@ -1,38 +1,42 @@
 # betty
 
-## English
+## English introduction
 
 > Use natural language to execute commands.
 > More information: <https://github.com/pickhardt/betty>.
 
-- Ask Betty something:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Ask Betty something:
 
 `betty {{what time is it}}`
 
-- Ask Betty version:
+- EN (no matching Chinese example): Ask Betty version:
 
 `betty version`
 
-- Download a file:
+- EN (no matching Chinese example): Download a file:
 
 `betty download {{https://example.com/file.png}} to {{file.png}}`
 
-- Compress a file or directory to one of the support archive formats:
+- EN (no matching Chinese example): Compress a file or directory to one of the support archive formats:
 
 `betty {{zip}} {{path/to/file_or_directory}}`
 
-- Extract an archive into the current directory:
+- EN (no matching Chinese example): Extract an archive into the current directory:
 
 `betty {{unzip}} {{archive.tar.gz}}`
 
-- Extract an archive into a directory:
+- EN (no matching Chinese example): Extract an archive into a directory:
 
 `betty unarchive {{archive.tar.gz}} to {{path/to/directory}}`
 
-- Play Spotify:
+- EN (no matching Chinese example): Play Spotify:
 
 `betty play {{Spotify}}`
 
-- Drive Betty to madness:
+- EN (no matching Chinese example): Drive Betty to madness:
 
 `betty go crazy`

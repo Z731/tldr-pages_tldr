@@ -1,34 +1,38 @@
 # gh issue create
 
-## English
+## English introduction
 
 > Create GitHub issues on a repository from the command-line.
 > More information: <https://cli.github.com/manual/gh_issue_create>.
 
-- Create a new issue against the current repository interactively:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new issue against the current repository interactively:
 
 `gh issue create`
 
-- Create a new issue with the `bug` label interactively:
+- EN (no matching Chinese example): Create a new issue with the `bug` label interactively:
 
 `gh issue create --label "{{bug}}"`
 
-- Create a new issue interactively and assign it to the specified users:
+- EN (no matching Chinese example): Create a new issue interactively and assign it to the specified users:
 
 `gh issue create --assignee {{user1,user2,...}}`
 
-- Create a new issue with a title, body and assign it to the current user:
+- EN (no matching Chinese example): Create a new issue with a title, body and assign it to the current user:
 
 `gh issue create --title "{{title}}" --body "{{body}}" --assignee "{{@me}}"`
 
-- Create a new issue interactively, reading the body text from a file:
+- EN (no matching Chinese example): Create a new issue interactively, reading the body text from a file:
 
 `gh issue create --body-file {{path/to/file}}`
 
-- Create a new issue in the default web browser:
+- EN (no matching Chinese example): Create a new issue in the default web browser:
 
 `gh issue create --web`
 
-- Display the help:
+- EN (no matching Chinese example): Display the help:
 
 `gh issue create --help`

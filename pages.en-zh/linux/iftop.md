@@ -1,30 +1,34 @@
 # iftop
 
-## English
+## English introduction
 
 > Show bandwidth usage on an interface by host.
 > More information: <https://manned.org/iftop>.
 
-- Show the bandwidth usage:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the bandwidth usage:
 
 `sudo iftop`
 
-- Show the bandwidth usage of a given interface:
+- EN (no matching Chinese example): Show the bandwidth usage of a given interface:
 
 `sudo iftop -i {{interface}}`
 
-- Show the bandwidth usage with port information:
+- EN (no matching Chinese example): Show the bandwidth usage with port information:
 
 `sudo iftop -P`
 
-- Do not show bar graphs of traffic:
+- EN (no matching Chinese example): Do not show bar graphs of traffic:
 
 `sudo iftop -b`
 
-- Do not look up hostnames:
+- EN (no matching Chinese example): Do not look up hostnames:
 
 `sudo iftop -n`
 
-- Get help about interactive commands:
+- EN (no matching Chinese example): Get help about interactive commands:
 
 `?`

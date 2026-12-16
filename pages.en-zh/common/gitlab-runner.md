@@ -1,30 +1,34 @@
 # gitlab-runner
 
-## English
+## English introduction
 
 > CLI tool for managing GitLab runners.
 > More information: <https://docs.gitlab.com/runner/>.
 
-- Register a runner:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Register a runner:
 
 `sudo gitlab-runner register --url {{https://gitlab.example.com}} --registration-token {{token}} --name {{name}}`
 
-- Register a runner with a Docker executor:
+- EN (no matching Chinese example): Register a runner with a Docker executor:
 
 `sudo gitlab-runner register --url {{https://gitlab.example.com}} --registration-token {{token}} --name {{name}} --executor {{docker}}`
 
-- Unregister a runner:
+- EN (no matching Chinese example): Unregister a runner:
 
 `sudo gitlab-runner unregister --name {{name}}`
 
-- Display the status of the runner service:
+- EN (no matching Chinese example): Display the status of the runner service:
 
 `sudo gitlab-runner status`
 
-- Restart the runner service:
+- EN (no matching Chinese example): Restart the runner service:
 
 `sudo gitlab-runner restart`
 
-- Check if the registered runners can connect to GitLab:
+- EN (no matching Chinese example): Check if the registered runners can connect to GitLab:
 
 `sudo gitlab-runner verify`

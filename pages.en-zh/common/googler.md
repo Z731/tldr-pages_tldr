@@ -1,38 +1,42 @@
 # googler
 
-## English
+## English introduction
 
 > Search Google from command-line.
 > More information: <https://github.com/jarun/googler>.
 
-- Search Google for a keyword:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search Google for a keyword:
 
 `googler {{keyword}}`
 
-- Search Google and open the first result in web browser:
+- EN (no matching Chinese example): Search Google and open the first result in web browser:
 
 `googler -j {{keyword}}`
 
-- Show N search results (default 10):
+- EN (no matching Chinese example): Show N search results (default 10):
 
 `googler -n {{N}} {{keyword}}`
 
-- Disable automatic spelling correction:
+- EN (no matching Chinese example): Disable automatic spelling correction:
 
 `googler -x {{keyword}}`
 
-- Search one site for a keyword:
+- EN (no matching Chinese example): Search one site for a keyword:
 
 `googler -w {{site}} {{keyword}}`
 
-- Show Google search result in JSON format:
+- EN (no matching Chinese example): Show Google search result in JSON format:
 
 `googler --json {{keyword}}`
 
-- Perform in-place self-upgrade:
+- EN (no matching Chinese example): Perform in-place self-upgrade:
 
 `googler -u`
 
-- For more help in interactive mode:
+- EN (no matching Chinese example): For more help in interactive mode:
 
 `?`

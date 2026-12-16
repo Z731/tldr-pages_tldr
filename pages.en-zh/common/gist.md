@@ -1,34 +1,38 @@
 # gist
 
-## English
+## English introduction
 
 > Upload code to https://gist.github.com.
 > More information: <https://github.com/defunkt/gist>.
 
-- Log in in gist on this computer:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Log in in gist on this computer:
 
 `gist --login`
 
-- Create a gist from any number of text files:
+- EN (no matching Chinese example): Create a gist from any number of text files:
 
 `gist {{file.txt}} {{file2.txt}}`
 
-- Create a private gist with a description:
+- EN (no matching Chinese example): Create a private gist with a description:
 
 `gist --private --description "{{A meaningful description}}" {{file.txt}} `
 
-- Read contents from `stdin` and create a gist from it:
+- EN (no matching Chinese example): Read contents from `stdin` and create a gist from it:
 
 `{{echo "hello world"}} | gist`
 
-- List your public and private gists:
+- EN (no matching Chinese example): List your public and private gists:
 
 `gist --list`
 
-- List all public gists for any user:
+- EN (no matching Chinese example): List all public gists for any user:
 
 `gist --list {{username}}`
 
-- Update a gist using the ID from URL:
+- EN (no matching Chinese example): Update a gist using the ID from URL:
 
 `gist --update {{GIST_ID}} {{file.txt}}`

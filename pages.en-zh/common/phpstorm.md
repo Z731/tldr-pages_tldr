@@ -1,22 +1,26 @@
 # phpstorm
 
-## English
+## English introduction
 
 > A cross-platform IDE for PHP based on the JetBrains IntelliJ platform.
 > More information: <https://jetbrains.com/phpstorm>.
 
-- Open a specific directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open a specific directory:
 
 `phpstorm {{path/to/directory}}`
 
-- Open a file:
+- EN (no matching Chinese example): Open a file:
 
 `phpstorm {{path/to/file}}`
 
-- Open a file at a specific line:
+- EN (no matching Chinese example): Open a file at a specific line:
 
 `phpstorm --line {{line_number}} {{path/to/file}}`
 
-- View the differences between two files:
+- EN (no matching Chinese example): View the differences between two files:
 
 `phpstorm diff {{path/to/left_file}} {{path/to/right_file}}`

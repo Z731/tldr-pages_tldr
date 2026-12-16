@@ -1,26 +1,30 @@
 # dict
 
-## English
+## English introduction
 
 > Command line dictionary using the DICT protocol.
 > More information: <https://github.com/cheusov/dictd>.
 
-- List available databases:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List available databases:
 
 `dict -D`
 
-- Get information about a database:
+- EN (no matching Chinese example): Get information about a database:
 
 `dict -i {{database_name}}`
 
-- Look up a word in a specific database:
+- EN (no matching Chinese example): Look up a word in a specific database:
 
 `dict -d {{database_name}} {{word}}`
 
-- Look up a word in all available databases:
+- EN (no matching Chinese example): Look up a word in all available databases:
 
 `dict {{word}}`
 
-- Show information about the DICT server:
+- EN (no matching Chinese example): Show information about the DICT server:
 
 `dict -I`

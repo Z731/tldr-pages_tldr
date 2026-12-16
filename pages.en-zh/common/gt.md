@@ -1,34 +1,38 @@
 # gt
 
-## English
+## English introduction
 
 > Create and manage sequences of dependent code changes (stacks) for Git and GitHub.
 > More information: <https://docs.graphite.dev>.
 
-- Authenticate the CLI with Graphite's API:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Authenticate the CLI with Graphite's API:
 
 `gt auth --token {{graphite_cli_auth_token}}`
 
-- Initialise `gt` for the repository in the current directory:
+- EN (no matching Chinese example): Initialise `gt` for the repository in the current directory:
 
 `gt repo init`
 
-- Create a new branch stacked on top of the current branch and commit staged changes:
+- EN (no matching Chinese example): Create a new branch stacked on top of the current branch and commit staged changes:
 
 `gt branch create {{branch_name}}`
 
-- Create a new commit and fix upstack branches:
+- EN (no matching Chinese example): Create a new commit and fix upstack branches:
 
 `gt commit create -m {{commit_message}}`
 
-- Force push all branches in the current stack to GitHub and create or update PRs:
+- EN (no matching Chinese example): Force push all branches in the current stack to GitHub and create or update PRs:
 
 `gt stack submit`
 
-- Log all tracked stacks:
+- EN (no matching Chinese example): Log all tracked stacks:
 
 `gt log short`
 
-- Print help for a specified subcommand:
+- EN (no matching Chinese example): Print help for a specified subcommand:
 
 `gt {{subcommand}} --help`

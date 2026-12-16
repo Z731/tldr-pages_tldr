@@ -1,39 +1,43 @@
 # pipenv
 
-## English
+## English introduction
 
 > Simple and unified Python development workflow.
 > Manages packages and the virtual environment for a project.
 > More information: <https://pypi.org/project/pipenv>.
 
-- Create a new project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new project:
 
 `pipenv`
 
-- Create a new project using Python 3:
+- EN (no matching Chinese example): Create a new project using Python 3:
 
 `pipenv --three`
 
-- Install a package:
+- EN (no matching Chinese example): Install a package:
 
 `pipenv install {{package_name}}`
 
-- Install all the dependencies for a project:
+- EN (no matching Chinese example): Install all the dependencies for a project:
 
 `pipenv install`
 
-- Install all the dependencies for a project (including dev packages):
+- EN (no matching Chinese example): Install all the dependencies for a project (including dev packages):
 
 `pipenv install --dev`
 
-- Uninstall a package:
+- EN (no matching Chinese example): Uninstall a package:
 
 `pipenv uninstall {{package_name}}`
 
-- Start a shell within the created virtual environment:
+- EN (no matching Chinese example): Start a shell within the created virtual environment:
 
 `pipenv shell`
 
-- Generate a `requirements.txt` (list of dependencies) for a project:
+- EN (no matching Chinese example): Generate a `requirements.txt` (list of dependencies) for a project:
 
 `pipenv lock --requirements`

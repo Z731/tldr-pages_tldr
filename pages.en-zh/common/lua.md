@@ -1,18 +1,22 @@
 # lua
 
-## English
+## English introduction
 
 > A powerful, light-weight embeddable programming language.
 > More information: <https://www.lua.org>.
 
-- Start an interactive Lua shell:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start an interactive Lua shell:
 
 `lua`
 
-- Execute a Lua script:
+- EN (no matching Chinese example): Execute a Lua script:
 
 `lua {{script_name.lua}} {{--optional-argument}}`
 
-- Execute a Lua expression:
+- EN (no matching Chinese example): Execute a Lua expression:
 
 `lua -e '{{print( "Hello World" )}}'`

@@ -1,23 +1,27 @@
 # service
 
-## English
+## English introduction
 
 > Manage services by running init scripts.
 > The full script path should be omitted (`/etc/init.d/` is assumed).
 > More information: <https://manned.org/service>.
 
-- List the name and status of all services:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List the name and status of all services:
 
 `service --status-all`
 
-- Start/Stop/Restart/Reload service (start/stop should always be available):
+- EN (no matching Chinese example): Start/Stop/Restart/Reload service (start/stop should always be available):
 
 `service {{service_name}} {{start|stop|restart|reload}}`
 
-- Do a full restart (runs script twice with start and stop):
+- EN (no matching Chinese example): Do a full restart (runs script twice with start and stop):
 
 `service {{service_name}} --full-restart`
 
-- Show the current status of a service:
+- EN (no matching Chinese example): Show the current status of a service:
 
 `service {{service_name}} status`

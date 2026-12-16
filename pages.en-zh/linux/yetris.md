@@ -1,38 +1,42 @@
 # yetris
 
-## English
+## English introduction
 
 > Clone of the game Tetris in the terminal.
 > More information: <https://github.com/alexdantas/yetris>.
 
-- Start a Tetris game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a Tetris game:
 
 `yetris`
 
-- Navigate the piece horizontally:
+- EN (no matching Chinese example): Navigate the piece horizontally:
 
 `{{Left|Right}} arrow key`
 
-- Rotate the piece clockwise or counterclockwise:
+- EN (no matching Chinese example): Rotate the piece clockwise or counterclockwise:
 
 `{{x|z}}`
 
-- Hold a piece (only one allowed at a time):
+- EN (no matching Chinese example): Hold a piece (only one allowed at a time):
 
 `c`
 
-- Soft drop the piece:
+- EN (no matching Chinese example): Soft drop the piece:
 
 `Down arrow key`
 
-- Hard drop the piece:
+- EN (no matching Chinese example): Hard drop the piece:
 
 `Spacebar`
 
-- Pause/unpause the game:
+- EN (no matching Chinese example): Pause/unpause the game:
 
 `p`
 
-- Quit the game:
+- EN (no matching Chinese example): Quit the game:
 
 `q`

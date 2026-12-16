@@ -1,14 +1,18 @@
 # chroot
 
-## English
+## English introduction
 
 > Run command or interactive shell with special root directory.
 > More information: <https://www.gnu.org/software/coreutils/chroot>.
 
-- Run command as new root directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Run command as new root directory:
 
 `chroot {{path/to/new/root}} {{command}}`
 
-- Specify user and group (ID or name) to use:
+- EN (no matching Chinese example): Specify user and group (ID or name) to use:
 
 `chroot --userspec={{user:group}}`

@@ -1,22 +1,26 @@
 # cuyo
 
-## English
+## English introduction
 
 > Tetris like game.
 > More information: <https://www.karimmi.de/cuyo/>.
 
-- Start a new game:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a new game:
 
 `cuyo`
 
-- Navigate the piece horizontally:
+- EN (no matching Chinese example): Navigate the piece horizontally:
 
 `{{A|D}} OR {{Left|Right}} arrow key`
 
-- Turn the piece:
+- EN (no matching Chinese example): Turn the piece:
 
 `{{W|Up arrow key}} `
 
-- Hard drop the piece:
+- EN (no matching Chinese example): Hard drop the piece:
 
 `{{S|Down arrow key}}`

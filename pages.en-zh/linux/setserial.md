@@ -1,22 +1,26 @@
 # setserial
 
-## English
+## English introduction
 
 > Read and modify serial port information.
 > More information: <https://manned.org/setserial>.
 
-- Print all information about a specific serial device:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print all information about a specific serial device:
 
 `setserial -a {{/dev/cuaN}}`
 
-- Print the configuration summary of a specific serial device (useful for printing during bootup process):
+- EN (no matching Chinese example): Print the configuration summary of a specific serial device (useful for printing during bootup process):
 
 `setserial -b {{device}}`
 
-- Set a specific configuration parameter to a device:
+- EN (no matching Chinese example): Set a specific configuration parameter to a device:
 
 `sudo setserial {{device}} {{parameter}}`
 
-- Print the configuration of a list of devices:
+- EN (no matching Chinese example): Print the configuration of a list of devices:
 
 `setserial -g {{device1 device2 ...}}`

@@ -1,38 +1,42 @@
 # magento
 
-## English
+## English introduction
 
 > A CLI for managing the Magento PHP framework.
 > More information: <https://magento.com>.
 
-- Enable one or more space-separated modules:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Enable one or more space-separated modules:
 
 `magento module:enable {{module(s)}}`
 
-- Disable one or more space-separated modules:
+- EN (no matching Chinese example): Disable one or more space-separated modules:
 
 `magento module:disable {{module(s)}}`
 
-- Update the database after enabling modules:
+- EN (no matching Chinese example): Update the database after enabling modules:
 
 `magento setup:upgrade`
 
-- Update code and dependency injection configuration:
+- EN (no matching Chinese example): Update code and dependency injection configuration:
 
 `magento setup:di:compile`
 
-- Deploy static assets:
+- EN (no matching Chinese example): Deploy static assets:
 
 `magento setup:static-content:deploy`
 
-- Enable maintenance mode:
+- EN (no matching Chinese example): Enable maintenance mode:
 
 `magento maintenance:enable`
 
-- Disable maintenance mode:
+- EN (no matching Chinese example): Disable maintenance mode:
 
 `magento maintenance:disable`
 
-- List all available commands:
+- EN (no matching Chinese example): List all available commands:
 
 `magento list`

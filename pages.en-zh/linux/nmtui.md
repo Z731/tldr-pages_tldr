@@ -1,27 +1,31 @@
 # nmtui
 
-## English
+## English introduction
 
 > Text user interface for controlling NetworkManager.
 > Use arrow keys to navigate, enter to select an option.
 > More information: <https://networkmanager.dev/docs/api/latest/nmtui.html>.
 
-- Open the user interface:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open the user interface:
 
 `nmtui`
 
-- Show a list of available connections, with the option to activate or deactivate them:
+- EN (no matching Chinese example): Show a list of available connections, with the option to activate or deactivate them:
 
 `nmtui connect`
 
-- Connect to a given network:
+- EN (no matching Chinese example): Connect to a given network:
 
 `nmtui connect {{name|uuid|device|SSID}}`
 
-- Edit/Add/Delete a given network:
+- EN (no matching Chinese example): Edit/Add/Delete a given network:
 
 `nmtui edit {{name|id}}`
 
-- Set the system hostname:
+- EN (no matching Chinese example): Set the system hostname:
 
 `nmtui hostname`

@@ -1,15 +1,19 @@
 # az term
 
-## English
+## English introduction
 
 > Manage marketplace agreement with marketplaceordering.
 > Part of `azure-cli`.
 > More information: <https://learn.microsoft.com/cli/azure/term>.
 
-- Print marketplace terms:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print marketplace terms:
 
 `az term show --product "{{product_identifier}}" --plan "{{plan_identifier}}" --publisher "{{publisher_identifier}}"`
 
-- Accept marketplace terms:
+- EN (no matching Chinese example): Accept marketplace terms:
 
 `az term accept --product "{{product_identifier}}" --plan "{{plan_identifier}}" --publisher "{{publisher_identifier}}"`

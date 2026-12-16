@@ -1,38 +1,42 @@
 # hcitool
 
-## English
+## English introduction
 
 > Monitor, configure connections, and send special commands to Bluetooth devices.
 > More information: <https://manned.org/hcitool>.
 
-- Scan for Bluetooth devices:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Scan for Bluetooth devices:
 
 `hcitool scan`
 
-- Output the name of a device, returning its MAC address:
+- EN (no matching Chinese example): Output the name of a device, returning its MAC address:
 
 `hcitool name {{bdaddr}}`
 
-- Fetch information about a remote Bluetooth device:
+- EN (no matching Chinese example): Fetch information about a remote Bluetooth device:
 
 `hcitool info {{bdaddr}}`
 
-- Check the link quality to a Bluetooth device:
+- EN (no matching Chinese example): Check the link quality to a Bluetooth device:
 
 `hcitool lq {{bdaddr}}`
 
-- Modify the transmit power level:
+- EN (no matching Chinese example): Modify the transmit power level:
 
 `hcitool tpl {{bdaddr}} {{0|1}}`
 
-- Display the link policy:
+- EN (no matching Chinese example): Display the link policy:
 
 `hcitool lp`
 
-- Request authentication with a specific device:
+- EN (no matching Chinese example): Request authentication with a specific device:
 
 `hcitool auth {{bdaddr}}`
 
-- Display local devices:
+- EN (no matching Chinese example): Display local devices:
 
 `hcitool dev`

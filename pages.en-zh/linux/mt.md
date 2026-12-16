@@ -1,34 +1,38 @@
 # mt
 
-## English
+## English introduction
 
 > Control magnetic tape drive operation (commonly LTO tape).
 > More information: <https://manned.org/mt>.
 
-- Check the status of a tape drive:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check the status of a tape drive:
 
 `mt -f {{/dev/nstX}} status`
 
-- Rewind the tape to beginning:
+- EN (no matching Chinese example): Rewind the tape to beginning:
 
 `mt -f {{/dev/nstX}} rewind`
 
-- Move forward a given files, then position the tape on first block of next file:
+- EN (no matching Chinese example): Move forward a given files, then position the tape on first block of next file:
 
 `mt -f {{/dev/nstX}} fsf {{count}}`
 
-- Rewind the tape, then position the tape at beginning of the given file:
+- EN (no matching Chinese example): Rewind the tape, then position the tape at beginning of the given file:
 
 `mt -f {{/dev/nstX}} asf {{count}}`
 
-- Position the tape at the end of valid data:
+- EN (no matching Chinese example): Position the tape at the end of valid data:
 
 `mt -f {{/dev/nstX}} eod`
 
-- Rewind the tape and unload/eject it:
+- EN (no matching Chinese example): Rewind the tape and unload/eject it:
 
 `mt -f {{/dev/nstX}} eject`
 
-- Write EOF (End-of-file) mark at the current position:
+- EN (no matching Chinese example): Write EOF (End-of-file) mark at the current position:
 
 `mt -f {{/dev/nstX} eof`

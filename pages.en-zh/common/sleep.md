@@ -1,18 +1,22 @@
 # sleep
 
-## English
+## English introduction
 
 > Delay for a specified amount of time.
 > More information: <https://www.gnu.org/software/coreutils/sleep>.
 
-- Delay in seconds:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Delay in seconds:
 
 `sleep {{seconds}}`
 
-- Delay in minutes:
+- EN (no matching Chinese example): Delay in minutes:
 
 `sleep {{minutes}}m`
 
-- Delay in hours:
+- EN (no matching Chinese example): Delay in hours:
 
 `sleep {{hours}}h`

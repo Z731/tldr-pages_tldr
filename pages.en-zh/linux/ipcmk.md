@@ -1,22 +1,26 @@
 # ipcmk
 
-## English
+## English introduction
 
 > Create IPC (Inter-process Communication) resources.
 > More information: <https://manned.org/ipcmk>.
 
-- Create a shared memory segment:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a shared memory segment:
 
 `ipcmk --shmem {{segment_size_in_bytes}}`
 
-- Create a semaphore:
+- EN (no matching Chinese example): Create a semaphore:
 
 `ipcmk --semaphore {{element_size}}`
 
-- Create a message queue:
+- EN (no matching Chinese example): Create a message queue:
 
 `ipcmk --queue`
 
-- Create a shared memory segment with specific permissions (default is 0644):
+- EN (no matching Chinese example): Create a shared memory segment with specific permissions (default is 0644):
 
 `ipcmk --shmem {{segment_size_in_bytes}} {{octal_permissions}}`

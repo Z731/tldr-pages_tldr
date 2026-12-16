@@ -1,18 +1,22 @@
 # atq
 
-## English
+## English introduction
 
 > Show jobs scheduled by `at` or `batch` commands.
 > More information: <https://manned.org/atq>.
 
-- Show the current user's scheduled jobs:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the current user's scheduled jobs:
 
 `atq`
 
-- Show jobs from queue named 'a' (queues have single-character names):
+- EN (no matching Chinese example): Show jobs from queue named 'a' (queues have single-character names):
 
 `atq -q {{a}}`
 
-- Show jobs of all users (run as superuser):
+- EN (no matching Chinese example): Show jobs of all users (run as superuser):
 
 `sudo atq`

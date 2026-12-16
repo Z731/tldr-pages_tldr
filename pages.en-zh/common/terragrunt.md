@@ -1,30 +1,34 @@
 # terragrunt
 
-## English
+## English introduction
 
 > Keep your Terraform CLI arguments DRY.
 > More information: <https://terragrunt.gruntwork.io>.
 
-- Generate and show an execution plan:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate and show an execution plan:
 
 `terragrunt plan`
 
-- Build or change infrastructure:
+- EN (no matching Chinese example): Build or change infrastructure:
 
 `terragrunt apply`
 
-- Show current deployment (from state):
+- EN (no matching Chinese example): Show current deployment (from state):
 
 `terragrunt show`
 
-- Show module output values:
+- EN (no matching Chinese example): Show module output values:
 
 `terragrunt output`
 
-- Destroy Terraform-managed infrastructure:
+- EN (no matching Chinese example): Destroy Terraform-managed infrastructure:
 
 `terragrunt destroy`
 
-- Build or change infrastructure from a tree of Terragrunt modules (stack):
+- EN (no matching Chinese example): Build or change infrastructure from a tree of Terragrunt modules (stack):
 
 `terragrunt run-all apply`

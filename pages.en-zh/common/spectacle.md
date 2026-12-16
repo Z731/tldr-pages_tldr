@@ -1,18 +1,22 @@
 # spectacle
 
-## English
+## English introduction
 
 > KDE's screenshot utility.
 > More information: <https://manned.org/spectacle>.
 
-- Capture a screenshot of the entire desktop:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Capture a screenshot of the entire desktop:
 
 `spectacle`
 
-- Capture a screenshot of the active window:
+- EN (no matching Chinese example): Capture a screenshot of the active window:
 
 `spectacle --activewindow`
 
-- Capture a screenshot of a specific region:
+- EN (no matching Chinese example): Capture a screenshot of a specific region:
 
 `spectacle --region`

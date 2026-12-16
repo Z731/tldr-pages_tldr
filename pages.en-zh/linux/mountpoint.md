@@ -1,18 +1,22 @@
 # mountpoint
 
-## English
+## English introduction
 
 > Test if a directory is a filesystem mountpoint.
 > More information: <https://manned.org/mountpoint>.
 
-- Check if a directory is a mountpoint:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check if a directory is a mountpoint:
 
 `mountpoint {{path/to/directory}}`
 
-- Check if a directory is a mountpoint without showing any output:
+- EN (no matching Chinese example): Check if a directory is a mountpoint without showing any output:
 
 `mountpoint -q {{path/to/directory}}`
 
-- Show major/minor numbers of a mountpoint's filesystem:
+- EN (no matching Chinese example): Show major/minor numbers of a mountpoint's filesystem:
 
 `mountpoint --fs-devno {{path/to/directory}}`

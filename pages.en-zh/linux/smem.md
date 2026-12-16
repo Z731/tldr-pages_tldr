@@ -1,22 +1,26 @@
 # smem
 
-## English
+## English introduction
 
 > Print memory usage for programs.
 > More information: <https://manned.org/smem>.
 
-- Print memory usage for current processes:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print memory usage for current processes:
 
 `smem`
 
-- Print memory usage for current processes for a every user on a system:
+- EN (no matching Chinese example): Print memory usage for current processes for a every user on a system:
 
 `smem --users`
 
-- Print memory usage for current processes for a specified user:
+- EN (no matching Chinese example): Print memory usage for current processes for a specified user:
 
 `smem --userfilter {{username}}`
 
-- Print system memory information:
+- EN (no matching Chinese example): Print system memory information:
 
 `smem --system`

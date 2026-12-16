@@ -1,26 +1,30 @@
 # sl
 
-## English
+## English introduction
 
 > Steam locomotive running through your terminal.
 > More information: <https://github.com/mtoyoda/sl>.
 
-- Let a steam locomotive run through your terminal:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Let a steam locomotive run through your terminal:
 
 `sl`
 
-- The train burns, people scream:
+- EN (no matching Chinese example): The train burns, people scream:
 
 `sl -a`
 
-- Let the train fly:
+- EN (no matching Chinese example): Let the train fly:
 
 `sl -F`
 
-- Make the train little:
+- EN (no matching Chinese example): Make the train little:
 
 `sl -l`
 
-- Let the user exit (CTRL + C):
+- EN (no matching Chinese example): Let the user exit (CTRL + C):
 
 `sl -e`

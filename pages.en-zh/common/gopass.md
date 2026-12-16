@@ -1,38 +1,42 @@
 # gopass
 
-## English
+## English introduction
 
 > Standard Unix Password Manager for Teams. Written in Go.
 > More information: <https://www.gopass.pw>.
 
-- Initialize the configuration settings:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize the configuration settings:
 
 `gopass init`
 
-- Create a new entry:
+- EN (no matching Chinese example): Create a new entry:
 
 `gopass new`
 
-- Show all stores:
+- EN (no matching Chinese example): Show all stores:
 
 `gopass mounts`
 
-- Mount a shared Git store:
+- EN (no matching Chinese example): Mount a shared Git store:
 
 `gopass mounts add {{store_name}} {{git_repo_url}}`
 
-- Search interactively using a keyword:
+- EN (no matching Chinese example): Search interactively using a keyword:
 
 `gopass show {{keyword}}`
 
-- Search using a keyword:
+- EN (no matching Chinese example): Search using a keyword:
 
 `gopass find {{keyword}}`
 
-- Sync all mounted stores:
+- EN (no matching Chinese example): Sync all mounted stores:
 
 `gopass sync`
 
-- Show a particular password entry:
+- EN (no matching Chinese example): Show a particular password entry:
 
 `gopass {{store_name|path/to/directory|email@email.com}}`

@@ -1,19 +1,23 @@
 # xkcdpass
 
-## English
+## English introduction
 
 > A flexible and scriptable password generator which generates strong passphrases.
 > Inspired by XKCD 936.
 > More information: <https://github.com/redacted/XKCD-password-generator>.
 
-- Generate one passphrase with the default options:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate one passphrase with the default options:
 
 `xkcdpass`
 
-- Generate one passphrase whose first letters of each word match the provided argument:
+- EN (no matching Chinese example): Generate one passphrase whose first letters of each word match the provided argument:
 
 `xkcdpass -a {{acrostic}}`
 
-- Generate passwords interactively:
+- EN (no matching Chinese example): Generate passwords interactively:
 
 `xkcdpass -i`

@@ -1,18 +1,22 @@
 # antibody
 
-## English
+## English introduction
 
 > "The fastest" shell plugin manager.
 > More information: <https://getantibody.github.io>.
 
-- Bundle all plugins for static loading:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Bundle all plugins for static loading:
 
 `antibody bundle < {{~/.zsh_plugins.txt}} > {{~/.zsh_plugins.sh}}`
 
-- Update all bundles:
+- EN (no matching Chinese example): Update all bundles:
 
 `antibody update`
 
-- List all installed plugins:
+- EN (no matching Chinese example): List all installed plugins:
 
 `antibody list`

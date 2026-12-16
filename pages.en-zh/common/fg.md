@@ -1,14 +1,18 @@
 # fg
 
-## English
+## English introduction
 
 > Run jobs in foreground.
 > More information: <https://manned.org/fg>.
 
-- Bring most recently suspended or running background job to foreground:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Bring most recently suspended or running background job to foreground:
 
 `fg`
 
-- Bring a specific job to foreground:
+- EN (no matching Chinese example): Bring a specific job to foreground:
 
 `fg %{{job_id}}`

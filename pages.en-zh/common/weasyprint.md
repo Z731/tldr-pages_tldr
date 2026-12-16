@@ -1,26 +1,30 @@
 # weasyprint
 
-## English
+## English introduction
 
 > Render HTML to PDF or PNG.
 > More information: <https://weasyprint.org/>.
 
-- Render an HTML file to PDF:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Render an HTML file to PDF:
 
 `weasyprint {{path/to/input.html}} {{path/to/output}}.pdf`
 
-- Render an HTML file to PNG, including an additional user stylesheet:
+- EN (no matching Chinese example): Render an HTML file to PNG, including an additional user stylesheet:
 
 `weasyprint {{path/to/input.html}} {{path/to/output}}.png --stylesheet {{path/to/stylesheet.css}}`
 
-- Output additional debugging information when rendering:
+- EN (no matching Chinese example): Output additional debugging information when rendering:
 
 `weasyprint {{path/to/input.html}} {{path/to/output}}.pdf --verbose`
 
-- Specify a custom resolution when outputting to PNG:
+- EN (no matching Chinese example): Specify a custom resolution when outputting to PNG:
 
 `weasyprint {{path/to/input.html}} {{path/to/output}}.png --resolution {{300}}`
 
-- Specify a base URL for relative URLs in the input HTML file:
+- EN (no matching Chinese example): Specify a base URL for relative URLs in the input HTML file:
 
 `weasyprint {{path/to/input.html}} {{path/to/output}}.png --base-url {{url_or_filename}}`

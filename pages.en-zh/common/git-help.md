@@ -1,26 +1,30 @@
 # git help
 
-## English
+## English introduction
 
 > Display help information about Git.
 > More information: <https://git-scm.com/docs/git-help>.
 
-- Display help about a specific Git subcommand:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display help about a specific Git subcommand:
 
 `git help {{subcommand}}`
 
-- Display help about a specific Git subcommand in a web browser:
+- EN (no matching Chinese example): Display help about a specific Git subcommand in a web browser:
 
 `git help --web {{subcommand}}`
 
-- Display a list of all available Git subcommands:
+- EN (no matching Chinese example): Display a list of all available Git subcommands:
 
 `git help --all`
 
-- List the available guides:
+- EN (no matching Chinese example): List the available guides:
 
 `git help --guide`
 
-- List all possible configuration variables:
+- EN (no matching Chinese example): List all possible configuration variables:
 
 `git help --config`

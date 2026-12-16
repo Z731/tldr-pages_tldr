@@ -1,34 +1,38 @@
 # rfetch
 
-## English
+## English introduction
 
 > A configurable fetch program to output system information.
 > More information: <https://github.com/kamui-fin/rfetch>.
 
-- Display system information:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display system information:
 
 `rfetch`
 
-- Display system [a]rchitecture:
+- EN (no matching Chinese example): Display system [a]rchitecture:
 
 `rfetch -a`
 
-- Display system up[t]ime:
+- EN (no matching Chinese example): Display system up[t]ime:
 
 `rfetch -t`
 
-- Display system [k]ernel:
+- EN (no matching Chinese example): Display system [k]ernel:
 
 `rfetch -k`
 
-- Display system [c]PU:
+- EN (no matching Chinese example): Display system [c]PU:
 
 `rfetch -c`
 
-- Display Linux [D]istro:
+- EN (no matching Chinese example): Display Linux [D]istro:
 
 `rfetch -D`
 
-- View [d]esktop environment:
+- EN (no matching Chinese example): View [d]esktop environment:
 
 `rfetch -d`

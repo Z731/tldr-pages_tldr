@@ -1,38 +1,42 @@
 # gpg-tui
 
-## English
+## English introduction
 
 > Terminal user interface for GNU Public Guard.
 > More information: <https://github.com/orhun/gpg-tui>.
 
-- Start `gpg-tui`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start `gpg-tui`:
 
 `gpg-tui`
 
-- Start `gpg-tui` with color and ASCII armored output:
+- EN (no matching Chinese example): Start `gpg-tui` with color and ASCII armored output:
 
 `gpg-tui --style {{colored}} --armor`
 
-- Show help in `gpg-tui`:
+- EN (no matching Chinese example): Show help in `gpg-tui`:
 
 `?`
 
-- Quit `gpg-tui`:
+- EN (no matching Chinese example): Quit `gpg-tui`:
 
 `q`
 
-- Interactively generate a new key:
+- EN (no matching Chinese example): Interactively generate a new key:
 
 `g`
 
-- Export the selected key:
+- EN (no matching Chinese example): Export the selected key:
 
 `x`
 
-- Set the detail level for the selected key:
+- EN (no matching Chinese example): Set the detail level for the selected key:
 
 `1|2|3`
 
-- Refresh `gpg-tui`:
+- EN (no matching Chinese example): Refresh `gpg-tui`:
 
 `r`

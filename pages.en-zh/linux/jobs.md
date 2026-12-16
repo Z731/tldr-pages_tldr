@@ -1,30 +1,34 @@
 # jobs
 
-## English
+## English introduction
 
 > BASH builtin for viewing information about processes spawned by the current shell.
 > More information: <https://manned.org/jobs>.
 
-- View jobs spawned by the current shell:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View jobs spawned by the current shell:
 
 `jobs`
 
-- List jobs and their process IDs:
+- EN (no matching Chinese example): List jobs and their process IDs:
 
 `jobs -l`
 
-- Display information about jobs with changed status:
+- EN (no matching Chinese example): Display information about jobs with changed status:
 
 `jobs -n`
 
-- Display process ID of process group leader:
+- EN (no matching Chinese example): Display process ID of process group leader:
 
 `jobs -p`
 
-- Display running processes:
+- EN (no matching Chinese example): Display running processes:
 
 `jobs -r`
 
-- Display stopped processes:
+- EN (no matching Chinese example): Display stopped processes:
 
 `jobs -s`

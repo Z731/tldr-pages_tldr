@@ -1,22 +1,26 @@
 # django-admin
 
-## English
+## English introduction
 
 > Django’s utility for administrative tasks.
 > More information: <https://docs.djangoproject.com/en/4.1/ref/django-admin/>.
 
-- Create a new Django project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a new Django project:
 
 `django-admin startproject {{project_name}}`
 
-- Create a new app for the current project:
+- EN (no matching Chinese example): Create a new app for the current project:
 
 `django-admin startapp {{app_name}}`
 
-- Check the current version of Django:
+- EN (no matching Chinese example): Check the current version of Django:
 
 `django-admin --version`
 
-- Display more information for the given command:
+- EN (no matching Chinese example): Display more information for the given command:
 
 `django-admin help {{command}}`

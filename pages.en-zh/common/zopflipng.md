@@ -1,14 +1,18 @@
 # zopflipng
 
-## English
+## English introduction
 
 > PNG compression utility.
 > More information: <https://github.com/google/zopfli>.
 
-- Optimize a PNG:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Optimize a PNG:
 
 `zopflipng {{input.png}} {{output.png}}`
 
-- Optimize several PNGs and save with given prefix:
+- EN (no matching Chinese example): Optimize several PNGs and save with given prefix:
 
 `zopflipng --prefix={{prefix}} {{image1.png}} {{image2.png}} {{image3.png}}`

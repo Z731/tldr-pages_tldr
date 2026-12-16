@@ -1,22 +1,26 @@
 # tlmgr key
 
-## English
+## English introduction
 
 > Manage GPG keys used to verify TeX Live databases.
 > More information: <https://www.tug.org/texlive/tlmgr.html>.
 
-- List all keys for TeX Live:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all keys for TeX Live:
 
 `tlmgr key list`
 
-- Add a key from a specific file:
+- EN (no matching Chinese example): Add a key from a specific file:
 
 `sudo tlmgr key add {{path/to/key.gpg}}`
 
-- Add a key from `stdin`:
+- EN (no matching Chinese example): Add a key from `stdin`:
 
 `cat {{path/to/key.gpg}} | sudo tlmgr key add -`
 
-- Remove a specific key by its ID:
+- EN (no matching Chinese example): Remove a specific key by its ID:
 
 `sudo tlmgr key remove {{key_id}}`

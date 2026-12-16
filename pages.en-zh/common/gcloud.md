@@ -1,38 +1,42 @@
 # gcloud
 
-## English
+## English introduction
 
 > The official CLI tool for Google Cloud Platform.
 > More information: <https://cloud.google.com/sdk/gcloud>.
 
-- List all properties in one's active configuration:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all properties in one's active configuration:
 
 `gcloud config list`
 
-- Log in to Google account:
+- EN (no matching Chinese example): Log in to Google account:
 
 `gcloud auth login`
 
-- Set the active project:
+- EN (no matching Chinese example): Set the active project:
 
 `gcloud config set project {{project_name}}`
 
-- SSH into a virtual machine instance:
+- EN (no matching Chinese example): SSH into a virtual machine instance:
 
 `gcloud compute ssh {{user}}@{{instance}} `
 
-- Display all Google Compute Engine instances in a project. Instances from all zones are listed by default:
+- EN (no matching Chinese example): Display all Google Compute Engine instances in a project. Instances from all zones are listed by default:
 
 `gcloud compute instances list`
 
-- Update a kubeconfig file with the appropriate credentials to point kubectl to a specific cluster in Google Kubernetes Engine:
+- EN (no matching Chinese example): Update a kubeconfig file with the appropriate credentials to point kubectl to a specific cluster in Google Kubernetes Engine:
 
 `gcloud container clusters get-credentials {{cluster_name}}`
 
-- Update all gcloud CLI components:
+- EN (no matching Chinese example): Update all gcloud CLI components:
 
 `gcloud components update`
 
-- Show help for a given command:
+- EN (no matching Chinese example): Show help for a given command:
 
 `gcloud help {{command}}`

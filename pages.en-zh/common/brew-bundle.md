@@ -1,30 +1,34 @@
 # brew bundle
 
-## English
+## English introduction
 
 > Bundler for Homebrew, Homebrew Cask and the Mac App Store.
 > More information: <https://github.com/Homebrew/homebrew-bundle>.
 
-- Install packages from a Brewfile at the current path:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install packages from a Brewfile at the current path:
 
 `brew bundle`
 
-- Install packages from a specific Brewfile at a specific path:
+- EN (no matching Chinese example): Install packages from a specific Brewfile at a specific path:
 
 `brew bundle --file={{path/to/file}}`
 
-- Create a Brewfile from all installed packages:
+- EN (no matching Chinese example): Create a Brewfile from all installed packages:
 
 `brew bundle dump`
 
-- Uninstall all formulae not listed in the Brewfile:
+- EN (no matching Chinese example): Uninstall all formulae not listed in the Brewfile:
 
 `brew bundle cleanup --force`
 
-- Check if there is anything to install or upgrade in the Brewfile:
+- EN (no matching Chinese example): Check if there is anything to install or upgrade in the Brewfile:
 
 `brew bundle check`
 
-- Output a list of all entries in the Brewfile:
+- EN (no matching Chinese example): Output a list of all entries in the Brewfile:
 
 `brew bundle list --all`

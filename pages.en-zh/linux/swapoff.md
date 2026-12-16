@@ -1,22 +1,26 @@
 # swapoff
 
-## English
+## English introduction
 
 > Disables device or file for swapping.
 > More information: <https://manned.org/swapoff>.
 
-- Disable a given swap partition:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Disable a given swap partition:
 
 `swapoff {{/dev/sdb7}}`
 
-- Disable a given swap file:
+- EN (no matching Chinese example): Disable a given swap file:
 
 `swapoff {{path/to/file}}`
 
-- Disable all swap areas:
+- EN (no matching Chinese example): Disable all swap areas:
 
 `swapoff -a`
 
-- Disable swap by label of a device or file:
+- EN (no matching Chinese example): Disable swap by label of a device or file:
 
 `swapoff -L {{swap1}}`

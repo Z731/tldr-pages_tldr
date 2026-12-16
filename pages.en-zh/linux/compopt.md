@@ -1,14 +1,18 @@
 # compopt
 
-## English
+## English introduction
 
 > Print or change the completion options for a command.
 > More information: <https://manned.org/compopt>.
 
-- Print the options for the currently executing completion:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print the options for the currently executing completion:
 
 `compopt`
 
-- Print the completion options for given command:
+- EN (no matching Chinese example): Print the completion options for given command:
 
 `compopt {{command}}`

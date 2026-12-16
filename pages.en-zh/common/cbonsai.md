@@ -1,26 +1,30 @@
 # cbonsai
 
-## English
+## English introduction
 
 > Cbonsai is a beautifully random bonsai tree CLI generator.
 > More information: <https://gitlab.com/jallbrit/cbonsai>.
 
-- Generate a bonsai in live mode:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a bonsai in live mode:
 
 `cbonsai -l`
 
-- Generate a bonsai in infinite mode:
+- EN (no matching Chinese example): Generate a bonsai in infinite mode:
 
 `cbonsai -i`
 
-- Append a message to the bonsai:
+- EN (no matching Chinese example): Append a message to the bonsai:
 
 `cbonsai -m "{{message}}"`
 
-- Display extra information about the bonsai:
+- EN (no matching Chinese example): Display extra information about the bonsai:
 
 `cbonsai -v`
 
-- Display cbonsai help:
+- EN (no matching Chinese example): Display cbonsai help:
 
 `cbonsai -h`

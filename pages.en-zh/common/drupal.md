@@ -1,23 +1,27 @@
 # drupal
 
-## English
+## English introduction
 
 > Generate boilerplate code, interact with and debug Drupal projects.
 > Some subcommands such as `drupal check` have their own usage documentation.
 > More information: <https://drupalconsole.com/>.
 
-- Install a module:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install a module:
 
 `drupal module:install {{module_name}}`
 
-- Uninstall a module:
+- EN (no matching Chinese example): Uninstall a module:
 
 `drupal module:uninstall {{module_name}}`
 
-- Clear all caches:
+- EN (no matching Chinese example): Clear all caches:
 
 `drupal cache:rebuild`
 
-- View current Drupal installation status:
+- EN (no matching Chinese example): View current Drupal installation status:
 
 `drupal site:status`

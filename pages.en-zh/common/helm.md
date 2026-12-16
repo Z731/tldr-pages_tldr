@@ -1,39 +1,43 @@
 # helm
 
-## English
+## English introduction
 
 > Helm is a package manager for Kubernetes.
 > Some subcommands such as `helm install` have their own usage documentation.
 > More information: <https://helm.sh/>.
 
-- Create a helm chart:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create a helm chart:
 
 `helm create {{chart_name}}`
 
-- Add a new helm repository:
+- EN (no matching Chinese example): Add a new helm repository:
 
 `helm repo add {{repository_name}}`
 
-- List helm repositories:
+- EN (no matching Chinese example): List helm repositories:
 
 `helm repo list`
 
-- Update helm repositories:
+- EN (no matching Chinese example): Update helm repositories:
 
 `helm repo update`
 
-- Delete a helm repository:
+- EN (no matching Chinese example): Delete a helm repository:
 
 `helm repo remove {{repository_name}}`
 
-- Install a helm chart:
+- EN (no matching Chinese example): Install a helm chart:
 
 `helm install {{name}} {{repository_name}}/{{chart_name}}`
 
-- Download helm chart as a tar archive:
+- EN (no matching Chinese example): Download helm chart as a tar archive:
 
 `helm get {{chart_release_name}}`
 
-- Update helm dependencies:
+- EN (no matching Chinese example): Update helm dependencies:
 
 `helm dependency update`

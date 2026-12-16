@@ -1,18 +1,22 @@
 # git reflog
 
-## English
+## English introduction
 
 > Show a log of changes to local references like HEAD, branches or tags.
 > More information: <https://git-scm.com/docs/git-reflog>.
 
-- Show the reflog for HEAD:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show the reflog for HEAD:
 
 `git reflog`
 
-- Show the reflog for a given branch:
+- EN (no matching Chinese example): Show the reflog for a given branch:
 
 `git reflog {{branch_name}}`
 
-- Show only the 5 latest entries in the reflog:
+- EN (no matching Chinese example): Show only the 5 latest entries in the reflog:
 
 `git reflog -n {{5}}`

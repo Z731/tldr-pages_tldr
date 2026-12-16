@@ -1,38 +1,42 @@
 # homectl
 
-## English
+## English introduction
 
 > Create, remove, change or inspect home directories using the systemd-homed service.
 > More information: <https://manned.org/homectl>.
 
-- List user accounts and their associated home directories:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List user accounts and their associated home directories:
 
 `homectl list`
 
-- Create a user account and their associated home directory:
+- EN (no matching Chinese example): Create a user account and their associated home directory:
 
 `sudo homectl create {{username}}`
 
-- Remove a specific user and the associated home directory:
+- EN (no matching Chinese example): Remove a specific user and the associated home directory:
 
 `sudo homectl remove {{username}}`
 
-- Change the password for a specific user:
+- EN (no matching Chinese example): Change the password for a specific user:
 
 `sudo homectl passwd {{username}}`
 
-- Run a shell or a command with access to a specific home directory:
+- EN (no matching Chinese example): Run a shell or a command with access to a specific home directory:
 
 `sudo homectl with {{username}} -- {{command}} {{command_arguments}}`
 
-- Lock or unlock a specific home directory:
+- EN (no matching Chinese example): Lock or unlock a specific home directory:
 
 `sudo homectl {{lock|unlock}} {{username}}`
 
-- Change the disk space assigned to a specific home directory to 100 GiB:
+- EN (no matching Chinese example): Change the disk space assigned to a specific home directory to 100 GiB:
 
 `sudo homectl resize {{username}} {{100G}}`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `homectl --help`

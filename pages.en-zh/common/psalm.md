@@ -1,34 +1,38 @@
 # psalm
 
-## English
+## English introduction
 
 > A static analysis tool for finding errors in PHP applications.
 > More information: <https://psalm.dev>.
 
-- Generate a Psalm configuration:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a Psalm configuration:
 
 `psalm --init`
 
-- Analyze the current working directory:
+- EN (no matching Chinese example): Analyze the current working directory:
 
 `psalm`
 
-- Analyze a specific directory or file:
+- EN (no matching Chinese example): Analyze a specific directory or file:
 
 `psalm {{path/to/file_or_directory}}`
 
-- Analyze a project with a specific configuration file:
+- EN (no matching Chinese example): Analyze a project with a specific configuration file:
 
 `psalm --config {{path/to/psalm.xml}}`
 
-- Include informational findings in the output:
+- EN (no matching Chinese example): Include informational findings in the output:
 
 `psalm --show-info`
 
-- Analyze a project and display statistics:
+- EN (no matching Chinese example): Analyze a project and display statistics:
 
 `psalm --stats`
 
-- Analyze a project in parallel with 4 threads:
+- EN (no matching Chinese example): Analyze a project in parallel with 4 threads:
 
 `psalm --threads {{4}}`

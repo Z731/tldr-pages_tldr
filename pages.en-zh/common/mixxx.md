@@ -1,30 +1,34 @@
 # mixxx
 
-## English
+## English introduction
 
 > Free and open source cross-platform DJ software.
 > More information: <https://mixxx.org/manual/latest/chapters/appendix.html#command-line-options>.
 
-- Start the Mixxx GUI in fullscreen:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the Mixxx GUI in fullscreen:
 
 `mixxx --fullScreen`
 
-- Start in safe developer mode to debug a crash:
+- EN (no matching Chinese example): Start in safe developer mode to debug a crash:
 
 `mixxx --developer --safeMode`
 
-- Debug a malfunction:
+- EN (no matching Chinese example): Debug a malfunction:
 
 `mixxx --debugAssertBreak --developer --loglevel trace`
 
-- Start Mixxx using the specified settings file:
+- EN (no matching Chinese example): Start Mixxx using the specified settings file:
 
 `mixxx --resourcePath {{mixxx/res/controllers}} --settingsPath {{path/to/settings-file}}`
 
-- Debug a custom controller mapping:
+- EN (no matching Chinese example): Debug a custom controller mapping:
 
 `mixxx --controllerDebug --resourcePath {{path/to/mapping-directory}}`
 
-- Show command-line help:
+- EN (no matching Chinese example): Show command-line help:
 
 `mixxx --help`

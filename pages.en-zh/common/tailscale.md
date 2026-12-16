@@ -1,39 +1,43 @@
 # tailscale
 
-## English
+## English introduction
 
 > A private WireGuard network service.
 > Some subcommands such as `tailscale up` have their own usage documentation.
 > More information: <https://tailscale.com>.
 
-- Connect to Tailscale:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Connect to Tailscale:
 
 `sudo tailscale up`
 
-- Disconnect from Tailscale:
+- EN (no matching Chinese example): Disconnect from Tailscale:
 
 `sudo tailscale down`
 
-- Display the current Tailscale IP addresses:
+- EN (no matching Chinese example): Display the current Tailscale IP addresses:
 
 `tailscale ip`
 
-- Ping a peer node at the Tailscale layer and display which route it took for each response:
+- EN (no matching Chinese example): Ping a peer node at the Tailscale layer and display which route it took for each response:
 
 `tailscale ping {{ip|hostname}}`
 
-- Analyze the local network conditions and display the result:
+- EN (no matching Chinese example): Analyze the local network conditions and display the result:
 
 `tailscale netcheck`
 
-- Start a web server for controlling Tailscale:
+- EN (no matching Chinese example): Start a web server for controlling Tailscale:
 
 `tailscale web`
 
-- Display a shareable identifier to help diagnose issues:
+- EN (no matching Chinese example): Display a shareable identifier to help diagnose issues:
 
 `tailscale bugreport`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `tailscale {{subcommand}} --help`

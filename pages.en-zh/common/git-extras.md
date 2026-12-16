@@ -1,18 +1,22 @@
 # git extras
 
-## English
+## English introduction
 
 > Git extension pack.
 > More information: <https://github.com/tj/git-extras>.
 
-- Install or upgrade `git-extras` commands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install or upgrade `git-extras` commands:
 
 `git extras update`
 
-- Display help and subcommands:
+- EN (no matching Chinese example): Display help and subcommands:
 
 `git extras --help`
 
-- Print the version of installed `git-extras`:
+- EN (no matching Chinese example): Print the version of installed `git-extras`:
 
 `git extras --version`

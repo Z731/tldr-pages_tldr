@@ -1,14 +1,18 @@
 # btrfs version
 
-## English
+## English introduction
 
 > Display btrfs-progs version.
 > More information: <https://btrfs.readthedocs.io/en/latest/btrfs.html>.
 
-- Display btrfs-progs version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display btrfs-progs version:
 
 `btrfs version`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `btrfs version --help`

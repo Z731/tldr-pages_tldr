@@ -1,26 +1,30 @@
 # phpdox
 
-## English
+## English introduction
 
 > A PHP documentation generator.
 > More information: <https://phpdox.net>.
 
-- Display an annotated skeleton configuration XML file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display an annotated skeleton configuration XML file:
 
 `phpdox --skel`
 
-- Generate documentation for the current working directory:
+- EN (no matching Chinese example): Generate documentation for the current working directory:
 
 `phpdox`
 
-- Generate documentation using a specific configuration file:
+- EN (no matching Chinese example): Generate documentation using a specific configuration file:
 
 `phpdox --file {{path/to/phpdox.xml}}`
 
-- Only run the metadata collection process:
+- EN (no matching Chinese example): Only run the metadata collection process:
 
 `phpdox --collector`
 
-- Only run the documentation generator process:
+- EN (no matching Chinese example): Only run the documentation generator process:
 
 `phpdox --generator`

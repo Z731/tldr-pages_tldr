@@ -1,26 +1,30 @@
 # sshfs
 
-## English
+## English introduction
 
 > Filesystem client based on SSH.
 > More information: <https://github.com/libfuse/sshfs>.
 
-- Mount remote directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Mount remote directory:
 
 `sshfs {{username}}@{{remote_host}}:{{remote_directory}} {{mountpoint}}`
 
-- Unmount remote directory:
+- EN (no matching Chinese example): Unmount remote directory:
 
 `umount {{mountpoint}}`
 
-- Mount remote directory from server with specific port:
+- EN (no matching Chinese example): Mount remote directory from server with specific port:
 
 `sshfs {{username}}@{{remote_host}}:{{remote_directory}} -p {{2222}}`
 
-- Use compression:
+- EN (no matching Chinese example): Use compression:
 
 `sshfs {{username}}@{{remote_host}}:{{remote_directory}} -C`
 
-- Follow symbolic links:
+- EN (no matching Chinese example): Follow symbolic links:
 
 `sshfs -o follow_symlinks {{username}}@{{remote_host}}:{{remote_directory}} {{mountpoint}}`

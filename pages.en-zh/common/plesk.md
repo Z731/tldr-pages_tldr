@@ -1,30 +1,34 @@
 # plesk
 
-## English
+## English introduction
 
 > Plesk hosting control panel CLI interface.
 > More information: <https://docs.plesk.com>.
 
-- Generate an auto login link for the admin user and print it:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate an auto login link for the admin user and print it:
 
 `plesk login`
 
-- Show product version information:
+- EN (no matching Chinese example): Show product version information:
 
 `plesk version`
 
-- List all hosted domains:
+- EN (no matching Chinese example): List all hosted domains:
 
 `plesk bin domain --list`
 
-- Start watching for changes in the `panel.log` file:
+- EN (no matching Chinese example): Start watching for changes in the `panel.log` file:
 
 `plesk log {{panel.log}}`
 
-- Start the interactive MySQL console:
+- EN (no matching Chinese example): Start the interactive MySQL console:
 
 `plesk db`
 
-- Open the Plesk main configuration file in the default editor:
+- EN (no matching Chinese example): Open the Plesk main configuration file in the default editor:
 
 `plesk conf {{panel.ini}}`

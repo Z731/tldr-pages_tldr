@@ -1,26 +1,30 @@
 # ngrok
 
-## English
+## English introduction
 
 > Reverse proxy that creates a secure tunnel from a public endpoint to a locally running web service.
 > More information: <https://ngrok.com>.
 
-- Expose a local HTTP service on a given port:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Expose a local HTTP service on a given port:
 
 `ngrok http {{80}}`
 
-- Expose a local HTTP service on a specific host:
+- EN (no matching Chinese example): Expose a local HTTP service on a specific host:
 
 `ngrok http {{foo.dev}}:{{80}}`
 
-- Expose a local HTTPS server:
+- EN (no matching Chinese example): Expose a local HTTPS server:
 
 `ngrok http https://localhost`
 
-- Expose TCP traffic on a given port:
+- EN (no matching Chinese example): Expose TCP traffic on a given port:
 
 `ngrok tcp {{22}}`
 
-- Expose TLS traffic for a specific host and port:
+- EN (no matching Chinese example): Expose TLS traffic for a specific host and port:
 
 `ngrok tls -hostname={{foo.com}} {{443}}`

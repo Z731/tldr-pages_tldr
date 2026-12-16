@@ -1,26 +1,30 @@
 # debsecan
 
-## English
+## English introduction
 
 > Debian Security Analyzer, a tool to list vulnerabilities on a particular Debian installation.
 > More information: <https://gitlab.com/fweimer/debsecan>.
 
-- List vulnerable installed packages on the current host:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List vulnerable installed packages on the current host:
 
 `debsecan`
 
-- List vulnerable installed packages of a specific suite:
+- EN (no matching Chinese example): List vulnerable installed packages of a specific suite:
 
 `debsecan --suite {{release_code_name}}`
 
-- List only fixed vulnerabilities:
+- EN (no matching Chinese example): List only fixed vulnerabilities:
 
 `debsecan --suite {{release_code_name}} --only-fixed`
 
-- List only fixed vulnerabilities of unstable ("sid") and mail to root:
+- EN (no matching Chinese example): List only fixed vulnerabilities of unstable ("sid") and mail to root:
 
 `debsecan --suite {{sid}} --only-fixed --format {{report}} --mailto {{root}} --update-history`
 
-- Upgrade vulnerable installed packages:
+- EN (no matching Chinese example): Upgrade vulnerable installed packages:
 
 `sudo apt upgrade $(debsecan --only-fixed --format {{packages}})`

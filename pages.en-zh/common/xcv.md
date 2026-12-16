@@ -1,22 +1,26 @@
 # xcv
 
-## English
+## English introduction
 
 > Cut, copy, and paste in the command-line.
 > More information: <https://github.com/busterc/xcv>.
 
-- Cut a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Cut a file:
 
 `xcv x {{input_file}}`
 
-- Copy a file:
+- EN (no matching Chinese example): Copy a file:
 
 `xcv c {{input_file}}`
 
-- Paste a file:
+- EN (no matching Chinese example): Paste a file:
 
 `xcv v {{output_file}}`
 
-- List files available for pasting:
+- EN (no matching Chinese example): List files available for pasting:
 
 `xcv l`

@@ -1,26 +1,30 @@
 # genkernel
 
-## English
+## English introduction
 
 > Gentoo Linux utility to compile and install kernels.
 > More information: <https://wiki.gentoo.org/wiki/Genkernel>.
 
-- Automatically compile and install a generic kernel:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Automatically compile and install a generic kernel:
 
 `sudo genkernel all`
 
-- Build and install the bzImage|initramfs|kernel|ramdisk only:
+- EN (no matching Chinese example): Build and install the bzImage|initramfs|kernel|ramdisk only:
 
 `sudo genkernel {{bzImage|initramfs|kernel|ramdisk}}`
 
-- Apply changes to the kernel configuration before compiling and installing:
+- EN (no matching Chinese example): Apply changes to the kernel configuration before compiling and installing:
 
 `sudo genkernel --menuconfig all`
 
-- Generate a kernel with a custom name:
+- EN (no matching Chinese example): Generate a kernel with a custom name:
 
 `sudo genkernel --kernname={{custom_name}} all`
 
-- Use a kernel source outside the default directory `/usr/src/linux`:
+- EN (no matching Chinese example): Use a kernel source outside the default directory `/usr/src/linux`:
 
 `sudo genkernel --kerneldir={{path/to/directory}} all`

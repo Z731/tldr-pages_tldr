@@ -1,31 +1,35 @@
 # postfix
 
-## English
+## English introduction
 
 > Postfix mail transfer agent (MTA) control program.
 > See also `dovecot`, a mail delivery agent (MDA) that integrates with Postfix.
 > More information: <https://www.postfix.org>.
 
-- Check the configuration:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check the configuration:
 
 `sudo postfix check`
 
-- Check the status of the Postfix daemon:
+- EN (no matching Chinese example): Check the status of the Postfix daemon:
 
 `sudo postfix status`
 
-- Start Postfix:
+- EN (no matching Chinese example): Start Postfix:
 
 `sudo postfix start`
 
-- Gracefully stop Postfix:
+- EN (no matching Chinese example): Gracefully stop Postfix:
 
 `sudo postfix stop`
 
-- Flush the mail queue:
+- EN (no matching Chinese example): Flush the mail queue:
 
 `sudo postfix flush`
 
-- Reload the configuration files:
+- EN (no matching Chinese example): Reload the configuration files:
 
 `sudo postfix reload`

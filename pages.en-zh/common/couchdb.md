@@ -1,26 +1,30 @@
 # couchdb
 
-## English
+## English introduction
 
 > Command-line interface for Apache CouchDB database server.
 > More information: <https://couchdb.apache.org>.
 
-- Start CouchDB:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start CouchDB:
 
 `couchdb`
 
-- Start CouchDB interactive shell:
+- EN (no matching Chinese example): Start CouchDB interactive shell:
 
 `couchdb -i`
 
-- Start CouchDB as a background process:
+- EN (no matching Chinese example): Start CouchDB as a background process:
 
 `couchdb -b`
 
-- Kill the background process (Note: It will respawn if needed):
+- EN (no matching Chinese example): Kill the background process (Note: It will respawn if needed):
 
 `couchdb -k`
 
-- Shutdown the background process:
+- EN (no matching Chinese example): Shutdown the background process:
 
 `couchdb -d`

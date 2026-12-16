@@ -1,18 +1,22 @@
 # dvc checkout
 
-## English
+## English introduction
 
 > Checkout data files and directories from cache.
 > More information: <https://dvc.org/doc/command-reference/checkout>.
 
-- Checkout the latest version of all target files and directories:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Checkout the latest version of all target files and directories:
 
 `dvc checkout`
 
-- Checkout the latest version of a specified target:
+- EN (no matching Chinese example): Checkout the latest version of a specified target:
 
 `dvc checkout {{target}}`
 
-- Checkout a specific version of a target from a different Git commit/tag/branch:
+- EN (no matching Chinese example): Checkout a specific version of a target from a different Git commit/tag/branch:
 
 `git checkout {{commit_hash|tag|branch}} {{target}} && dvc checkout {{target}}`

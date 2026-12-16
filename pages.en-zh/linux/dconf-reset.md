@@ -1,15 +1,19 @@
 # dconf reset
 
-## English
+## English introduction
 
 > Reset key values in dconf databases.
 > See also: `dconf`.
 > More information: <https://manned.org/dconf>.
 
-- Reset a specific key value:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Reset a specific key value:
 
 `dconf read {{/path/to/key}}`
 
-- Reset a specific directory:
+- EN (no matching Chinese example): Reset a specific directory:
 
 `dconf read -d {{/path/to/directory/}}`

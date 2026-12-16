@@ -1,26 +1,30 @@
 # pest
 
-## English
+## English introduction
 
 > A PHP testing framework with a focus on simplicity.
 > More information: <https://pestphp.com>.
 
-- Initialize a standard Pest configuration in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Initialize a standard Pest configuration in the current directory:
 
 `pest --init`
 
-- Run tests in the current directory:
+- EN (no matching Chinese example): Run tests in the current directory:
 
 `pest`
 
-- Run tests annotated with the given group:
+- EN (no matching Chinese example): Run tests annotated with the given group:
 
 `pest --group {{name}}`
 
-- Run tests and print the coverage report to `stdout`:
+- EN (no matching Chinese example): Run tests and print the coverage report to `stdout`:
 
 `pest --coverage`
 
-- Run tests with coverage and fail if the coverage is less than the minimum percentage:
+- EN (no matching Chinese example): Run tests with coverage and fail if the coverage is less than the minimum percentage:
 
 `pest --coverage --min={{80}}`

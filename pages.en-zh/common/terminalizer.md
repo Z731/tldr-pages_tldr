@@ -1,26 +1,30 @@
 # terminalizer
 
-## English
+## English introduction
 
 > Utility program which records the terminal and generate animated GIFs or share a video.
 > More information: <https://terminalizer.com>.
 
-- Create the global config directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create the global config directory:
 
 `terminalizer init`
 
-- Record the terminal and create a recording file:
+- EN (no matching Chinese example): Record the terminal and create a recording file:
 
 `terminalizer record {{path/to/file}}`
 
-- Play a recorded file on the terminal:
+- EN (no matching Chinese example): Play a recorded file on the terminal:
 
 `terminalizer play {{path/to/file}}`
 
-- Render a recording file as an animated GIF image:
+- EN (no matching Chinese example): Render a recording file as an animated GIF image:
 
 `terminalizer render {{path/to/file}}`
 
-- Upload a video to terminalizer.com:
+- EN (no matching Chinese example): Upload a video to terminalizer.com:
 
 `terminalizer share {{path/to/file}}`

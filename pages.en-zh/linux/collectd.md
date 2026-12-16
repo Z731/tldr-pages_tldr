@@ -1,34 +1,38 @@
 # collectd
 
-## English
+## English introduction
 
 > System statistics collection daemon.
 > More information: <https://collectd.org/>.
 
-- Show usage help, including the program version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Show usage help, including the program version:
 
 `collectd -h`
 
-- Test the configuration file and then exit:
+- EN (no matching Chinese example): Test the configuration file and then exit:
 
 `collectd -t`
 
-- Test plugin data collection functionality and then exit:
+- EN (no matching Chinese example): Test plugin data collection functionality and then exit:
 
 `collectd -T`
 
-- Start collectd:
+- EN (no matching Chinese example): Start collectd:
 
 `collectd`
 
-- Specify a custom configuration file location:
+- EN (no matching Chinese example): Specify a custom configuration file location:
 
 `collectd -C {{path/to/file}}`
 
-- Specify a custom PID file location:
+- EN (no matching Chinese example): Specify a custom PID file location:
 
 `collectd -P {{path/to/file}}`
 
-- Don't fork into the background:
+- EN (no matching Chinese example): Don't fork into the background:
 
 `collectd -f`

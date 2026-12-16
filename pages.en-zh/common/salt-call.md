@@ -1,22 +1,26 @@
 # salt-call
 
-## English
+## English introduction
 
 > Invoke salt locally on a salt minion.
 > More information: <https://docs.saltstack.com/ref/cli/salt-call.html>.
 
-- Perform a highstate on this minion:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Perform a highstate on this minion:
 
 `salt-call state.highstate`
 
-- Perform a highstate dry-run, compute all changes but don't actually perform them:
+- EN (no matching Chinese example): Perform a highstate dry-run, compute all changes but don't actually perform them:
 
 `salt-call state.highstate test=true`
 
-- Perform a highstate with verbose debugging output:
+- EN (no matching Chinese example): Perform a highstate with verbose debugging output:
 
 `salt-call -l debug state.highstate`
 
-- List this minion's grains:
+- EN (no matching Chinese example): List this minion's grains:
 
 `salt-call grains.items`

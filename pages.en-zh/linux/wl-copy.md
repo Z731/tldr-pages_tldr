@@ -1,23 +1,27 @@
 # wl-copy
 
-## English
+## English introduction
 
 > Wayland clipboard manipulation tool.
 > See also: `wl-paste`.
 > More information: <https://github.com/bugaevc/wl-clipboard>.
 
-- Copy the text to the clipboard:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Copy the text to the clipboard:
 
 `wl-copy "{{text}}"`
 
-- Pipe the command (`ls`) output to the clipboard:
+- EN (no matching Chinese example): Pipe the command (`ls`) output to the clipboard:
 
 `{{ls}} | wl-copy`
 
-- Copy for only one paste and then clear it:
+- EN (no matching Chinese example): Copy for only one paste and then clear it:
 
 `wl-copy --paste-once "{{text}}"`
 
-- Clear the clipboard:
+- EN (no matching Chinese example): Clear the clipboard:
 
 `wl-copy --clear`

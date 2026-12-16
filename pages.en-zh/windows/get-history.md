@@ -1,19 +1,23 @@
 # Get-History
 
-## English
+## English introduction
 
 > Display PowerShell command history.
 > This command can only be used through PowerShell.
 > More information: <https://learn.microsoft.com/powershell/module/microsoft.powershell.core/get-history>.
 
-- Display the commands history list with ID:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the commands history list with ID:
 
 `Get-History`
 
-- Get PowerShell history item by ID:
+- EN (no matching Chinese example): Get PowerShell history item by ID:
 
 `Get-History -Id {{id}}`
 
-- Display the last N commands:
+- EN (no matching Chinese example): Display the last N commands:
 
 `Get-History -Count {{count}}`

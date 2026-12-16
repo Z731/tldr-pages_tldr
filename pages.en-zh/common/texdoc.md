@@ -1,18 +1,22 @@
 # texdoc
 
-## English
+## English introduction
 
 > Search for appropriate documentation for (La)TeX commands or packages.
 > More information: <https://texdoc.org/index.html>.
 
-- Open the first search result in the default PDF viewer:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Open the first search result in the default PDF viewer:
 
 `texdoc {{search}}`
 
-- List the best search results:
+- EN (no matching Chinese example): List the best search results:
 
 `texdoc --list {{search}}`
 
-- Open full documentation of texdoc:
+- EN (no matching Chinese example): Open full documentation of texdoc:
 
 `texdoc {{texdoc}}`

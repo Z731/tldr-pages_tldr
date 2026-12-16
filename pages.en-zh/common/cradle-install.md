@@ -1,26 +1,30 @@
 # cradle install
 
-## English
+## English introduction
 
 > Installs the Cradle PHP framework components.
 > More information: <https://cradlephp.github.io/docs/3.B.-Reference-Command-Line-Tools.html#install>.
 
-- Install Cradle's components (User will be prompted for further details):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install Cradle's components (User will be prompted for further details):
 
 `cradle install`
 
-- Forcefully overwrite files:
+- EN (no matching Chinese example): Forcefully overwrite files:
 
 `cradle install --force`
 
-- Skip running SQL migrations:
+- EN (no matching Chinese example): Skip running SQL migrations:
 
 `cradle install --skip-sql`
 
-- Skip running package updates:
+- EN (no matching Chinese example): Skip running package updates:
 
 `cradle install --skip-versioning`
 
-- Use specific database details:
+- EN (no matching Chinese example): Use specific database details:
 
 `cradle install -h {{hostname}} -u {{username}} -p {{password}}`

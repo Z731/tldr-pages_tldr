@@ -1,34 +1,38 @@
 # todo
 
-## English
+## English introduction
 
 > A simple, standards-based, cli todo manager.
 > More information: <https://todoman.readthedocs.io>.
 
-- List startable tasks:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List startable tasks:
 
 `todo list --startable`
 
-- Add a new task to the work list:
+- EN (no matching Chinese example): Add a new task to the work list:
 
 `todo new {{thing_to_do}} --list {{work}}`
 
-- Add a location to a task with a given ID:
+- EN (no matching Chinese example): Add a location to a task with a given ID:
 
 `todo edit --location {{location_name}} {{task_id}}`
 
-- Show details about a task:
+- EN (no matching Chinese example): Show details about a task:
 
 `todo show {{task_id}}`
 
-- Mark tasks with the specified IDs as completed:
+- EN (no matching Chinese example): Mark tasks with the specified IDs as completed:
 
 `todo done {{task_id1 task_id2 ...}}`
 
-- Delete a task:
+- EN (no matching Chinese example): Delete a task:
 
 `todo delete {{task_id}}`
 
-- Delete done tasks and reset the IDs of the remaining tasks:
+- EN (no matching Chinese example): Delete done tasks and reset the IDs of the remaining tasks:
 
 `todo flush`

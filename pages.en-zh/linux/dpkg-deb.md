@@ -1,26 +1,30 @@
 # dpkg-deb
 
-## English
+## English introduction
 
 > Pack, unpack and provide information about Debian archives.
 > More information: <https://manpages.debian.org/latest/dpkg/dpkg-deb.html>.
 
-- Display information about a package:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display information about a package:
 
 `dpkg-deb --info {{path/to/file.deb}}`
 
-- Display the package's name and version on one line:
+- EN (no matching Chinese example): Display the package's name and version on one line:
 
 `dpkg-deb --show {{path/to/file.deb}}`
 
-- List the package's contents:
+- EN (no matching Chinese example): List the package's contents:
 
 `dpkg-deb --contents {{path/to/file.deb}}`
 
-- Extract package's contents into a directory:
+- EN (no matching Chinese example): Extract package's contents into a directory:
 
 `dpkg-deb --extract {{path/to/file.deb}} {{path/to/directory}}`
 
-- Create a package from a specified directory:
+- EN (no matching Chinese example): Create a package from a specified directory:
 
 `dpkg-deb --build {{path/to/directory}}`

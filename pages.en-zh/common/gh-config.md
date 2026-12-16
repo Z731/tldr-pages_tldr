@@ -1,34 +1,38 @@
 # gh config
 
-## English
+## English introduction
 
 > Change configuration for GitHub cli.
 > More information: <https://cli.github.com/manual/gh_config>.
 
-- Display what Git protocol is being used:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display what Git protocol is being used:
 
 `gh config get git_protocol`
 
-- Set protocol to SSH:
+- EN (no matching Chinese example): Set protocol to SSH:
 
 `gh config set git_protocol {{ssh}}`
 
-- Use `delta` in side-by-side mode as the default pager for all `gh` commands:
+- EN (no matching Chinese example): Use `delta` in side-by-side mode as the default pager for all `gh` commands:
 
 `gh config set pager '{{delta --side-by-side}}'`
 
-- Set text editor to Vim:
+- EN (no matching Chinese example): Set text editor to Vim:
 
 `gh config set editor {{vim}}`
 
-- Reset to default text editor:
+- EN (no matching Chinese example): Reset to default text editor:
 
 `gh config set editor {{""}}`
 
-- Disable interactive prompts:
+- EN (no matching Chinese example): Disable interactive prompts:
 
 `gh config set prompt {{disabled}}`
 
-- Set a specific configuration value:
+- EN (no matching Chinese example): Set a specific configuration value:
 
 `gh config set {{key}} {{value}}`

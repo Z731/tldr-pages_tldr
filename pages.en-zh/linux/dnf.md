@@ -1,39 +1,43 @@
 # dnf
 
-## English
+## English introduction
 
 > Package management utility for RHEL, Fedora, and CentOS (replaces yum).
 > For equivalent commands in other package managers, see <https://wiki.archlinux.org/title/Pacman/Rosetta>.
 > More information: <https://dnf.readthedocs.io>.
 
-- Upgrade installed packages to the newest available versions:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Upgrade installed packages to the newest available versions:
 
 `sudo dnf upgrade`
 
-- Search packages via keywords:
+- EN (no matching Chinese example): Search packages via keywords:
 
 `dnf search {{keywords}}`
 
-- Display details about a package:
+- EN (no matching Chinese example): Display details about a package:
 
 `dnf info {{package}}`
 
-- Install a new package (use `-y` to confirm all prompts automatically):
+- EN (no matching Chinese example): Install a new package (use `-y` to confirm all prompts automatically):
 
 `sudo dnf install {{package}}`
 
-- Remove a package:
+- EN (no matching Chinese example): Remove a package:
 
 `sudo dnf remove {{package}}`
 
-- List installed packages:
+- EN (no matching Chinese example): List installed packages:
 
 `dnf list --installed`
 
-- Find which packages provide a given file:
+- EN (no matching Chinese example): Find which packages provide a given file:
 
 `dnf provides {{file}}`
 
-- View all past operations:
+- EN (no matching Chinese example): View all past operations:
 
 `dnf history`

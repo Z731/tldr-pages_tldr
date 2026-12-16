@@ -1,38 +1,42 @@
 # uname
 
-## English
+## English introduction
 
 > Uname prints information about the machine and operating system it is run on.
 > More information: <https://www.gnu.org/software/coreutils/manual/html_node/uname-invocation.html>.
 
-- Print all information:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print all information:
 
 `uname --all`
 
-- Print the current kernel name:
+- EN (no matching Chinese example): Print the current kernel name:
 
 `uname --kernel-name`
 
-- Print the current network node host name:
+- EN (no matching Chinese example): Print the current network node host name:
 
 `uname --nodename`
 
-- Print the current kernel release:
+- EN (no matching Chinese example): Print the current kernel release:
 
 `uname --kernel-release`
 
-- Print the current kernel version:
+- EN (no matching Chinese example): Print the current kernel version:
 
 `uname --kernel-version`
 
-- Print the current machine hardware name:
+- EN (no matching Chinese example): Print the current machine hardware name:
 
 `uname --machine`
 
-- Print the current processor type:
+- EN (no matching Chinese example): Print the current processor type:
 
 `uname --processor`
 
-- Print the current operating system name:
+- EN (no matching Chinese example): Print the current operating system name:
 
 `uname --operating-system`

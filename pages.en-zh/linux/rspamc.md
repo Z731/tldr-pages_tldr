@@ -1,22 +1,26 @@
 # rspamc
 
-## English
+## English introduction
 
 > Command-line client for rspamd servers.
 > More information: <https://manned.org/rspamc>.
 
-- Train the bayesian filter to recognise an email as spam:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Train the bayesian filter to recognise an email as spam:
 
 `rspamc learn_spam {{path/to/email_file}}`
 
-- Train the bayesian filter to recognise an email as ham:
+- EN (no matching Chinese example): Train the bayesian filter to recognise an email as ham:
 
 `rspamc learn_ham {{path/to/email_file}}`
 
-- Generate a manual report on an email:
+- EN (no matching Chinese example): Generate a manual report on an email:
 
 `rspamc symbols {{path/to/email_file}}`
 
-- Show server statistics:
+- EN (no matching Chinese example): Show server statistics:
 
 `rspamc stat`

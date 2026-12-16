@@ -1,26 +1,30 @@
 # realpath
 
-## English
+## English introduction
 
 > Display the resolved absolute path for a file or directory.
 > More information: <https://www.gnu.org/software/coreutils/realpath>.
 
-- Display the absolute path for a file or directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the absolute path for a file or directory:
 
 `realpath {{path/to/file_or_directory}}`
 
-- Require all path components to exist:
+- EN (no matching Chinese example): Require all path components to exist:
 
 `realpath --canonicalize-existing {{path/to/file_or_directory}}`
 
-- Resolve ".." components before symlinks:
+- EN (no matching Chinese example): Resolve ".." components before symlinks:
 
 `realpath --logical {{path/to/file_or_directory}}`
 
-- Disable symlink expansion:
+- EN (no matching Chinese example): Disable symlink expansion:
 
 `realpath --no-symlinks {{path/to/file_or_directory}}`
 
-- Suppress error messages:
+- EN (no matching Chinese example): Suppress error messages:
 
 `realpath --quiet {{path/to/file_or_directory}}`

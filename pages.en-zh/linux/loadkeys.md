@@ -1,38 +1,42 @@
 # loadkeys
 
-## English
+## English introduction
 
 > Load the kernel keymap for the console.
 > More information: <https://manned.org/loadkeys>.
 
-- Load a default keymap:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Load a default keymap:
 
 `loadkeys --default`
 
-- Load default keymap when an unusual keymap is loaded and `-` sign cannot be found:
+- EN (no matching Chinese example): Load default keymap when an unusual keymap is loaded and `-` sign cannot be found:
 
 `loadkeys defmap`
 
-- Create a kernel source table:
+- EN (no matching Chinese example): Create a kernel source table:
 
 `loadkeys --mktable`
 
-- Create a binary keymap:
+- EN (no matching Chinese example): Create a binary keymap:
 
 `loadkeys --bkeymap`
 
-- Search and parse keymap without action:
+- EN (no matching Chinese example): Search and parse keymap without action:
 
 `loadkeys --parse`
 
-- Load the keymap suppressing all output:
+- EN (no matching Chinese example): Load the keymap suppressing all output:
 
 `loadkeys --quiet`
 
-- Load a keymap from the specified file for the console:
+- EN (no matching Chinese example): Load a keymap from the specified file for the console:
 
 `loadkeys --console {{/dev/ttyN}} {{/path/to/file}}`
 
-- Use standard names for keymaps of different locales:
+- EN (no matching Chinese example): Use standard names for keymaps of different locales:
 
 `loadkeys --console {{/dev/ttyN}} {{uk}}`

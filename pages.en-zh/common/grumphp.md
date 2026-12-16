@@ -1,18 +1,22 @@
 # grumphp
 
-## English
+## English introduction
 
 > A PHP Composer plugin that enables source code quality checks.
 > More information: <https://github.com/phpro/grumphp>.
 
-- Register the Git hooks:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Register the Git hooks:
 
 `grumphp git:init`
 
-- Trigger the pre-commit hook manually:
+- EN (no matching Chinese example): Trigger the pre-commit hook manually:
 
 `grumphp git:pre-commit`
 
-- Check every versioned file:
+- EN (no matching Chinese example): Check every versioned file:
 
 `grumphp run`

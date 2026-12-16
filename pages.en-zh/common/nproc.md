@@ -1,18 +1,22 @@
 # nproc
 
-## English
+## English introduction
 
 > Print the number of processing units (normally CPUs) available.
 > More information: <https://www.gnu.org/software/coreutils/nproc>.
 
-- Display the number of available processing units:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the number of available processing units:
 
 `nproc`
 
-- Display the number of installed processing units, including any inactive ones:
+- EN (no matching Chinese example): Display the number of installed processing units, including any inactive ones:
 
 `nproc --all`
 
-- If possible, subtract a given number of units from the returned value:
+- EN (no matching Chinese example): If possible, subtract a given number of units from the returned value:
 
 `nproc --ignore {{count}}`

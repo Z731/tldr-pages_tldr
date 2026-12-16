@@ -1,22 +1,26 @@
 # setfacl
 
-## English
+## English introduction
 
 > Set file access control lists (ACL).
 > More information: <https://manned.org/setfacl>.
 
-- Modify ACL of a file for user with read and write access:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Modify ACL of a file for user with read and write access:
 
 `setfacl -m u:{{username}}:rw {{file}}`
 
-- Modify default ACL of a file for all users:
+- EN (no matching Chinese example): Modify default ACL of a file for all users:
 
 `setfacl -d -m u::rw {{file}}`
 
-- Remove ACL of a file for a user:
+- EN (no matching Chinese example): Remove ACL of a file for a user:
 
 `setfacl -x u:{{username}} {{file}}`
 
-- Remove all ACL entries of a file:
+- EN (no matching Chinese example): Remove all ACL entries of a file:
 
 `setfacl -b {{file}}`

@@ -1,26 +1,30 @@
 # httpflow
 
-## English
+## English introduction
 
 > A command-line utility to capture and dump HTTP streams.
 > More information: <https://github.com/six-ddc/httpflow>.
 
-- Capture traffic on all interfaces:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Capture traffic on all interfaces:
 
 `httpflow -i {{any}}`
 
-- Use a bpf-style capture to filter the results:
+- EN (no matching Chinese example): Use a bpf-style capture to filter the results:
 
 `httpflow {{host httpbin.org or host baidu.com}}`
 
-- Use a regular expression to filter requests by URLs:
+- EN (no matching Chinese example): Use a regular expression to filter requests by URLs:
 
 `httpflow -u '{{regular_expression}}'`
 
-- Read packets from pcap format binary file:
+- EN (no matching Chinese example): Read packets from pcap format binary file:
 
 `httpflow -r {{out.cap}}`
 
-- Write the output to a directory:
+- EN (no matching Chinese example): Write the output to a directory:
 
 `httpflow -w {{path/to/directory}}`

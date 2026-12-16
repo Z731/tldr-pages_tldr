@@ -1,30 +1,34 @@
 # vcgencmd
 
-## English
+## English introduction
 
 > Print system information for a Raspberry Pi.
 > More information: <https://www.raspberrypi.org/documentation/computers/os.html#vcgencmd>.
 
-- List all available commands:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all available commands:
 
 `vcgencmd commands`
 
-- Print the current CPU temperature:
+- EN (no matching Chinese example): Print the current CPU temperature:
 
 `vcgencmd measure_temp`
 
-- Print the current voltage:
+- EN (no matching Chinese example): Print the current voltage:
 
 `vcgencmd measure_volts`
 
-- Print the throttled state of the system as a bit pattern:
+- EN (no matching Chinese example): Print the throttled state of the system as a bit pattern:
 
 `vcgencmd get_throttled`
 
-- Print the bootloader config (only available on Raspberry Pi 4 models):
+- EN (no matching Chinese example): Print the bootloader config (only available on Raspberry Pi 4 models):
 
 `vcgencmd bootloader_config`
 
-- Display Help:
+- EN (no matching Chinese example): Display Help:
 
 `vcgencmd --help`

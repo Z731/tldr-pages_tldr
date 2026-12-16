@@ -1,38 +1,42 @@
 # takeout
 
-## English
+## English introduction
 
 > A Docker-based development-only dependency manager.
 > More information: <https://github.com/tighten/takeout>.
 
-- Display a list of available services:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display a list of available services:
 
 `takeout enable`
 
-- Enable a specific service:
+- EN (no matching Chinese example): Enable a specific service:
 
 `takeout enable {{name}}`
 
-- Enable a specific service with the default parameters:
+- EN (no matching Chinese example): Enable a specific service with the default parameters:
 
 `takeout enable --default {{name}}`
 
-- Display a list of enabled services:
+- EN (no matching Chinese example): Display a list of enabled services:
 
 `takeout disable`
 
-- Disable a specific service:
+- EN (no matching Chinese example): Disable a specific service:
 
 `takeout disable {{name}}`
 
-- Disable all services:
+- EN (no matching Chinese example): Disable all services:
 
 `takeout disable --all`
 
-- Start a specific container:
+- EN (no matching Chinese example): Start a specific container:
 
 `takeout start {{container_id}}`
 
-- Stop a specific container:
+- EN (no matching Chinese example): Stop a specific container:
 
 `takeout stop {{container_id}}`

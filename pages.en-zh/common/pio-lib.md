@@ -1,38 +1,42 @@
 # pio lib
 
-## English
+## English introduction
 
 > Manage PlatformIO libraries.
 > More information: <https://docs.platformio.org/en/latest/core/userguide/lib/>.
 
-- List installed libraries:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List installed libraries:
 
 `pio lib list`
 
-- List built-in libraries based on installed development platforms and their frameworks:
+- EN (no matching Chinese example): List built-in libraries based on installed development platforms and their frameworks:
 
 `pio lib builtin`
 
-- Search for existing libraries:
+- EN (no matching Chinese example): Search for existing libraries:
 
 `pio lib search {{keyword}}`
 
-- Show details about a library:
+- EN (no matching Chinese example): Show details about a library:
 
 `pio lib show {{library}}`
 
-- Install a library:
+- EN (no matching Chinese example): Install a library:
 
 `pio lib install {{library}}`
 
-- Update installed libraries:
+- EN (no matching Chinese example): Update installed libraries:
 
 `pio lib update`
 
-- Uninstall a library:
+- EN (no matching Chinese example): Uninstall a library:
 
 `pio lib uninstall {{library}}`
 
-- Show PlatformIO library registry statistics:
+- EN (no matching Chinese example): Show PlatformIO library registry statistics:
 
 `pio lib stats`

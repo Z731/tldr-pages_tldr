@@ -1,19 +1,23 @@
 # git verify-tag
 
-## English
+## English introduction
 
 > Check for GPG verification of tags.
 > If a tag wasn't signed, an error will occur.
 > More information: <https://git-scm.com/docs/git-verify-tag>.
 
-- Check tags for a GPG signature:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check tags for a GPG signature:
 
 `git verify-tag {{tag1 optional_tag2 ...}}`
 
-- Check tags for a GPG signature and show details for each tag:
+- EN (no matching Chinese example): Check tags for a GPG signature and show details for each tag:
 
 `git verify-tag {{tag1 optional_tag2 ...}} --verbose`
 
-- Check tags for a GPG signature and print the raw details:
+- EN (no matching Chinese example): Check tags for a GPG signature and print the raw details:
 
 `git verify-tag {{tag1 optional_tag2 ...}} --raw`

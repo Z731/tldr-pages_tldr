@@ -1,35 +1,39 @@
 # pvs
 
-## English
+## English introduction
 
 > Display information about physical volumes.
 > See also: `lvm`.
 > More information: <https://man7.org/linux/man-pages/man8/pvs.8.html>.
 
-- Display information about physical volumes:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display information about physical volumes:
 
 `pvs`
 
-- Display non-physical volumes:
+- EN (no matching Chinese example): Display non-physical volumes:
 
 `pvs -a`
 
-- Change default display to show more details:
+- EN (no matching Chinese example): Change default display to show more details:
 
 `pvs -v`
 
-- Display only specific fields:
+- EN (no matching Chinese example): Display only specific fields:
 
 `pvs -o {{field_name_1}},{{field_name_2}}`
 
-- Append field to default display:
+- EN (no matching Chinese example): Append field to default display:
 
 `pvs -o +{{field_name}}`
 
-- Suppress heading line:
+- EN (no matching Chinese example): Suppress heading line:
 
 `pvs --noheadings`
 
-- Use separator to separate fields:
+- EN (no matching Chinese example): Use separator to separate fields:
 
 `pvs --separator {{special_character}}`

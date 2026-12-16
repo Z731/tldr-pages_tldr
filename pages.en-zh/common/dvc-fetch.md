@@ -1,26 +1,30 @@
 # dvc fetch
 
-## English
+## English introduction
 
 > Download DVC tracked files and directories from a remote repository.
 > More information: <https://dvc.org/doc/command-reference/fetch>.
 
-- Fetch the latest changes from the default remote upstream repository (if set):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Fetch the latest changes from the default remote upstream repository (if set):
 
 `dvc fetch`
 
-- Fetch changes from a specific remote upstream repository:
+- EN (no matching Chinese example): Fetch changes from a specific remote upstream repository:
 
 `dvc fetch --remote {{remote_name}}`
 
-- Fetch the latest changes for a specific target/s:
+- EN (no matching Chinese example): Fetch the latest changes for a specific target/s:
 
 `dvc fetch {{target/s}}`
 
-- Fetch changes for all branch and tags:
+- EN (no matching Chinese example): Fetch changes for all branch and tags:
 
 `dvc fetch --all-branches --all-tags`
 
-- Fetch changes for all commits:
+- EN (no matching Chinese example): Fetch changes for all commits:
 
 `dvc fetch --all-commits`

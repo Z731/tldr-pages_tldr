@@ -1,14 +1,18 @@
 # svgcleaner
 
-## English
+## English introduction
 
 > SVG optimizing utility.
 > More information: <https://github.com/RazrFalcon/svgcleaner>.
 
-- Optimize an SVG:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Optimize an SVG:
 
 `svgcleaner {{input.svg}} {{output.svg}}`
 
-- Optimize an SVG multiple times:
+- EN (no matching Chinese example): Optimize an SVG multiple times:
 
 `svgcleaner --multipass {{input.svg}} {{output.svg}}`

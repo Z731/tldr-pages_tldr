@@ -1,34 +1,38 @@
 # ceph
 
-## English
+## English introduction
 
 > A unified storage system.
 > More information: <https://ceph.io>.
 
-- Check cluster health status:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Check cluster health status:
 
 `ceph status`
 
-- Check cluster usage stats:
+- EN (no matching Chinese example): Check cluster usage stats:
 
 `ceph df`
 
-- Get the statistics for the placement groups in a cluster:
+- EN (no matching Chinese example): Get the statistics for the placement groups in a cluster:
 
 `ceph pg dump --format {{plain}}`
 
-- Create a storage pool:
+- EN (no matching Chinese example): Create a storage pool:
 
 `ceph osd pool create {{pool_name}} {{page_number}}`
 
-- Delete a storage pool:
+- EN (no matching Chinese example): Delete a storage pool:
 
 `ceph osd pool delete {{pool_name}}`
 
-- Rename a storage pool:
+- EN (no matching Chinese example): Rename a storage pool:
 
 `ceph osd pool rename {{current_name}} {{new_name}}`
 
-- Self-repair pool storage:
+- EN (no matching Chinese example): Self-repair pool storage:
 
 `ceph pg repair {{pool_name}}`

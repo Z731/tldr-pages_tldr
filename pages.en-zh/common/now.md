@@ -1,31 +1,35 @@
 # now
 
-## English
+## English introduction
 
 > Cloud platform for serverless deployment.
 > This command is deprecated. See `vercel`, the updated version of this tool.
 > More information: <https://zeit.co/now>.
 
-- Deploy the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Deploy the current directory:
 
 `now`
 
-- Display a list of deployments:
+- EN (no matching Chinese example): Display a list of deployments:
 
 `now list`
 
-- Display information related to a deployment:
+- EN (no matching Chinese example): Display information related to a deployment:
 
 `now inspect {{deployment_url}}`
 
-- Remove a deployment:
+- EN (no matching Chinese example): Remove a deployment:
 
 `now remove {{deployment_id}}`
 
-- Log in into an account or create a new one:
+- EN (no matching Chinese example): Log in into an account or create a new one:
 
 `now login`
 
-- Initialize an example project (a new directory will be created):
+- EN (no matching Chinese example): Initialize an example project (a new directory will be created):
 
 `now init`

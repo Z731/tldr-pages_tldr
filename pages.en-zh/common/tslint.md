@@ -1,22 +1,26 @@
 # tslint
 
-## English
+## English introduction
 
 > A pluggable linting utility for TypeScript.
 > More information: <https://palantir.github.io/tslint>.
 
-- Create TSLint config:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Create TSLint config:
 
 `tslint --init`
 
-- Lint on a given set of files:
+- EN (no matching Chinese example): Lint on a given set of files:
 
 `tslint {{filename}}.js {{filename1}}.js`
 
-- Fix lint issues:
+- EN (no matching Chinese example): Fix lint issues:
 
 `tslint --fix`
 
-- Lint with the config file in the project root:
+- EN (no matching Chinese example): Lint with the config file in the project root:
 
 `tslint --project {{path/to/project_root}}`

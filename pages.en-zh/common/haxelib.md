@@ -1,34 +1,38 @@
 # haxelib
 
-## English
+## English introduction
 
 > Haxe Library Manager.
 > More information: <https://lib.haxe.org/>.
 
-- Search for a Haxe library:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search for a Haxe library:
 
 `haxelib search {{keyword}}`
 
-- Install a Haxe library:
+- EN (no matching Chinese example): Install a Haxe library:
 
 `haxelib install {{libname}}`
 
-- Install a specific version of a Haxe library:
+- EN (no matching Chinese example): Install a specific version of a Haxe library:
 
 `haxelib install {{libname}} {{version}}`
 
-- Upgrade all installed Haxe libraries:
+- EN (no matching Chinese example): Upgrade all installed Haxe libraries:
 
 `haxelib upgrade`
 
-- Install the development version of a library from a Git repository:
+- EN (no matching Chinese example): Install the development version of a library from a Git repository:
 
 `haxelib git {{libname}} {{git_url}}`
 
-- Uninstall a Haxe library:
+- EN (no matching Chinese example): Uninstall a Haxe library:
 
 `haxelib remove {{libname}}`
 
-- Print a tree of locally installed Haxe libraries:
+- EN (no matching Chinese example): Print a tree of locally installed Haxe libraries:
 
 `haxelib list`

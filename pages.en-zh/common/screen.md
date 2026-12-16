@@ -1,39 +1,43 @@
 # screen
 
-## English
+## English introduction
 
 > Hold a session open on a remote server. Manage multiple windows with a single SSH connection.
 > See also `tmux` and `zellij`.
 > More information: <https://manned.org/screen>.
 
-- Start a new screen session:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a new screen session:
 
 `screen`
 
-- Start a new named screen session:
+- EN (no matching Chinese example): Start a new named screen session:
 
 `screen -S {{session_name}}`
 
-- Start a new daemon and log the output to `screenlog.x`:
+- EN (no matching Chinese example): Start a new daemon and log the output to `screenlog.x`:
 
 `screen -dmLS {{session_name}} {{command}}`
 
-- Show open screen sessions:
+- EN (no matching Chinese example): Show open screen sessions:
 
 `screen -ls`
 
-- Reattach to an open screen:
+- EN (no matching Chinese example): Reattach to an open screen:
 
 `screen -r {{session_name}}`
 
-- Detach from inside a screen:
+- EN (no matching Chinese example): Detach from inside a screen:
 
 `Ctrl + A, D`
 
-- Kill the current screen session:
+- EN (no matching Chinese example): Kill the current screen session:
 
 `Ctrl + A, K`
 
-- Kill a detached screen:
+- EN (no matching Chinese example): Kill a detached screen:
 
 `screen -X -S {{session_name}} quit`

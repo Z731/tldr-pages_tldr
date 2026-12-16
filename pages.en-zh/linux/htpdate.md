@@ -1,22 +1,26 @@
 # htpdate
 
-## English
+## English introduction
 
 > Synchronize local date and time via HTTP headers from web servers.
 > More information: <https://www.vervest.org/htp/>.
 
-- Synchronize date and time:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Synchronize date and time:
 
 `sudo htpdate {{host}}`
 
-- Perform simulation of synchronization, without any action:
+- EN (no matching Chinese example): Perform simulation of synchronization, without any action:
 
 `htpdate -q {{host}}`
 
-- Compensate the systematic clock drift:
+- EN (no matching Chinese example): Compensate the systematic clock drift:
 
 `sudo htpdate -x {{host}}`
 
-- Set time immediate after the synchronization:
+- EN (no matching Chinese example): Set time immediate after the synchronization:
 
 `sudo htpdate -s {{host}}`

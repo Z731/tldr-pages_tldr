@@ -1,14 +1,18 @@
 # battop
 
-## English
+## English introduction
 
 > An interactive viewer for the batteries installed in your notebook.
 > More information: <https://github.com/svartalf/rust-battop>.
 
-- Display battery information:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display battery information:
 
 `battop`
 
-- Change battery information measurement [u]nit (default: human):
+- EN (no matching Chinese example): Change battery information measurement [u]nit (default: human):
 
 `battop -u {{human|si}}`

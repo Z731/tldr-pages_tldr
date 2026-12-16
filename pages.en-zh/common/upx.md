@@ -1,18 +1,22 @@
 # upx
 
-## English
+## English introduction
 
 > Compress or decompress executables.
 > More information: <https://upx.github.io>.
 
-- Compress executable:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Compress executable:
 
 `upx {{path/to/file}}`
 
-- Decompress executable:
+- EN (no matching Chinese example): Decompress executable:
 
 `upx -d {{path/to/file}}`
 
-- Detailed help:
+- EN (no matching Chinese example): Detailed help:
 
 `upx --help`

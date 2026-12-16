@@ -1,35 +1,39 @@
 # vgrep
 
-## English
+## English introduction
 
 > A user friendly pager for grep.
 > See also: `ugrep`, `rg`.
 > More information: <https://github.com/vrothberg/vgrep>.
 
-- Recursively search the current directory for a pattern and cache it:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Recursively search the current directory for a pattern and cache it:
 
 `vgrep {{search_pattern}}`
 
-- Display the contents of the cache:
+- EN (no matching Chinese example): Display the contents of the cache:
 
 `vgrep`
 
-- Open the "4th" match from the cache in the default editor:
+- EN (no matching Chinese example): Open the "4th" match from the cache in the default editor:
 
 `vgrep --show {{4}}`
 
-- Display a context of "3" lines for each match in the cache:
+- EN (no matching Chinese example): Display a context of "3" lines for each match in the cache:
 
 `vgrep --show=context{{3}}`
 
-- Display the number of matches for each directory in the tree:
+- EN (no matching Chinese example): Display the number of matches for each directory in the tree:
 
 `vgrep --show=tree`
 
-- Display the number of matches for each file in the tree:
+- EN (no matching Chinese example): Display the number of matches for each file in the tree:
 
 `vgrep --show=files`
 
-- Start an interactive shell with cached matches:
+- EN (no matching Chinese example): Start an interactive shell with cached matches:
 
 `vgrep --interactive`

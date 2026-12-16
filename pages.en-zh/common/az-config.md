@@ -1,23 +1,27 @@
 # az config
 
-## English
+## English introduction
 
 > Manage Azure CLI configuration.
 > Part of `azure-cli`.
 > More information: <https://learn.microsoft.com/cli/azure/config>.
 
-- Print all configurations:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print all configurations:
 
 `az config get`
 
-- Print configurations for a specific section:
+- EN (no matching Chinese example): Print configurations for a specific section:
 
 `az config get {{section_name}}`
 
-- Set a configuration:
+- EN (no matching Chinese example): Set a configuration:
 
 `az config set {{configuration_name}}={{value}}`
 
-- Unset a configuration:
+- EN (no matching Chinese example): Unset a configuration:
 
 `az config unset {{configuration_name}}`

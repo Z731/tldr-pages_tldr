@@ -1,26 +1,30 @@
 # travis
 
-## English
+## English introduction
 
 > Command-line client to interface with Travis CI.
 > More information: <https://github.com/travis-ci/travis.rb>.
 
-- Display the client version:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the client version:
 
 `travis version`
 
-- Authenticate the CLI client against the server, using an authentication token:
+- EN (no matching Chinese example): Authenticate the CLI client against the server, using an authentication token:
 
 `travis login`
 
-- List repositories the user has permissions on:
+- EN (no matching Chinese example): List repositories the user has permissions on:
 
 `travis repos`
 
-- Encrypt values in `.travis.yml`:
+- EN (no matching Chinese example): Encrypt values in `.travis.yml`:
 
 `travis encrypt {{token}}`
 
-- Generate a `.travis.yml` file and enable the project:
+- EN (no matching Chinese example): Generate a `.travis.yml` file and enable the project:
 
 `travis init`

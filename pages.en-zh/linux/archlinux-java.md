@@ -1,43 +1,45 @@
 # archlinux-java
 
-## English
+## English introduction
 
 > A helper script that provides functionalities for Java environments.
 > More information: <https://github.com/michaellass/archlinux-java-run>.
 
-- List installed Java environments:
-
-`archlinux-java status`
-
-- Set the default Java environment:
-
-`archlinux-java set {{java_environment}}`
-
-- Unset the default Java environment:
-
-`archlinux-java unset`
-
-- Set the default Java environment automatically:
-
-`archlinux-java fix`
-
-## 中文
+## 中文介绍
 
 > 提供 Java 环境设置功能的一个帮助脚本。
 > 更多信息：<https://github.com/michaellass/archlinux-java-run>.
 
-- 列出已安装的 Java 环境：
+## Command examples
+
+- EN: List installed Java environments:
 
 `archlinux-java status`
 
-- 设置默认的 Java 环境：
+- 中文：列出已安装的 Java 环境：
+
+`archlinux-java status`
+
+- EN: Set the default Java environment:
 
 `archlinux-java set {{java_environment}}`
 
-- 取消默认的 Java 环境：
+- 中文：设置默认的 Java 环境：
+
+`archlinux-java set {{java_environment}}`
+
+- EN: Unset the default Java environment:
 
 `archlinux-java unset`
 
-- 自动设置默认的 Java 环境：
+- 中文：取消默认的 Java 环境：
+
+`archlinux-java unset`
+
+- EN: Set the default Java environment automatically:
+
+`archlinux-java fix`
+
+- 中文：自动设置默认的 Java 环境：
 
 `archlinux-java fix`

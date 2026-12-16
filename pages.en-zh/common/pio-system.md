@@ -1,30 +1,34 @@
 # pio system
 
-## English
+## English introduction
 
 > Miscellaneous system commands for PlatformIO.
 > More information: <https://docs.platformio.org/en/latest/core/userguide/system/>.
 
-- Install shell completion for the current shell (supports Bash, Fish, Zsh and PowerShell):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Install shell completion for the current shell (supports Bash, Fish, Zsh and PowerShell):
 
 `pio system completion install`
 
-- Uninstall shell completion for the current shell:
+- EN (no matching Chinese example): Uninstall shell completion for the current shell:
 
 `pio system completion uninstall`
 
-- Display system-wide PlatformIO information:
+- EN (no matching Chinese example): Display system-wide PlatformIO information:
 
 `pio system info`
 
-- Remove unused PlatformIO data:
+- EN (no matching Chinese example): Remove unused PlatformIO data:
 
 `pio system prune`
 
-- Remove only cached data:
+- EN (no matching Chinese example): Remove only cached data:
 
 `pio system prune --cache`
 
-- List unused PlatformIO data that would be removed but do not actually remove it:
+- EN (no matching Chinese example): List unused PlatformIO data that would be removed but do not actually remove it:
 
 `pio system prune --dry-run`

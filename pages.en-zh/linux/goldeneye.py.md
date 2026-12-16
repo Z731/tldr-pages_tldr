@@ -1,26 +1,30 @@
 # goldeneye.py
 
-## English
+## English introduction
 
 > A HTTP DoS test tool.
 > More information: <https://github.com/jseidl/GoldenEye>.
 
-- Test a specific website:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Test a specific website:
 
 `./goldeneye.py {{url}}`
 
-- Test a specific website with 100 user agents and 200 concurrent sockets:
+- EN (no matching Chinese example): Test a specific website with 100 user agents and 200 concurrent sockets:
 
 `./goldeneye.py {{url}} --useragents 100 --sockets 200`
 
-- Test a specific website without verifying the SSL certificate:
+- EN (no matching Chinese example): Test a specific website without verifying the SSL certificate:
 
 `./goldeneye.py {{url}} --nosslcheck`
 
-- Test a specific website in debug mode:
+- EN (no matching Chinese example): Test a specific website in debug mode:
 
 `./goldeneye.py {{url}} --debug`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `./goldeneye.py --help`

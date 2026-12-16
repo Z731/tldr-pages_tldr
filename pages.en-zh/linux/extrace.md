@@ -1,26 +1,30 @@
 # extrace
 
-## English
+## English introduction
 
 > Trace exec() calls.
 > More information: <https://github.com/chneukirchen/extrace>.
 
-- Trace all program executions occurring on the system:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Trace all program executions occurring on the system:
 
 `sudo extrace`
 
-- Run a command and only trace descendants of this command:
+- EN (no matching Chinese example): Run a command and only trace descendants of this command:
 
 `sudo extrace {{command}}`
 
-- Print the current working directory of each process:
+- EN (no matching Chinese example): Print the current working directory of each process:
 
 `sudo extrace -d`
 
-- Resolve the full path of each executable:
+- EN (no matching Chinese example): Resolve the full path of each executable:
 
 `sudo extrace -l`
 
-- Display the user running each process:
+- EN (no matching Chinese example): Display the user running each process:
 
 `sudo extrace -u`

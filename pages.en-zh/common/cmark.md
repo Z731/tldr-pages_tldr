@@ -1,22 +1,26 @@
 # cmark
 
-## English
+## English introduction
 
 > Converts CommonMark Markdown formatted text to other formats.
 > More information: <https://github.com/commonmark/cmark>.
 
-- Render a CommonMark Markdown file to HTML:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Render a CommonMark Markdown file to HTML:
 
 `cmark --to html {{filename.md}}`
 
-- Convert data from standard input to LaTeX:
+- EN (no matching Chinese example): Convert data from standard input to LaTeX:
 
 `cmark --to latex`
 
-- Convert straight quotes to smart quotes:
+- EN (no matching Chinese example): Convert straight quotes to smart quotes:
 
 `cmark --smart --to html {{filename.md}}`
 
-- Validate UTF-8 characters:
+- EN (no matching Chinese example): Validate UTF-8 characters:
 
 `cmark --validate-utf8 {{filename.md}}`

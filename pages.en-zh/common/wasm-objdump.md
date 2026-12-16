@@ -1,22 +1,26 @@
 # wasm-objdump
 
-## English
+## English introduction
 
 > Display information from WebAssembly binaries.
 > More information: <https://github.com/WebAssembly/wabt>.
 
-- Display the section headers of a given binary:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the section headers of a given binary:
 
 `wasm-objdump -h {{file.wasm}}`
 
-- Display the entire disassembled output of a given binary:
+- EN (no matching Chinese example): Display the entire disassembled output of a given binary:
 
 `wasm-objdump -d {{file.wasm}}`
 
-- Display the details of each section:
+- EN (no matching Chinese example): Display the details of each section:
 
 `wasm-objdump --details {{file.wasm}}`
 
-- Display the details of a given section:
+- EN (no matching Chinese example): Display the details of a given section:
 
 `wasm-objdump --section '{{import}}' --details {{file.wasm}}`

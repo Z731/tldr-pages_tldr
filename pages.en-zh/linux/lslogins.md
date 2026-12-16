@@ -1,30 +1,34 @@
 # lslogins
 
-## English
+## English introduction
 
 > Show information about users on a Linux system.
 > More information: <https://man7.org/linux/man-pages/man1/lslogins.1.html>.
 
-- Display users in the system:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display users in the system:
 
 `lslogins`
 
-- Display users belonging to a specific group:
+- EN (no matching Chinese example): Display users belonging to a specific group:
 
 `lslogins --groups={{groups}}`
 
-- Display user accounts:
+- EN (no matching Chinese example): Display user accounts:
 
 `lslogins --user-accs`
 
-- Display last logins:
+- EN (no matching Chinese example): Display last logins:
 
 `lslogins --last`
 
-- Display system accounts:
+- EN (no matching Chinese example): Display system accounts:
 
 `lslogins --system-accs`
 
-- Display supplementary groups:
+- EN (no matching Chinese example): Display supplementary groups:
 
 `lslogins --supp-groups`

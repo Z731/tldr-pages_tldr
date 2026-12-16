@@ -1,35 +1,39 @@
 # pm2
 
-## English
+## English introduction
 
 > Process manager for Node.js.
 > Used for log management, monitoring and configuring processes.
 > More information: <https://pm2.keymetrics.io>.
 
-- Start a process with a name that can be used for later operations:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start a process with a name that can be used for later operations:
 
 `pm2 start {{app.js}} --name {{application_name}}`
 
-- List processes:
+- EN (no matching Chinese example): List processes:
 
 `pm2 list`
 
-- Monitor all processes:
+- EN (no matching Chinese example): Monitor all processes:
 
 `pm2 monit`
 
-- Stop a process:
+- EN (no matching Chinese example): Stop a process:
 
 `pm2 stop {{application_name}}`
 
-- Restart a process:
+- EN (no matching Chinese example): Restart a process:
 
 `pm2 restart {{application_name}}`
 
-- Dump all processes for resurrecting them later:
+- EN (no matching Chinese example): Dump all processes for resurrecting them later:
 
 `pm2 save`
 
-- Resurrect previously dumped processes:
+- EN (no matching Chinese example): Resurrect previously dumped processes:
 
 `pm2 resurrect`

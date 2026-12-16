@@ -1,34 +1,38 @@
 # npm query
 
-## English
+## English introduction
 
 > Print an array of dependency objects using CSS-like selectors.
 > More information: <https://docs.npmjs.com/cli/v8/commands/npm-query>.
 
-- Print direct dependencies:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Print direct dependencies:
 
 `npm query ':root > *'`
 
-- Print all direct production/development dependencies:
+- EN (no matching Chinese example): Print all direct production/development dependencies:
 
 `npm query ':root > .{{prod|dev}}'`
 
-- Print dependencies with a specific name:
+- EN (no matching Chinese example): Print dependencies with a specific name:
 
 `npm query '#{{package_name}}'`
 
-- Print dependencies with a specific name and within a semantic versioning range:
+- EN (no matching Chinese example): Print dependencies with a specific name and within a semantic versioning range:
 
 `npm query #{{package_name}}@{{semantic_version}}`
 
-- Print dependencies which have no dependencies:
+- EN (no matching Chinese example): Print dependencies which have no dependencies:
 
 `npm query ':empty'`
 
-- Find all dependencies with postinstall scripts and uninstall them:
+- EN (no matching Chinese example): Find all dependencies with postinstall scripts and uninstall them:
 
 `npm query ":attr(scripts, [postinstall])" | jq 'map(.name) | join("\n")' -r | xargs -I {} npm uninstall {}`
 
-- Find all Git dependencies and print which application requires them:
+- EN (no matching Chinese example): Find all Git dependencies and print which application requires them:
 
 `npm query ":type(git)" | jq 'map(.name)' | xargs -I {} npm why {}`

@@ -1,26 +1,30 @@
 # circup
 
-## English
+## English introduction
 
 > The CircuitPython library updater.
 > More information: <https://github.com/adafruit/circup>.
 
-- Interactively update modules on a device:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Interactively update modules on a device:
 
 `circup update`
 
-- Install a new library:
+- EN (no matching Chinese example): Install a new library:
 
 `circup install {{library_name}}`
 
-- Search for a library:
+- EN (no matching Chinese example): Search for a library:
 
 `circup show {{partial_name}}`
 
-- List all libraries on a connected device in `requirements.txt` format:
+- EN (no matching Chinese example): List all libraries on a connected device in `requirements.txt` format:
 
 `circup freeze`
 
-- Save all libraries on a connected device in the current directory:
+- EN (no matching Chinese example): Save all libraries on a connected device in the current directory:
 
 `circup freeze -r`

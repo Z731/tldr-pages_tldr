@@ -1,26 +1,30 @@
 # rpmspec
 
-## English
+## English introduction
 
 > Query a RPM spec file.
 > More information: <https://manned.org/rpmspec>.
 
-- List binary packages which would be generated from a rpm spec file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List binary packages which would be generated from a rpm spec file:
 
 `rpmspec --query {{path/to/rpm.spec}}`
 
-- List all options for `--queryformat`:
+- EN (no matching Chinese example): List all options for `--queryformat`:
 
 `rpmspec --querytags`
 
-- Get summary information for single binary packages generated from a rpm spec file:
+- EN (no matching Chinese example): Get summary information for single binary packages generated from a rpm spec file:
 
 `rpmspec --query --queryformat "{{%{name}: %{summary}\n}}" {{path/to/rpm.spec}}`
 
-- Get the source package which would be generated from a rpm spec file:
+- EN (no matching Chinese example): Get the source package which would be generated from a rpm spec file:
 
 `rpmspec --query --srpm {{path/to/rpm.spec}}`
 
-- Parse a rpm spec file to `stdout`:
+- EN (no matching Chinese example): Parse a rpm spec file to `stdout`:
 
 `rpmspec --parse {{path/to/rpm.spec}}`

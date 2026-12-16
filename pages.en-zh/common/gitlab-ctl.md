@@ -1,30 +1,34 @@
 # gitlab-ctl
 
-## English
+## English introduction
 
 > CLI tool for managing the GitLab omnibus.
 > More information: <https://docs.gitlab.com/omnibus/maintenance/>.
 
-- Display the status of every service:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the status of every service:
 
 `sudo gitlab-ctl status`
 
-- Display the status of a specific service:
+- EN (no matching Chinese example): Display the status of a specific service:
 
 `sudo gitlab-ctl status {{nginx}}`
 
-- Restart every service:
+- EN (no matching Chinese example): Restart every service:
 
 `sudo gitlab-ctl restart`
 
-- Restart a specific service:
+- EN (no matching Chinese example): Restart a specific service:
 
 `sudo gitlab-ctl restart {{nginx}}`
 
-- Display the logs of every service and keep reading until `Ctrl + C` is pressed:
+- EN (no matching Chinese example): Display the logs of every service and keep reading until `Ctrl + C` is pressed:
 
 `sudo gitlab-ctl tail`
 
-- Display the logs of a specific service:
+- EN (no matching Chinese example): Display the logs of a specific service:
 
 `sudo gitlab-ctl tail {{nginx}}`

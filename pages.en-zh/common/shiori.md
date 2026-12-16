@@ -1,26 +1,30 @@
 # shiori
 
-## English
+## English introduction
 
 > Simple bookmark manager built with Go.
 > More information: <https://github.com/go-shiori/shiori>.
 
-- Import bookmarks from HTML Netscape bookmark format file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Import bookmarks from HTML Netscape bookmark format file:
 
 `shiori import {{path/to/bookmarks.html}}`
 
-- Save the specified URL as bookmark:
+- EN (no matching Chinese example): Save the specified URL as bookmark:
 
 `shiori add {{url}}`
 
-- List the saved bookmarks:
+- EN (no matching Chinese example): List the saved bookmarks:
 
 `shiori print`
 
-- Open the saved bookmark in a browser:
+- EN (no matching Chinese example): Open the saved bookmark in a browser:
 
 `shiori open {{bookmark_id}}`
 
-- Start the web interface for managing bookmarks at port 8181:
+- EN (no matching Chinese example): Start the web interface for managing bookmarks at port 8181:
 
 `shiori serve --port {{8181}}`

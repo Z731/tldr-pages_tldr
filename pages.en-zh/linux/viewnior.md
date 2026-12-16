@@ -1,18 +1,22 @@
 # viewnior
 
-## English
+## English introduction
 
 > Simple and elegant image viewer.
 > More information: <https://manned.org/viewnior>.
 
-- View an image:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View an image:
 
 `viewnior {{path/to/image.ext}}`
 
-- View in fullscreen mode:
+- EN (no matching Chinese example): View in fullscreen mode:
 
 `viewnior --fullscreen {{path/to/image.ext}}`
 
-- View fullscreen in slideshow mode:
+- EN (no matching Chinese example): View fullscreen in slideshow mode:
 
 `viewnior --slideshow {{path/to/image.ext}}`

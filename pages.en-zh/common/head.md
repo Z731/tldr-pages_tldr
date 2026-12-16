@@ -1,22 +1,26 @@
 # head
 
-## English
+## English introduction
 
 > Output the first part of files.
 > More information: <https://www.gnu.org/software/coreutils/head>.
 
-- Output the first few lines of a file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Output the first few lines of a file:
 
 `head --lines {{count}} {{path/to/file}}`
 
-- Output the first few bytes of a file:
+- EN (no matching Chinese example): Output the first few bytes of a file:
 
 `head --bytes {{count}} {{path/to/file}}`
 
-- Output everything but the last few lines of a file:
+- EN (no matching Chinese example): Output everything but the last few lines of a file:
 
 `head --lines -{{count}} {{path/to/file}}`
 
-- Output everything but the last few bytes of a file:
+- EN (no matching Chinese example): Output everything but the last few bytes of a file:
 
 `head --bytes -{{count}} {{path/to/file}}`

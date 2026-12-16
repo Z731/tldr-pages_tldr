@@ -1,23 +1,27 @@
 # warp-diag
 
-## English
+## English introduction
 
 > Diagnostic and feedback tool for Cloudflare's WARP service.
 > See also: `warp-cli`.
 > More information: <https://developers.cloudflare.com/warp-client/>.
 
-- Generate a zip file with information about the system configuration and the WARP connection:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Generate a zip file with information about the system configuration and the WARP connection:
 
 `warp-diag`
 
-- Generate a zip file with debug information including a timestamp to the output filename:
+- EN (no matching Chinese example): Generate a zip file with debug information including a timestamp to the output filename:
 
 `warp-diag --add-ts`
 
-- Save the output file under a specific directory:
+- EN (no matching Chinese example): Save the output file under a specific directory:
 
 `warp-diag --output {{path/to/directory}}`
 
-- Submit a new feedback to Cloudflare's WARP interactively:
+- EN (no matching Chinese example): Submit a new feedback to Cloudflare's WARP interactively:
 
 `warp-diag feedback`

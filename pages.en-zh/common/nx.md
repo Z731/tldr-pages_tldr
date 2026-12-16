@@ -1,30 +1,34 @@
 # nx
 
-## English
+## English introduction
 
 > CLI utility for managing `nx` workspaces.
 > More information: <https://nx.dev/l/r/getting-started/nx-cli>.
 
-- Build a specific project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Build a specific project:
 
 `nx build {{project}}`
 
-- Test a specific project:
+- EN (no matching Chinese example): Test a specific project:
 
 `nx test {{project}}`
 
-- Execute a target on a specific project:
+- EN (no matching Chinese example): Execute a target on a specific project:
 
 `nx run {{project}}:{{target}}`
 
-- Execute a target on multiple projects:
+- EN (no matching Chinese example): Execute a target on multiple projects:
 
 `nx run-many --target {{target}} --projects {{project1}},{{project2}}`
 
-- Execute a target on all projects in the workspace:
+- EN (no matching Chinese example): Execute a target on all projects in the workspace:
 
 `nx run-many --target {{target}} --all`
 
-- Execute a target only on projects that have been changed:
+- EN (no matching Chinese example): Execute a target only on projects that have been changed:
 
 `nx affected --target {{target}}`

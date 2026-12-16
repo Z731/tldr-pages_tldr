@@ -1,30 +1,34 @@
 # warp-cli
 
-## English
+## English introduction
 
 > Official command-line client for Cloudflare's WARP service.
 > More information: <https://developers.cloudflare.com/warp-client/>.
 
-- Register the current device to WARP (must be run before first connection):
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Register the current device to WARP (must be run before first connection):
 
 `warp-cli register`
 
-- Connect to WARP:
+- EN (no matching Chinese example): Connect to WARP:
 
 `warp-cli connect`
 
-- Disconnect from WARP:
+- EN (no matching Chinese example): Disconnect from WARP:
 
 `warp-cli disconnect`
 
-- Display the WARP connection status:
+- EN (no matching Chinese example): Display the WARP connection status:
 
 `warp-cli status`
 
-- Display help:
+- EN (no matching Chinese example): Display help:
 
 `warp-cli help`
 
-- Display help for a subcommand:
+- EN (no matching Chinese example): Display help for a subcommand:
 
 `warp-cli help {{subcommand}}`

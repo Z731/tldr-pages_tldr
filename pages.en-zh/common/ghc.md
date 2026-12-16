@@ -1,31 +1,35 @@
 # ghc
 
-## English
+## English introduction
 
 > The Glasgow Haskell Compiler.
 > Compiles and links Haskell source files.
 > More information: <https://www.haskell.org/ghc>.
 
-- Find and compile all modules in the current directory:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Find and compile all modules in the current directory:
 
 `ghc Main`
 
-- Compile a single file:
+- EN (no matching Chinese example): Compile a single file:
 
 `ghc {{file.hs}}`
 
-- Compile using extra optimization:
+- EN (no matching Chinese example): Compile using extra optimization:
 
 `ghc -O {{file.hs}}`
 
-- Stop compilation after generating object files (.o):
+- EN (no matching Chinese example): Stop compilation after generating object files (.o):
 
 `ghc -c {{file.hs}}`
 
-- Start a REPL (interactive shell):
+- EN (no matching Chinese example): Start a REPL (interactive shell):
 
 `ghci`
 
-- Evaluate a single expression:
+- EN (no matching Chinese example): Evaluate a single expression:
 
 `ghc -e {{expression}}`

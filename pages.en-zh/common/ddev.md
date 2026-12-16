@@ -1,34 +1,38 @@
 # ddev
 
-## English
+## English introduction
 
 > Container based local development tool for PHP environments.
 > More information: <https://ddev.readthedocs.io>.
 
-- Start up a project:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start up a project:
 
 `ddev start`
 
-- Configure a project's type and docroot:
+- EN (no matching Chinese example): Configure a project's type and docroot:
 
 `ddev config`
 
-- [f]ollow the log trail:
+- EN (no matching Chinese example): [f]ollow the log trail:
 
 `ddev logs -f`
 
-- Run composer within the container:
+- EN (no matching Chinese example): Run composer within the container:
 
 `ddev composer`
 
-- Install a specific Node.js version:
+- EN (no matching Chinese example): Install a specific Node.js version:
 
 `ddev nvm install {{version}}`
 
-- Export a database:
+- EN (no matching Chinese example): Export a database:
 
 `ddev export-db --file={{/tmp/db.sql.gz}}`
 
-- Run a specific command within a container:
+- EN (no matching Chinese example): Run a specific command within a container:
 
 `ddev exec {{echo 1}}`

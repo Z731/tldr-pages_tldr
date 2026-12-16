@@ -1,18 +1,22 @@
 # kubens
 
-## English
+## English introduction
 
 > Utility to switch between Kubernetes namespaces.
 > More information: <https://github.com/ahmetb/kubectx>.
 
-- List the namespaces:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List the namespaces:
 
 `kubens`
 
-- Change the active namespace:
+- EN (no matching Chinese example): Change the active namespace:
 
 `kubens {{name}}`
 
-- Switch to the previous namespace:
+- EN (no matching Chinese example): Switch to the previous namespace:
 
 `kubens -`

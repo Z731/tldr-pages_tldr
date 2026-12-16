@@ -1,14 +1,18 @@
 # factor
 
-## English
+## English introduction
 
 > Prints the prime factorization of a number.
 > More information: <https://www.gnu.org/software/coreutils/factor>.
 
-- Display the prime-factorization of a number:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display the prime-factorization of a number:
 
 `factor {{number}}`
 
-- Take the input from `stdin` if no argument is specified:
+- EN (no matching Chinese example): Take the input from `stdin` if no argument is specified:
 
 `echo {{number}} | factor`

@@ -1,77 +1,79 @@
 # flameshot
 
-## English
+## English introduction
 
 > Screenshot utility with a GUI.
 > Supports basic image editing, such as text, shapes, colors, and imgur.
 > More information: <https://flameshot.org>.
 
-- Create a fullscreen screenshot:
-
-`flameshot full`
-
-- Create a screenshot interactively:
-
-`flameshot gui`
-
-- Create a screenshot and save it to a specific path:
-
-`flameshot gui --path {{path/to/directory}}`
-
-- Create a screenshot interactively in a simplified mode:
-
-`flameshot launcher`
-
-- Create a screenshot from a specific monitor:
-
-`flameshot screen --number {{2}}`
-
-- Create a screenshot and print it to the standard output:
-
-`flameshot gui --raw`
-
-- Create a screenshot and copy it to the clipboard:
-
-`flameshot gui --clipboard`
-
-- Create a screenshot with a specific delay in milliseconds:
-
-`flameshot full --delay {{5000}}`
-
-## 中文
+## 中文介绍
 
 > 带有 GUI 界面的 Screenshot 工具。
 > 支持基本的图像编辑，例如文本，形状，颜色和 imgur。
 > 更多信息：<https://flameshot.org>.
 
-- 全屏截图：
+## Command examples
+
+- EN: Create a fullscreen screenshot:
 
 `flameshot full`
 
-- 交互式截图：
+- 中文：全屏截图：
+
+`flameshot full`
+
+- EN: Create a screenshot interactively:
 
 `flameshot gui`
 
-- 截图并保存到特定的路径：
+- 中文：交互式截图：
+
+`flameshot gui`
+
+- EN: Create a screenshot and save it to a specific path:
+
+`flameshot gui --path {{path/to/directory}}`
+
+- 中文：截图并保存到特定的路径：
 
 `flameshot gui --path {{路径/到/目录}}`
 
-- 简单模式下交互式截图：
+- EN: Create a screenshot interactively in a simplified mode:
 
 `flameshot launcher`
 
-- 指定屏幕截图：
+- 中文：简单模式下交互式截图：
+
+`flameshot launcher`
+
+- EN: Create a screenshot from a specific monitor:
 
 `flameshot screen --number {{2}}`
 
-- 截图并打印到标准输出：
+- 中文：指定屏幕截图：
+
+`flameshot screen --number {{2}}`
+
+- EN: Create a screenshot and print it to the standard output:
 
 `flameshot gui --raw`
 
-- 截图并复制到剪切板：
+- 中文：截图并打印到标准输出：
+
+`flameshot gui --raw`
+
+- EN: Create a screenshot and copy it to the clipboard:
 
 `flameshot gui --clipboard`
 
-- 延迟指定毫秒时间截图：
+- 中文：截图并复制到剪切板：
+
+`flameshot gui --clipboard`
+
+- EN: Create a screenshot with a specific delay in milliseconds:
+
+`flameshot full --delay {{5000}}`
+
+- 中文：延迟指定毫秒时间截图：
 
 `flameshot full --delay {{5000}}`

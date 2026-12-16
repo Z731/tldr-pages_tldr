@@ -1,11 +1,15 @@
 # bird
 
-## English
+## English introduction
 
 > This supports the syncing of iCloud and iCloud Drive.
 > It should not be invoked manually.
 > More information: <https://www.unix.com/man-page/mojave/8/bird/>.
 
-- Start the daemon:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Start the daemon:
 
 `bird`

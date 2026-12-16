@@ -1,30 +1,34 @@
 # last
 
-## English
+## English introduction
 
 > View the last logged in users.
 > More information: <https://manned.org/last>.
 
-- View last logins, their duration and other information as read from `/var/log/wtmp`:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): View last logins, their duration and other information as read from `/var/log/wtmp`:
 
 `last`
 
-- Specify how many of the last logins to show:
+- EN (no matching Chinese example): Specify how many of the last logins to show:
 
 `last -n {{login_count}}`
 
-- Print the full date and time for entries and then display the hostname column last to prevent truncation:
+- EN (no matching Chinese example): Print the full date and time for entries and then display the hostname column last to prevent truncation:
 
 `last -F -a`
 
-- View all logins by a specific user and show the IP address instead of the hostname:
+- EN (no matching Chinese example): View all logins by a specific user and show the IP address instead of the hostname:
 
 `last {{username}} -i`
 
-- View all recorded reboots (i.e., the last logins of the pseudo user "reboot"):
+- EN (no matching Chinese example): View all recorded reboots (i.e., the last logins of the pseudo user "reboot"):
 
 `last reboot`
 
-- View all recorded shutdowns (i.e., the last logins of the pseudo user "shutdown"):
+- EN (no matching Chinese example): View all recorded shutdowns (i.e., the last logins of the pseudo user "shutdown"):
 
 `last shutdown`

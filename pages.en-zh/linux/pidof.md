@@ -1,22 +1,26 @@
 # pidof
 
-## English
+## English introduction
 
 > Gets the ID of a process using its name.
 > More information: <https://manned.org/pidof>.
 
-- List all process IDs with given name:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): List all process IDs with given name:
 
 `pidof {{bash}}`
 
-- List a single process ID with given name:
+- EN (no matching Chinese example): List a single process ID with given name:
 
 `pidof -s {{bash}}`
 
-- List process IDs including scripts with given name:
+- EN (no matching Chinese example): List process IDs including scripts with given name:
 
 `pidof -x {{script.py}}`
 
-- Kill all processes with given name:
+- EN (no matching Chinese example): Kill all processes with given name:
 
 `kill $(pidof {{name}})`

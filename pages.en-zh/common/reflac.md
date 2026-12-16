@@ -1,26 +1,30 @@
 # reflac
 
-## English
+## English introduction
 
 > Recompress FLAC files in-place while preserving metadata.
 > More information: <https://github.com/chungy/reflac>.
 
-- Recompress a directory of FLAC files:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Recompress a directory of FLAC files:
 
 `reflac {{path/to/directory}}`
 
-- Enable maximum compression (very slow):
+- EN (no matching Chinese example): Enable maximum compression (very slow):
 
 `reflac --best {{path/to/directory}}`
 
-- Display filenames as they are processed:
+- EN (no matching Chinese example): Display filenames as they are processed:
 
 `reflac --verbose {{path/to/directory}}`
 
-- Recurse into subdirectories:
+- EN (no matching Chinese example): Recurse into subdirectories:
 
 `reflac --recursive {{path/to/directory}}`
 
-- Preserve file modification times:
+- EN (no matching Chinese example): Preserve file modification times:
 
 `reflac --preserve {{path/to/directory}}`

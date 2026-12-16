@@ -1,26 +1,30 @@
 # fdroidcl
 
-## English
+## English introduction
 
 > F-Droid CLI client.
 > More information: <https://github.com/mvdan/fdroidcl>.
 
-- Fetch the F-Droid index:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Fetch the F-Droid index:
 
 `fdroidcl update`
 
-- Display info about an app:
+- EN (no matching Chinese example): Display info about an app:
 
 `fdroidcl show {{app_id}}`
 
-- Download an APK file:
+- EN (no matching Chinese example): Download an APK file:
 
 `fdroidcl download {{app_id}}`
 
-- Search for an app in the index:
+- EN (no matching Chinese example): Search for an app in the index:
 
 `fdroidcl search {{search_pattern}}`
 
-- Install an app on a connected device:
+- EN (no matching Chinese example): Install an app on a connected device:
 
 `fdroidcl install {{app_id}}`

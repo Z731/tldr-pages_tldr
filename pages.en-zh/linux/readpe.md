@@ -1,30 +1,34 @@
 # readpe
 
-## English
+## English introduction
 
 > Displays information about PE files.
 > More information: <https://manned.org/readpe>.
 
-- Display all information about a PE file:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Display all information about a PE file:
 
 `readpe {{path/to/executable}}`
 
-- Display all the headers present in a PE file:
+- EN (no matching Chinese example): Display all the headers present in a PE file:
 
 `readpe --all-headers {{path/to/executable}}`
 
-- Display all the sections present in a PE file:
+- EN (no matching Chinese example): Display all the sections present in a PE file:
 
 `readpe --all-sections {{path/to/executable}}`
 
-- Display a specific header from a PE file:
+- EN (no matching Chinese example): Display a specific header from a PE file:
 
 `readpe --header {{dos|coff|optional}} {{path/to/executable}}`
 
-- List all imported functions:
+- EN (no matching Chinese example): List all imported functions:
 
 `readpe --imports {{path/to/executable}}`
 
-- List all exported functions:
+- EN (no matching Chinese example): List all exported functions:
 
 `readpe --exports {{path/to/executable}}`

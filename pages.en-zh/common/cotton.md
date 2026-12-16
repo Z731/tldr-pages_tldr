@@ -1,18 +1,22 @@
 # cotton
 
-## English
+## English introduction
 
 > Markdown test specification runner.
 > More information: <https://github.com/chonla/cotton>.
 
-- Use a specific base URL:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Use a specific base URL:
 
 `cotton -u {{base_url}} {{path/to/file}}.md`
 
-- Disable certificate verification (insecure mode):
+- EN (no matching Chinese example): Disable certificate verification (insecure mode):
 
 `cotton -u {{base_url}} -i {{path/to/file}}.md`
 
-- Stop running when a test fails:
+- EN (no matching Chinese example): Stop running when a test fails:
 
 `cotton -u {{base_url}} -s {{path/to/file}}.md`

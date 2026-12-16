@@ -1,26 +1,30 @@
 # nix
 
-## English
+## English introduction
 
 > Utilities for the Nix language and store.
 > More information: <https://nixos.org>.
 
-- Search for a package via its name or description:
+## 中文介绍
+
+## Command examples
+
+- EN (no matching Chinese example): Search for a package via its name or description:
 
 `nix search {{search_term}}`
 
-- Start a Nix shell with the specified packages available:
+- EN (no matching Chinese example): Start a Nix shell with the specified packages available:
 
 `nix run {{nixpkgs.pkg1 nixpkgs.pkg2 nixpkgs.pkg3...}}`
 
-- Optimise Nix store disk usage by combining duplicate files:
+- EN (no matching Chinese example): Optimise Nix store disk usage by combining duplicate files:
 
 `nix store optimise`
 
-- Start an interactive environment for evaluating Nix expressions:
+- EN (no matching Chinese example): Start an interactive environment for evaluating Nix expressions:
 
 `nix repl`
 
-- Upgrade Nix to the latest stable version:
+- EN (no matching Chinese example): Upgrade Nix to the latest stable version:
 
 `nix upgrade-nix`
