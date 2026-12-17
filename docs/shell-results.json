@@ -1,10 +1,10 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。",
  "counts": {
-  "ok": 2869,
-  "skipped": 3343,
-  "fail": 12754,
-  "timeout": 184
+  "ok": 2968,
+  "skipped": 3339,
+  "fail": 12664,
+  "timeout": 179
  },
  "retry": {
   "ok": 236,
@@ -3894,440 +3894,442 @@
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "18fa8b90",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "feeb52bb541777eef9f4752da488c01b2cff5a57f8f39a15b30e781b2ec0fc45"
   },
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "bd0ff5cd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4f292818d23acdb58299df1ab59f9db9195df7fc56f0b794209a39d681dec9f8"
   },
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "172f6f3c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3776d2ab227a2479af79d181d7cf8f6080537a069a94284d1b1323304de0451d"
   },
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "6f85fb9f",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "128e11fd0e7a6805e250ff5b043df8cc47fb4ae80f9ca037de6865a7150654f6"
   },
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "52105831",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c6a64ece2a64e06110ddfcdea76070002d47b0f2c8db19afdc0785361f152fb6"
   },
   {
    "file": "pages.en-zh/common/ansible-doc.md.ipynb",
    "id": "41b03984",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c3082122960e4f83b980bec2ee6e7d06ee811350f941dc9df94a1dc3c69950ab"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "b3e06649",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "a653e772",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "a99758c8",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "目标角色未安装，删除无法在离线环境完成"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "0e18b21e",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "目标角色未安装，删除无法在离线环境完成"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "00efecd7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "593f7beb669899a108ce80e1a04d89ed8e4e863e03ec9cae1d7b458472fbbcd2"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "eafba733",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "593f7beb669899a108ce80e1a04d89ed8e4e863e03ec9cae1d7b458472fbbcd2"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "b79673c1",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "3303d577",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "f60fe37e",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "842c16d3909022f7798249604a351f6e54c2c09f262b2b232a82bf2c21f6bb46"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "53ca1ee4",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "842c16d3909022f7798249604a351f6e54c2c09f262b2b232a82bf2c21f6bb46"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "6541509c",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络或本地已安装角色，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-galaxy.md.ipynb",
    "id": "f29bfd9e",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问 Galaxy 网络或本地已安装集合，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
    "id": "81776d7d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "03dddbbc3226a5e7587f072f1c1e77392854b450560474851fa37c280401999f"
   },
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
    "id": "f0cd2192",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "页面命令拼写为 ansbile-inventory，不是可执行程序"
   },
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
    "id": "08389c01",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fe54825ceae6503d8e8d2d202542cf2d521cb9452657b677322be1a3177b5a6e"
   },
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
    "id": "c2a46492",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "56edbcc9d8c1dc0982e0a5d6b538dbcceca5b0c4926aee4d4d18ee5644f28042"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "11f36909",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9705290da99f29e1c1cb2659440bd039ee497bf35c36f16b3493ab65b8b0c561"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "49bff254",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9705290da99f29e1c1cb2659440bd039ee497bf35c36f16b3493ab65b8b0c561"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "7fc16c52",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d48e0e0ca56b7d6f3314feb90e07ba48a1ed834a0e506cb6a7fa389ade1ab946"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "2928a6ff",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d48e0e0ca56b7d6f3314feb90e07ba48a1ed834a0e506cb6a7fa389ade1ab946"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "0b65511b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3f76f7b4b7157979ee7254b11eb9e7611789a0a456891b98cfe6d291c83f8877"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "bc89b372",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a3dc2efc1d7130738e807c03e0688cacbe13090ef322d6b86e94da3ecb636337"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "835284f0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fd212902809564bf17aeafd7e15698eba2391b5490361c3a8692e3a00c8ab208"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "27863cce",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fd212902809564bf17aeafd7e15698eba2391b5490361c3a8692e3a00c8ab208"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "c9353de8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "431b80c7ee1f07442887cc6eaf41d27c18d2f710b3d661d18de49cdbcb97806d"
   },
   {
    "file": "pages.en-zh/common/ansible-playbook.md.ipynb",
    "id": "ecc9c713",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "01101bfaddec25f45ee26ff884c7e35c60a86a74582fd119d4a72c89520341d9"
   },
   {
    "file": "pages.en-zh/common/ansible-pull.md.ipynb",
    "id": "ea1a06cd",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问网络仓库，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-pull.md.ipynb",
    "id": "2d089404",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问网络仓库，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-pull.md.ipynb",
    "id": "ddd5530a",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问网络仓库，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-pull.md.ipynb",
    "id": "03c9176c",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要访问网络仓库，本轮禁止联网"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "31d85023",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "ansible-vault create 需要 TTY 才能打开编辑器"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "9ba2e6a6",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "ansible-vault create 需要 TTY 才能打开编辑器"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "4c31fc23",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c68780e2b900d3b4c207146d0ce1524e8b87eff5f5788041e62b2b86c4c58239"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "c6fe43b5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6c4f5c5bb946d4281c64adaaa1fb274055a0caf46715a00351d679d2dd193092"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "ad498139",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d8d30b90c35d5620fff9df600e684a6efa02143d66e0e10f3bc364e33cdaf7d3"
   },
   {
    "file": "pages.en-zh/common/ansible-vault.md.ipynb",
    "id": "1c62c9cc",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "18aa1cb5c97abb2dc6634e20574798cf2545559c000ece16984793dd02bee906"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "63a2cd01",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2981f59041fef88804a19016cc7f43d98a013d0261e109b36858bb600339cbe7"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "421fa8b3",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2981f59041fef88804a19016cc7f43d98a013d0261e109b36858bb600339cbe7"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "ad0cbd23",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6fbb4b427584a3d900738d096d12e04bf9d0256ea2c23eb40a1802a7f35a5c06"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "1117cce8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6fbb4b427584a3d900738d096d12e04bf9d0256ea2c23eb40a1802a7f35a5c06"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "a7f95b50",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b7ed636bd65929f40d76d5dd13168e1a57056f5bd2f0b6a83bf00a6ae7761d20"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "f15458a0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b7ed636bd65929f40d76d5dd13168e1a57056f5bd2f0b6a83bf00a6ae7761d20"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "de3449c0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "201d502bf2570468568e2efddcac028c98a28b0b6008ff81d4e54fa3b31498c1"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "d6611226",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "201d502bf2570468568e2efddcac028c98a28b0b6008ff81d4e54fa3b31498c1"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "65f11f41",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要交互输入 become 密码，隔离执行不能代填"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "c258937a",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "需要交互输入 become 密码，隔离执行不能代填"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "23d3cab5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "19cd57f9f5da7220a50dc3febe91b7e49fa9d30d5c7817ae6dbb608c58733a5c"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "1ca0e544",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "19cd57f9f5da7220a50dc3febe91b7e49fa9d30d5c7817ae6dbb608c58733a5c"
   },
   {
    "file": "pages.en-zh/common/ansible.md.ipynb",
    "id": "3afc80e4",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fc446e5c05deb7229c363f3beaf963b03789ff100a96eb892544d741e1e92c3d"
   },
   {
    "file": "pages.en-zh/common/ansiweather.md.ipynb",
@@ -32437,10 +32439,10 @@
   {
    "file": "pages.en-zh/common/git-am.md.ipynb",
    "id": "cc0ecbcc",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a1584f0c3a1b49b8790fe8db1f862240cb7829f6b51df73e4b951621181b2c37"
   },
   {
    "file": "pages.en-zh/common/git-am.md.ipynb",
@@ -32650,18 +32652,18 @@
   {
    "file": "pages.en-zh/common/git-bisect.md.ipynb",
    "id": "eecf8f71",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d0c5a0ac238fd43c08721cc204c7b0cdd0db37719423f8d41985cf800f3716af"
   },
   {
    "file": "pages.en-zh/common/git-bisect.md.ipynb",
    "id": "09a7221b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "82c23d0f62aa1a12b45730fc9a1db9309e3c6fa5313bdd6ce57a3e7f7ba99da2"
   },
   {
    "file": "pages.en-zh/common/git-blame-someone-else.md.ipynb",
@@ -33142,10 +33144,10 @@
   {
    "file": "pages.en-zh/common/git-check-ref-format.md.ipynb",
    "id": "657e448c",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fe55d0d5f950bce47a82a250ed775eaa8b5a937aed76ab6ed0995e8f034ed88d"
   },
   {
    "file": "pages.en-zh/common/git-check-ref-format.md.ipynb",
@@ -33206,10 +33208,10 @@
   {
    "file": "pages.en-zh/common/git-checkout.md.ipynb",
    "id": "12228dd1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "389f44e93ddce83f579676bccaff875d79c446c01391a3ee8e3e51fcec0148c0"
   },
   {
    "file": "pages.en-zh/common/git-checkout.md.ipynb",
@@ -33270,10 +33272,10 @@
   {
    "file": "pages.en-zh/common/git-cherry.md.ipynb",
    "id": "fedec934",
-   "round": 1,
-   "status": "fail",
-   "rc": 129,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "36299dda148aef879dab582ae82b0a13ef34aa0c9607c20c8fc8aa2d9289ac18"
   },
   {
    "file": "pages.en-zh/common/git-cherry.md.ipynb",
@@ -33292,10 +33294,10 @@
   {
    "file": "pages.en-zh/common/git-clean.md.ipynb",
    "id": "5a3daf3f",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b084d8ac3aec0e24487e45c0bf9425cfcdc44912bee0562fbd1577fa7e238e0b"
   },
   {
    "file": "pages.en-zh/common/git-clean.md.ipynb",
@@ -33328,10 +33330,10 @@
   {
    "file": "pages.en-zh/common/git-clean.md.ipynb",
    "id": "2a3b4f15",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5d6a7bd63109a8341a5f8be9b05c2e07a563ec5e9a0df193907599d2abf69cd5"
   },
   {
    "file": "pages.en-zh/common/git-clear-soft.md.ipynb",
@@ -33709,82 +33711,82 @@
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "20a7e33b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "07f5aea0d1f355d5a70955ed243fee43fb88e9e7aea004e11c31003f4bb8322f"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "ee0d055c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "07f5aea0d1f355d5a70955ed243fee43fb88e9e7aea004e11c31003f4bb8322f"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "5ae4823b",
-   "round": 1,
-   "status": "fail",
-   "rc": 255,
-   "reason": "权限或隔离限制"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "507cc22fb40c7c34a9ae434bae1ae8aa98e009e188e8283d8a9d60965a2fc9ab"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "410c3627",
-   "round": 1,
-   "status": "fail",
-   "rc": 255,
-   "reason": "权限或隔离限制"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "507cc22fb40c7c34a9ae434bae1ae8aa98e009e188e8283d8a9d60965a2fc9ab"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "5ff77b4d",
-   "round": 1,
-   "status": "fail",
-   "rc": 255,
-   "reason": "权限或隔离限制"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9b7364e5143ec2f61dd6cc93cbdb90d5e6ce521a708aec54619040b1f956d1b7"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "68ff8772",
-   "round": 1,
-   "status": "fail",
-   "rc": 255,
-   "reason": "权限或隔离限制"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9b7364e5143ec2f61dd6cc93cbdb90d5e6ce521a708aec54619040b1f956d1b7"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "96e097e0",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e033868e0093d19691aa799aad342c59b770063d772b0062bf73dd798629acf7"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "2068999c",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e033868e0093d19691aa799aad342c59b770063d772b0062bf73dd798629acf7"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "f482aaa3",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a82d9619c80ec421b38f3962761a882e3981c70fc0fe03d0536f2c27caaf9281"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
    "id": "876aaf54",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a82d9619c80ec421b38f3962761a882e3981c70fc0fe03d0536f2c27caaf9281"
   },
   {
    "file": "pages.en-zh/common/git-contrib.md.ipynb",
@@ -33997,10 +33999,10 @@
   {
    "file": "pages.en-zh/common/git-describe.md.ipynb",
    "id": "0793f9a4",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2e79053eadd89815808d35e69cdb877e84ccf3e510be810f9686b92882b1cf6f"
   },
   {
    "file": "pages.en-zh/common/git-describe.md.ipynb",
@@ -34779,9 +34781,10 @@
   {
    "file": "pages.en-zh/common/git-init.md.ipynb",
    "id": "27e0e9ba",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ef09f7c2f3ea906fbf9da539208cfac8c07e523936cf6a56fd9c2385b4458516"
   },
   {
    "file": "pages.en-zh/common/git-init.md.ipynb",
@@ -34800,9 +34803,10 @@
   {
    "file": "pages.en-zh/common/git-init.md.ipynb",
    "id": "0b07966c",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0038de7e4302457ea392991b521f498239635b9f7e5a21ecc26ad15f830220c6"
   },
   {
    "file": "pages.en-zh/common/git-instaweb.md.ipynb",
@@ -35085,26 +35089,26 @@
   {
    "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
    "id": "6540fdca",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e9837e4f01e14d034d72267a70c442627b956820cadb4236e894336d7c92511e"
   },
   {
    "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
    "id": "6152fa94",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "77af012f18da50acb5c6ec9baa8a1cf0effd8262d048091a6fa8d13432c2e399"
   },
   {
    "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
    "id": "1e07d240",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fb1008f06ce673b03d270029d95f277f1c6b87b6abd806803d359b9da3b165df"
   },
   {
    "file": "pages.en-zh/common/git-ls-remote.md.ipynb",
@@ -35165,18 +35169,18 @@
   {
    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
    "id": "bac23526",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "权限或隔离限制"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fdd0c1c3c5e76738ec71d2157b8cb35b0613dae1060b3b0c9c2b0eb0e0862e44"
   },
   {
    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
    "id": "19297090",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "reason": "git maintenance start 需要注册 launchd 服务，隔离环境无法 bootstrap"
   },
   {
    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
@@ -35188,10 +35192,10 @@
   {
    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
    "id": "d74baa73",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7057d625f3cfc721cc3668d819a4ae0c9ed9887205b7a898a2ed036f2ab616ce"
   },
   {
    "file": "pages.en-zh/common/git-maintenance.md.ipynb",
@@ -35277,10 +35281,10 @@
   {
    "file": "pages.en-zh/common/git-merge.md.ipynb",
    "id": "874a6c90",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "335c95c3101920ea161ba1732bc77e34c232515bc1d2633360b9c2163e8e63cf"
   },
   {
    "file": "pages.en-zh/common/git-mergetool.md.ipynb",
@@ -35521,34 +35525,34 @@
   {
    "file": "pages.en-zh/common/git-pull.md.ipynb",
    "id": "a346ec9a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3d0d2973570a84ba83e96bda5a676fc7ba0f08a73ee62137abf58c5cf751afe4"
   },
   {
    "file": "pages.en-zh/common/git-pull.md.ipynb",
    "id": "235f2424",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3d0d2973570a84ba83e96bda5a676fc7ba0f08a73ee62137abf58c5cf751afe4"
   },
   {
    "file": "pages.en-zh/common/git-pull.md.ipynb",
    "id": "bc2ea8d0",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "132a43d5ff894c53d2a41705505226379efd50678ee3b4e9318904fc4df3de48"
   },
   {
    "file": "pages.en-zh/common/git-pull.md.ipynb",
    "id": "9b579217",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "132a43d5ff894c53d2a41705505226379efd50678ee3b4e9318904fc4df3de48"
   },
   {
    "file": "pages.en-zh/common/git-pull.md.ipynb",
@@ -35698,50 +35702,50 @@
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "a9e8e464",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bae66664bff3563718f55911e6aace60bf211ce2396133dc3e182500c3aa2baf"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "d0713715",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bae66664bff3563718f55911e6aace60bf211ce2396133dc3e182500c3aa2baf"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "4d06729d",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "82cb59cf09dd7881b32e31dd1121fc32752477e0f01ffbd5133600869990e2d4"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "948c9b3d",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "82cb59cf09dd7881b32e31dd1121fc32752477e0f01ffbd5133600869990e2d4"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "706a5e9f",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0392884c7d13567518c3c7b29e28e2cf72a8bbeaceb6213b5fef45446a0425eb"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
    "id": "73796662",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0392884c7d13567518c3c7b29e28e2cf72a8bbeaceb6213b5fef45446a0425eb"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
@@ -36090,18 +36094,18 @@
   {
    "file": "pages.en-zh/common/git-reset.md.ipynb",
    "id": "cf3bcf35",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "14344fd3605b593f302a95f3e0701a53cb0d57c35be2ffbb9243a44f8f608533"
   },
   {
    "file": "pages.en-zh/common/git-reset.md.ipynb",
    "id": "f3b25016",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "1bfd4475ad2501ed68ac19b9aeb7bb7ee17bb9ebabda7c03ff7754d288c6ad7b"
   },
   {
    "file": "pages.en-zh/common/git-reset.md.ipynb",
@@ -37144,18 +37148,18 @@
   {
    "file": "pages.en-zh/common/git-switch.md.ipynb",
    "id": "88541ee0",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "94f3f29bdaf4dee7caea2c94494e8c4fdb98505f0005334c6b3d21e1e96ec98e"
   },
   {
    "file": "pages.en-zh/common/git-switch.md.ipynb",
    "id": "f6362478",
-   "round": 1,
-   "status": "fail",
-   "rc": 128,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "94f3f29bdaf4dee7caea2c94494e8c4fdb98505f0005334c6b3d21e1e96ec98e"
   },
   {
    "file": "pages.en-zh/common/git-switch.md.ipynb",
@@ -45099,26 +45103,26 @@
   {
    "file": "pages.en-zh/common/in2csv.md.ipynb",
    "id": "b240b859",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机没有可生成 Excel 97 .xls 的库，无法提供真实输入"
   },
   {
    "file": "pages.en-zh/common/in2csv.md.ipynb",
    "id": "54f23ee9",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机没有可生成 DBF 的库，无法提供真实输入"
   },
   {
    "file": "pages.en-zh/common/in2csv.md.ipynb",
    "id": "4f58a328",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "deb504b0c741cdb4e9897d7cf809943b8daed25414b5732f2af3d43760206551"
   },
   {
    "file": "pages.en-zh/common/in2csv.md.ipynb",
@@ -84457,50 +84461,50 @@
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "447e5239",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "612474362ba5f57d0dd78068a847aa7d032cdeb725fa5b1d61cb1c162852ae92"
   },
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "f7887584",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "24b15aea951ef0334a74bce229cf5a8b3a108c52b89f9986cd4a599ac3bc7a93"
   },
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "43445cd1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a62b4bbbdfaec0362c3d2a67a899c36843589e50ee8d14ab54b023b501d05ac2"
   },
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "38cf10e4",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7cbfec4a75ac4e017a29c9e744912f100999b5cad5b72523cb397850365e1618"
   },
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "1c109424",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8a97044c18bd77d9a9bc9bff80aa1114eee0ed7cc9cbce6dce1eb4afe2343dbe"
   },
   {
    "file": "pages.en-zh/common/topydo.md.ipynb",
    "id": "21a3f9a5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "65d918406b2c55e80ed37fa7d50608cda76784102628475fd3112df1290d3045"
   },
   {
    "file": "pages.en-zh/common/touch.md.ipynb",
@@ -88778,66 +88782,66 @@
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "89841a81",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f44a85b9311de4e5bd976ec6b7103e8e089bfed7953c71fdb29bc3047d0de615"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "22bd7a7c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f44a85b9311de4e5bd976ec6b7103e8e089bfed7953c71fdb29bc3047d0de615"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "bef90994",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d483347331d75c795806fb7027a07ce1b0b2cbe0795b41eec9ee163696ccaf16"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "22b14c96",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d483347331d75c795806fb7027a07ce1b0b2cbe0795b41eec9ee163696ccaf16"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "38f61d55",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f249a1b7565efb00f252617625598ff4c82842e69061a4548e4da18073b08a49"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "677dee28",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f249a1b7565efb00f252617625598ff4c82842e69061a4548e4da18073b08a49"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "68743cfa",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e40ee9b5c5ef43543aa29bbfbb2b3b1d85869e455581f796f7309ed9a3b64421"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "f3790a81",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e40ee9b5c5ef43543aa29bbfbb2b3b1d85869e455581f796f7309ed9a3b64421"
   },
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
@@ -88849,10 +88853,10 @@
   {
    "file": "pages.en-zh/common/virtualenv.md.ipynb",
    "id": "68d4f5d0",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7b79f5432ef380c3da281e6cf30a2f519a890ccd88ff7c66e50f4f623920ff03"
   },
   {
    "file": "pages.en-zh/common/virtualenvwrapper.md.ipynb",
@@ -89891,50 +89895,50 @@
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "402da4ea",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dcbf1c85f40d61a3c4710f49f44c58cc959cb2bb8c38b43d71a380175b2ffa87"
   },
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "659f41b3",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d1e59230a6b14eed7004ae552226e4bbaab5219d397cc3a74602d38dd8641d8c"
   },
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "816dfb08",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b6d6c0eadcee5ce19c4439ee398c3e309e52ca8bdc92bf7f0c1f286a9ba6babb"
   },
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "b89f594f",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 10,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e302d45772502dcadb59ba4c6e20ca28e5ac0c03837d54ce8aff242a9a60f0e0"
   },
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "7d480cac",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "watson edit 会打开交互编辑器"
   },
   {
    "file": "pages.en-zh/common/watson.md.ipynb",
    "id": "16419ef4",
-   "round": 1,
+   "round": 10,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "watson remove 在非交互下等待确认并中止"
   },
   {
    "file": "pages.en-zh/common/wc.md.ipynb",
@@ -147539,5 +147543,11 @@
   "fail": 0,
   "timeout": 0,
   "edits": 171
+ },
+ "round10": {
+  "ok": 99,
+  "fail": 0,
+  "reasons": 22,
+  "edits": 95
  }
 }
