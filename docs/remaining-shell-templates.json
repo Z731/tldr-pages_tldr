@@ -495,76 +495,6 @@
     "source": "ac -dp {{用户名}}"
   },
   {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "7e33fd6f",
-    "source": "ack \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "19d9f0f1",
-    "source": "ack \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "44ee1732",
-    "source": "ack --ignore-case \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "95227bf5",
-    "source": "ack --ignore-case \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "545ac297",
-    "source": "ack -o \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "4093901f",
-    "source": "ack -o \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "3a090e46",
-    "source": "ack --type={{ruby}} \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "70a75c11",
-    "source": "ack --type={{ruby}} \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "aa12b3f7",
-    "source": "ack --type=no{{ruby}} \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "4f2a0558",
-    "source": "ack --type=no{{ruby}} \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "8b53bd8b",
-    "source": "ack --count --no-filename \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "68dada50",
-    "source": "ack --count --no-filename \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "f51d4c40",
-    "source": "ack --count --files-with-matches \"{{search_pattern}}\""
-  },
-  {
-    "file": "pages.en-zh/common/ack.md.ipynb",
-    "cellId": "69ca925a",
-    "source": "ack --count --files-with-matches \"{{search_pattern}}\""
-  },
-  {
     "file": "pages.en-zh/common/acme.sh-dns.md.ipynb",
     "cellId": "74379352",
     "source": "acme.sh --issue --dns {{gnd_gd}} --domain {{example.com}}"
@@ -2400,46 +2330,6 @@
     "source": "autoconf --force --output={{outfile}} {{template-file}}"
   },
   {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "e75e5e2b",
-    "source": "autoflake --remove-unused-variables {{file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "bc249835",
-    "source": "autoflake --remove-unused-variables {{文件.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "70ae788b",
-    "source": "autoflake --remove-all-unused-imports {{file1.py}} {{file2.py}} {{file3.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "e39ff49d",
-    "source": "autoflake --remove-all-unused-imports {{文件1.py}} {{文件2.py}} {{文件3.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "99a86fce",
-    "source": "autoflake --remove-unused-variables --in-place {{file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "d64601ed",
-    "source": "autoflake --remove-unused-variables --in-place {{文件.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "5d2d6053",
-    "source": "autoflake --remove-unused-variables --in-place --recursive {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/autoflake.md.ipynb",
-    "cellId": "37e54133",
-    "source": "autoflake --remove-unused-variables --in-place --recursive {{路径/到/目录}}"
-  },
-  {
     "file": "pages.en-zh/common/autojump.md.ipynb",
     "cellId": "240317fe",
     "source": "j {{pattern}}"
@@ -3965,26 +3855,6 @@
     "source": "bandwhich --show-dns --dns-server {{dns_server_ip}}"
   },
   {
-    "file": "pages.en-zh/common/banner.md.ipynb",
-    "cellId": "a770f6ae",
-    "source": "banner \"{{Hello World}}\""
-  },
-  {
-    "file": "pages.en-zh/common/banner.md.ipynb",
-    "cellId": "c5bdb2f4",
-    "source": "banner \"{{Hello World}}\""
-  },
-  {
-    "file": "pages.en-zh/common/banner.md.ipynb",
-    "cellId": "50a64ac0",
-    "source": "banner -w {{50}} \"{{Hello World}}\""
-  },
-  {
-    "file": "pages.en-zh/common/banner.md.ipynb",
-    "cellId": "9706e4aa",
-    "source": "banner -w {{50}} \"{{Hello World}}\""
-  },
-  {
     "file": "pages.en-zh/common/base32.md.ipynb",
     "cellId": "fcd0c396",
     "source": "base32 {{path/to/file}}"
@@ -4093,56 +3963,6 @@
     "file": "pages.en-zh/common/bastet.md.ipynb",
     "cellId": "606ee435",
     "source": "{{Spacebar|Up arrow key}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "67be2e9e",
-    "source": "bat {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "247e280e",
-    "source": "bat {{文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "7b8d6138",
-    "source": "bat {{file1}} {{file2}} > {{target_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "b31ebd72",
-    "source": "bat {{文件1}} {{文件2}} > {{目标文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "2d336a50",
-    "source": "bat {{file1}} {{file2}} >> {{target_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "ed48f597",
-    "source": "bat {{文件1}} {{文件2}} >> {{目标文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "a50f6cc3",
-    "source": "bat --number {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "9dcf8bfc",
-    "source": "bat -n {{文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "d3bc4790",
-    "source": "bat --language json {{file.json}}"
-  },
-  {
-    "file": "pages.en-zh/common/bat.md.ipynb",
-    "cellId": "b4e909fc",
-    "source": "bat --language json {{文件.json}}"
   },
   {
     "file": "pages.en-zh/common/batch.md.ipynb",
@@ -4368,21 +4188,6 @@
     "file": "pages.en-zh/common/binwalk.md.ipynb",
     "cellId": "acf19867",
     "source": "binwalk --entropy --signature --opcodes {{二进制文件}}"
-  },
-  {
-    "file": "pages.en-zh/common/bison.md.ipynb",
-    "cellId": "998e1f0c",
-    "source": "bison {{path/to/file.y}}"
-  },
-  {
-    "file": "pages.en-zh/common/bison.md.ipynb",
-    "cellId": "00637f99",
-    "source": "bison --debug {{path/to/file.y}}"
-  },
-  {
-    "file": "pages.en-zh/common/bison.md.ipynb",
-    "cellId": "16fb6265",
-    "source": "bison --output {{path/to/output.c}} {{path/to/file.y}}"
   },
   {
     "file": "pages.en-zh/common/bitcoin-cli.md.ipynb",
@@ -5100,21 +4905,6 @@
     "source": "calc -m {{mode}}"
   },
   {
-    "file": "pages.en-zh/common/calendar.md.ipynb",
-    "cellId": "dec8f734",
-    "source": "calendar -A {{30}}"
-  },
-  {
-    "file": "pages.en-zh/common/calendar.md.ipynb",
-    "cellId": "702cdc45",
-    "source": "calendar -B {{7}}"
-  },
-  {
-    "file": "pages.en-zh/common/calendar.md.ipynb",
-    "cellId": "108e650b",
-    "source": "calendar -f {{path/to/file}}"
-  },
-  {
     "file": "pages.en-zh/common/calibre-server.md.ipynb",
     "cellId": "4059f043",
     "source": "calibre-server --port {{port}}"
@@ -5616,21 +5406,6 @@
   },
   {
     "file": "pages.en-zh/common/chgrp.md.ipynb",
-    "cellId": "55d92f2f",
-    "source": "chgrp {{group}} {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/chgrp.md.ipynb",
-    "cellId": "fa3d251d",
-    "source": "chgrp -R {{group}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/chgrp.md.ipynb",
-    "cellId": "7b5c7d28",
-    "source": "chgrp -h {{group}} {{path/to/symlink}}"
-  },
-  {
-    "file": "pages.en-zh/common/chgrp.md.ipynb",
     "cellId": "baed68f8",
     "source": "chgrp --reference={{path/to/reference_file}} {{path/to/file_or_directory}}"
   },
@@ -5658,86 +5433,6 @@
     "file": "pages.en-zh/common/chisel.md.ipynb",
     "cellId": "de120064",
     "source": "chisel client --auth {{username}}:{{password}} {{server_ip}}:{{server_port}} {{local_port}}:{{remote_server}}:{{remote_port}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "cdc4e46b",
-    "source": "choose {{4}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "3f0763be",
-    "source": "choose --field-separator '{{:}}' {{0}} {{2}} {{4}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "e4b10c2c",
-    "source": "choose {{1}}:{{4}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "3c854029",
-    "source": "choose --exclusive {{1}}:{{4}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "01ad86a0",
-    "source": "choose :{{2}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "b44e5e38",
-    "source": "choose --exclusive :{{2}}"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "5eb63094",
-    "source": "choose {{2}}:"
-  },
-  {
-    "file": "pages.en-zh/common/choose.md.ipynb",
-    "cellId": "12248c1d",
-    "source": "choose {{-1}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "f6b84515",
-    "source": "chown {{user}} {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "fd05fab9",
-    "source": "chown {{用户}}} {{路径/到/文件或目录}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "7d20a87a",
-    "source": "chown {{user}}:{{group}} {{path/to/file_or_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "ccf901ab",
-    "source": "chown {{用户}}:{{用户组}} {{路径/到/文件或目录}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "8eba2a52",
-    "source": "chown -R {{user}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "07c268e9",
-    "source": "chown -R {{用户}} {{路径/到/目录}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "532e0ad3",
-    "source": "chown -h {{user}} {{path/to/symlink}}"
-  },
-  {
-    "file": "pages.en-zh/common/chown.md.ipynb",
-    "cellId": "4a570b79",
-    "source": "chown -h {{用户}} {{路径/到/符号链接}}"
   },
   {
     "file": "pages.en-zh/common/chown.md.ipynb",
@@ -6315,46 +6010,6 @@
     "source": "consul {{sub-command}} --help"
   },
   {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "229110b0",
-    "source": "convert {{image.jpg}} {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "f765afd5",
-    "source": "convert {{image.png}} -resize 50% {{image2.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "90246f61",
-    "source": "convert {{image.png}} -resize 640x480 {{image2.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "e4ad2ab2",
-    "source": "convert {{image1.png}} {{image2.png}} {{image3.png}} +append {{image123.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "e5c6f146",
-    "source": "convert {{image1.png}} {{image2.png}} {{image3.png}} -append {{image123.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "8184dfa4",
-    "source": "convert {{image1.png}} {{image2.png}} {{image3.png}} -delay {{10}} {{animation.gif}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "9f5114b4",
-    "source": "convert -size {{800x600}} \"xc:{{#ff0000}}\" {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/convert.md.ipynb",
-    "cellId": "e8006d69",
-    "source": "convert {{image1.png}} {{image2.png}} {{image3.png}} {{image.ico}}"
-  },
-  {
     "file": "pages.en-zh/common/convmv.md.ipynb",
     "cellId": "a8a6ec77",
     "source": "convmv -f {{from_encoding}} -t {{to_encoding}} {{input_file}}"
@@ -6548,46 +6203,6 @@
     "file": "pages.en-zh/common/cp.md.ipynb",
     "cellId": "dd40a8ad",
     "source": "cp -t {{path/to/target_directory}} {{path/to/file_or_directory1 path/to/file_or_directory2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "f8d68824",
-    "source": "cpdf {{path/to/source_document.pdf}} {{1-3,6}} -o {{path/to/destination_document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "2c95fa72",
-    "source": "cpdf -merge {{path/to/source_document_one.pdf}} {{path/to/source_document_two.pdf}} -o {{path/to/destination_document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "36935a63",
-    "source": "cpdf -list-bookmarks {{path/to/document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "b28054f8",
-    "source": "cpdf -split {{path/to/document.pdf}} -o {{path/to/chunk%%%.pdf}} -chunk {{10}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "621d28d2",
-    "source": "cpdf -encrypt {{128bit}} {{fred}} {{joe}} {{path/to/source_document.pdf}} -o {{path/to/encrypted_document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "f6336500",
-    "source": "cpdf -decrypt {{path/to/encrypted_document.pdf}} owner={{fred}} -o {{path/to/decrypted_document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "aac06afa",
-    "source": "cpdf -list-annotations {{path/to/document.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/cpdf.md.ipynb",
-    "cellId": "5a2ced7e",
-    "source": "cpdf -set-metadata {{path/to/metadata.xml}} {{path/to/source_document.pdf}} -o {{path/to/destination_document.pdf}}"
   },
   {
     "file": "pages.en-zh/common/cppcheck.md.ipynb",
@@ -7075,16 +6690,6 @@
     "source": "csc /keyfile:{{path/to/keyfile}} {{path/to/input_file.cs}}"
   },
   {
-    "file": "pages.en-zh/common/csh.md.ipynb",
-    "cellId": "2ea852fc",
-    "source": "csh -c \"{{echo 'csh is executed'}}\""
-  },
-  {
-    "file": "pages.en-zh/common/csh.md.ipynb",
-    "cellId": "60b54e98",
-    "source": "csh {{path/to/script.csh}}"
-  },
-  {
     "file": "pages.en-zh/common/csslint.md.ipynb",
     "cellId": "e31320cd",
     "source": "csslint {{file.css}}"
@@ -7483,16 +7088,6 @@
     "file": "pages.en-zh/common/dart.md.ipynb",
     "cellId": "6bdc0c61",
     "source": "dart compile exe {{path/to/file.dart}}"
-  },
-  {
-    "file": "pages.en-zh/common/dc.md.ipynb",
-    "cellId": "d6c9e6d5",
-    "source": "dc {{path/to/script.dc}}"
-  },
-  {
-    "file": "pages.en-zh/common/dc.md.ipynb",
-    "cellId": "d24fd2f4",
-    "source": "dc --expression='{{10}} k {{5 3 /}} p'"
   },
   {
     "file": "pages.en-zh/common/dcfldd.md.ipynb",
@@ -9845,21 +9440,6 @@
     "source": "envoy ssh {{server_name}}"
   },
   {
-    "file": "pages.en-zh/common/envsubst.md.ipynb",
-    "cellId": "12898866",
-    "source": "envsubst < {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/envsubst.md.ipynb",
-    "cellId": "b1519e35",
-    "source": "envsubst < {{path/to/input_file}} > {{path/to/output_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/envsubst.md.ipynb",
-    "cellId": "f0219ce8",
-    "source": "envsubst '{{$USER $SHELL $HOME}}' < {{path/to/input_file}}"
-  },
-  {
     "file": "pages.en-zh/common/eqn.md.ipynb",
     "cellId": "f8033fef",
     "source": "eqn {{path/to/input.eqn}} > {{path/to/output.roff}}"
@@ -10295,46 +9875,6 @@
     "source": "expose serve {{hostname}}"
   },
   {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "07e7e54c",
-    "source": "exrex '{{regular_expression}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "17f0c2ef",
-    "source": "exrex --random '{{regular_expression}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "63d56dc3",
-    "source": "exrex --max-number {{100}} '{{regular_expression}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "db1ecaac",
-    "source": "exrex --delimiter \"{{, }}\" '{{regular_expression}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "bde6d911",
-    "source": "exrex --count '{{regular_expression}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "92c9740d",
-    "source": "exrex --simplify '{{ab|ac}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "175288c2",
-    "source": "exrex '{{[oO0](_)[oO0]}}'"
-  },
-  {
-    "file": "pages.en-zh/common/exrex.md.ipynb",
-    "cellId": "a6ffb82c",
-    "source": "exrex '{{( {20}(\\| *\\\\|-{22}|\\|)|\\.={50}| ( ){0,5}\\\\\\.| {12}~{39})}}'"
-  },
-  {
     "file": "pages.en-zh/common/f3fix.md.ipynb",
     "cellId": "1e01413a",
     "source": "sudo f3fix {{/dev/device_name}}"
@@ -10458,31 +9998,6 @@
     "file": "pages.en-zh/common/fastmod.md.ipynb",
     "cellId": "bb334abe",
     "source": "fastmod --accept-all --print-changed-files --fixed-strings {{exact_string}} {{replacement}}"
-  },
-  {
-    "file": "pages.en-zh/common/fc-list.md.ipynb",
-    "cellId": "9e0a56b2",
-    "source": "fc-list | grep '{{DejaVu Serif}}'"
-  },
-  {
-    "file": "pages.en-zh/common/fc-list.md.ipynb",
-    "cellId": "0a725681",
-    "source": "fc-list | grep '{{DejaVu Serif}}'"
-  },
-  {
-    "file": "pages.en-zh/common/fc-match.md.ipynb",
-    "cellId": "a74bfda2",
-    "source": "fc-match -s '{{DejaVu Serif}}'"
-  },
-  {
-    "file": "pages.en-zh/common/fc-pattern.md.ipynb",
-    "cellId": "b224059d",
-    "source": "fc-pattern --default '{{DejaVu Serif}}'"
-  },
-  {
-    "file": "pages.en-zh/common/fc-pattern.md.ipynb",
-    "cellId": "043b88ba",
-    "source": "fc-pattern --config '{{DejaVu Serif}}'"
   },
   {
     "file": "pages.en-zh/common/fc.md.ipynb",
@@ -11010,21 +10525,6 @@
     "source": "for domain in $(cat {{domains.txt}}); do flarectl zone info --zone=$domain; done"
   },
   {
-    "file": "pages.en-zh/common/flex.md.ipynb",
-    "cellId": "a683dabe",
-    "source": "flex {{analyzer.l}}"
-  },
-  {
-    "file": "pages.en-zh/common/flex.md.ipynb",
-    "cellId": "15a14b91",
-    "source": "flex --outfile {{analyzer.c}} {{analyzer.l}}"
-  },
-  {
-    "file": "pages.en-zh/common/flex.md.ipynb",
-    "cellId": "f34678b8",
-    "source": "cc {{path/to/lex.yy.c}} --output {{executable}}"
-  },
-  {
     "file": "pages.en-zh/common/flips.md.ipynb",
     "cellId": "43957f7a",
     "source": "flips --apply {{patch.bps}} {{rom.smc}} {{hack.smc}}"
@@ -11398,31 +10898,6 @@
     "file": "pages.en-zh/common/fzf.md.ipynb",
     "cellId": "e5df64a0",
     "source": "fzf --query \"{{query}}\""
-  },
-  {
-    "file": "pages.en-zh/common/g++.md.ipynb",
-    "cellId": "393081fb",
-    "source": "g++ {{path/to/source.cpp}} -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/g++.md.ipynb",
-    "cellId": "ac877f36",
-    "source": "g++ {{path/to/source.cpp}} -Wall -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/g++.md.ipynb",
-    "cellId": "a8db29e6",
-    "source": "g++ {{path/to/source.cpp}} -std={{c++98|c++11|c++14|c++17}} -o {{path/to/output_executable}}"
-  },
-  {
-    "file": "pages.en-zh/common/g++.md.ipynb",
-    "cellId": "c2a5429a",
-    "source": "g++ {{path/to/source.cpp}} -o {{path/to/output_executable}} -I{{path/to/header}} -L{{path/to/library}} -l{{library_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/g++.md.ipynb",
-    "cellId": "82ab7f21",
-    "source": "g++ -c {{path/to/source_1.cpp path/to/source_2.cpp ...}} && g++ -o {{path/to/output_executable}} {{path/to/source_1.o path/to/source_2.o ...}}"
   },
   {
     "file": "pages.en-zh/common/gacutil.md.ipynb",
@@ -12575,16 +12050,6 @@
     "source": "git bug ls \"{{search_query}}\" baz"
   },
   {
-    "file": "pages.en-zh/common/git-bugreport.md.ipynb",
-    "cellId": "fd909c7f",
-    "source": "git bugreport --output-directory {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-bugreport.md.ipynb",
-    "cellId": "00214989",
-    "source": "git bugreport --suffix {{%m%d%y}}"
-  },
-  {
     "file": "pages.en-zh/common/git-bulk.md.ipynb",
     "cellId": "89bb8c84",
     "source": "git bulk --addcurrent {{workspace_name}}"
@@ -12708,26 +12173,6 @@
     "file": "pages.en-zh/common/git-create-branch.md.ipynb",
     "cellId": "5cbaa7fb",
     "source": "git create-branch --remote upstream {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-credential-store.md.ipynb",
-    "cellId": "386c3dcf",
-    "source": "git config credential.helper 'store --file={{path/to/file}}'"
-  },
-  {
-    "file": "pages.en-zh/common/git-credential.md.ipynb",
-    "cellId": "6ec32a99",
-    "source": "echo \"{{url=https://example.com}}\" | git credential fill"
-  },
-  {
-    "file": "pages.en-zh/common/git-credential.md.ipynb",
-    "cellId": "2cb874a9",
-    "source": "echo \"{{url=https://example.com}}\" | git credential approve"
-  },
-  {
-    "file": "pages.en-zh/common/git-credential.md.ipynb",
-    "cellId": "f16ed2cc",
-    "source": "echo \"{{url=https://example.com}}\" | git credential reject"
   },
   {
     "file": "pages.en-zh/common/git-cvsexportcommit.md.ipynb",
@@ -12888,16 +12333,6 @@
     "file": "pages.en-zh/common/git-flow.md.ipynb",
     "cellId": "7807c195",
     "source": "git flow feature pull origin {{feature}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-for-each-repo.md.ipynb",
-    "cellId": "a49e6e18",
-    "source": "git for-each-repo --config={{maintenance.repo}} {{maintenance run}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-for-each-repo.md.ipynb",
-    "cellId": "d8b82ae7",
-    "source": "git for-each-repo --config={{global_configuration_variable}} {{pull}}"
   },
   {
     "file": "pages.en-zh/common/git-force-clone.md.ipynb",
@@ -13150,16 +12585,6 @@
     "source": "git replace --edit {{object}}"
   },
   {
-    "file": "pages.en-zh/common/git-request-pull.md.ipynb",
-    "cellId": "36cc5776",
-    "source": "git request-pull {{v1.1}} {{https://example.com/project}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-request-pull.md.ipynb",
-    "cellId": "558692a6",
-    "source": "git request-pull {{v0.1}} {{https://example.com/project}} {{foo:bar}}"
-  },
-  {
     "file": "pages.en-zh/common/git-reset-file.md.ipynb",
     "cellId": "fd0a36ba",
     "source": "git reset-file {{path/to/file}}"
@@ -13313,31 +12738,6 @@
     "file": "pages.en-zh/common/git-standup.md.ipynb",
     "cellId": "bf36d4dd",
     "source": "git standup -a all -d {{10}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-subtree.md.ipynb",
-    "cellId": "29022873",
-    "source": "git subtree add --prefix={{path/to/directory/}} --squash {{repository_url}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-subtree.md.ipynb",
-    "cellId": "1c3525b9",
-    "source": "git subtree pull --prefix={{path/to/directory/}} {{repository_url}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-subtree.md.ipynb",
-    "cellId": "8dacc8e3",
-    "source": "git subtree merge --prefix={{path/to/directory/}} --squash {{repository_url}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-subtree.md.ipynb",
-    "cellId": "b9f39afe",
-    "source": "git subtree push --prefix={{path/to/directory/}} {{repository_url}} {{branch_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/git-subtree.md.ipynb",
-    "cellId": "c96797fc",
-    "source": "git subtree split --prefix={{path/to/directory/}} {{repository_url}} -b {{branch_name}}"
   },
   {
     "file": "pages.en-zh/common/git-summary.md.ipynb",
@@ -13683,26 +13083,6 @@
     "file": "pages.en-zh/common/glances.md.ipynb",
     "cellId": "f72d3a2d",
     "source": "glances -c {{hostname}}"
-  },
-  {
-    "file": "pages.en-zh/common/glib-compile-resources.md.ipynb",
-    "cellId": "b015ba3b",
-    "source": "glib-compile-resources {{file.gresource.xml}}"
-  },
-  {
-    "file": "pages.en-zh/common/glib-compile-resources.md.ipynb",
-    "cellId": "20ac5f95",
-    "source": "glib-compile-resources --generate-source {{file.gresource.xml}}"
-  },
-  {
-    "file": "pages.en-zh/common/glib-compile-resources.md.ipynb",
-    "cellId": "022e68a9",
-    "source": "glib-compile-resources --generate --target={{file.ext}} {{file.gresource.xml}}"
-  },
-  {
-    "file": "pages.en-zh/common/glib-compile-resources.md.ipynb",
-    "cellId": "b74cb250",
-    "source": "glib-compile-resources --generate-dependencies {{file.gresource.xml}}"
   },
   {
     "file": "pages.en-zh/common/glow.md.ipynb",
@@ -14270,46 +13650,6 @@
     "source": "gpg-zip --list-archive {{path/to/archive.gpg}}"
   },
   {
-    "file": "pages.en-zh/common/gpgconf.md.ipynb",
-    "cellId": "3405ac84",
-    "source": "gpgconf --list-options {{component}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgconf.md.ipynb",
-    "cellId": "ac868460",
-    "source": "gpgconf --reload {{component}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "175a782c",
-    "source": "gpgv {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "916da368",
-    "source": "gpgv {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "22428c00",
-    "source": "gpgv {{path/to/signature}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "50646e08",
-    "source": "gpgv {{path/to/signature}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "cdbcc2ff",
-    "source": "gpgv --keyring {{./alice.keyring}} {{path/to/signature}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/gpgv.md.ipynb",
-    "cellId": "d9669543",
-    "source": "gpgv --keyring {{path/to/keyring_file}} {{path/to/signature}} {{path/to/file}}"
-  },
-  {
     "file": "pages.en-zh/common/gprbuild.md.ipynb",
     "cellId": "0721ff21",
     "source": "gprbuild -P{{project_name}}"
@@ -14343,36 +13683,6 @@
     "file": "pages.en-zh/common/grap.md.ipynb",
     "cellId": "0c3c1e55",
     "source": "grap {{path/to/input.grap}} | pic -T {{pdf}} | groff -{{me}} -T {{pdf}} > {{path/to/output.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "0dfe95e0",
-    "source": " grex {{space_separated_strings}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "a7038582",
-    "source": "grex -i {{space_separated_strings}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "814241b6",
-    "source": "grex -d {{space_separated_strings}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "4573b8b7",
-    "source": "grex -w {{space_separated_strings}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "d091b544",
-    "source": "grex -s {{space_separated_strings}}"
-  },
-  {
-    "file": "pages.en-zh/common/grex.md.ipynb",
-    "cellId": "c7c09b8a",
-    "source": "grex -r {{space_separated_strings}}"
   },
   {
     "file": "pages.en-zh/common/grip.md.ipynb",
@@ -15476,16 +14786,6 @@
   },
   {
     "file": "pages.en-zh/common/htpasswd.md.ipynb",
-    "cellId": "3ff9c66a",
-    "source": "htpasswd -b {{path/to/file}} {{username}} {{password}}"
-  },
-  {
-    "file": "pages.en-zh/common/htpasswd.md.ipynb",
-    "cellId": "d12bdfed",
-    "source": "htpasswd -D {{path/to/file}} {{username}}"
-  },
-  {
-    "file": "pages.en-zh/common/htpasswd.md.ipynb",
     "cellId": "462ee389",
     "source": "htpasswd -v {{path/to/file}} {{username}}"
   },
@@ -16450,21 +15750,6 @@
     "source": "java -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=*:5005 -jar {{文件名.jar}}"
   },
   {
-    "file": "pages.en-zh/common/javap.md.ipynb",
-    "cellId": "b44933f6",
-    "source": "javap {{path/to/file.class}}"
-  },
-  {
-    "file": "pages.en-zh/common/javap.md.ipynb",
-    "cellId": "46bc2b24",
-    "source": "javap {{path/to/file1.class path/to/file2.class ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/javap.md.ipynb",
-    "cellId": "595872d2",
-    "source": "javap java.{{package}}.{{class}}"
-  },
-  {
     "file": "pages.en-zh/common/jc.md.ipynb",
     "cellId": "27c0824e",
     "source": "{{ifconfig}} | jc {{--ifconfig}}"
@@ -16903,31 +16188,6 @@
     "file": "pages.en-zh/common/jrnl.md.ipynb",
     "cellId": "07c9fb06",
     "source": "jrnl {{@texas}} -and {{@history}} --edit"
-  },
-  {
-    "file": "pages.en-zh/common/json5.md.ipynb",
-    "cellId": "ca4decaf",
-    "source": "echo {{input}} | json5"
-  },
-  {
-    "file": "pages.en-zh/common/json5.md.ipynb",
-    "cellId": "e1b2b4e2",
-    "source": "json5 {{path/to/input_file.json5}}"
-  },
-  {
-    "file": "pages.en-zh/common/json5.md.ipynb",
-    "cellId": "e487a1af",
-    "source": "json5 {{path/to/input_file.json5}} --out-file {{path/to/output_file.json}}"
-  },
-  {
-    "file": "pages.en-zh/common/json5.md.ipynb",
-    "cellId": "b356b6f3",
-    "source": "json5 {{path/to/input_file.json5}} --validate"
-  },
-  {
-    "file": "pages.en-zh/common/json5.md.ipynb",
-    "cellId": "f3df84c7",
-    "source": "json5 --space {{indent_amount}}"
   },
   {
     "file": "pages.en-zh/common/jstack.md.ipynb",
@@ -18315,21 +17575,6 @@
     "source": "?{{something}}"
   },
   {
-    "file": "pages.en-zh/common/lex.md.ipynb",
-    "cellId": "22fe957e",
-    "source": "lex {{analyzer.l}}"
-  },
-  {
-    "file": "pages.en-zh/common/lex.md.ipynb",
-    "cellId": "be5bf419",
-    "source": "lex {{analyzer.l}} --outfile {{analyzer.c}}"
-  },
-  {
-    "file": "pages.en-zh/common/lex.md.ipynb",
-    "cellId": "0e5c66b0",
-    "source": "cc {{path/to/lex.yy.c}} --output {{executable}}"
-  },
-  {
     "file": "pages.en-zh/common/license.md.ipynb",
     "cellId": "262d3e73",
     "source": "license {{license_name}}"
@@ -18433,11 +17678,6 @@
     "file": "pages.en-zh/common/lilypond.md.ipynb",
     "cellId": "a79790ea",
     "source": "lilypond --output={{path/to/output_file}} {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/link.md.ipynb",
-    "cellId": "31d6a775",
-    "source": "link {{path/to/existing_file}} {{path/to/new_file}}"
   },
   {
     "file": "pages.en-zh/common/linkchecker.md.ipynb",
@@ -19700,11 +18940,6 @@
     "source": "mkdocs new {{project_name}}"
   },
   {
-    "file": "pages.en-zh/common/mkfifo.md.ipynb",
-    "cellId": "fa401ff2",
-    "source": "mkfifo {{path/to/pipe}}"
-  },
-  {
     "file": "pages.en-zh/common/mktorrent.md.ipynb",
     "cellId": "9c353e32",
     "source": "mktorrent -a {{tracker_announce_url}} -l {{21}} -o {{path/to/example.torrent}} {{path/to/file_or_directory}}"
@@ -19748,31 +18983,6 @@
     "file": "pages.en-zh/common/mkvmerge.md.ipynb",
     "cellId": "062d8282",
     "source": "mkvmerge --output {{path/to/output.mkv}} {{path/to/file.mkv}} {{path/to/subs.srt}}"
-  },
-  {
-    "file": "pages.en-zh/common/mlr.md.ipynb",
-    "cellId": "54764d8b",
-    "source": "mlr --icsv --opprint cat {{example.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/mlr.md.ipynb",
-    "cellId": "665a53ee",
-    "source": "mlr --icsv --opprint sort -f {{field}} {{example.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/mlr.md.ipynb",
-    "cellId": "2014e287",
-    "source": "mlr --icsv --opprint sort -nr {{field}} {{example.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/mlr.md.ipynb",
-    "cellId": "35fffb22",
-    "source": "mlr --icsv --ojson put '${{newField1}} = ${{oldFieldA}}/${{oldFieldB}}' {{example.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/mlr.md.ipynb",
-    "cellId": "90708059",
-    "source": "mlr --prepipe 'gunzip' --csv filter -S '${{fieldName}} =~ \"{{regular_expression}}\"' {{example.csv.gz}}"
   },
   {
     "file": "pages.en-zh/common/mmdc.md.ipynb",
@@ -21465,11 +20675,6 @@
     "source": "ngs {{path/to/script.ngs}}"
   },
   {
-    "file": "pages.en-zh/common/nice.md.ipynb",
-    "cellId": "a2a295fe",
-    "source": "nice -n {{niceness_value}} {{command}}"
-  },
-  {
     "file": "pages.en-zh/common/nikto.md.ipynb",
     "cellId": "3d11e190",
     "source": "perl nikto.pl -h {{192.168.0.1}}"
@@ -21818,26 +21023,6 @@
     "file": "pages.en-zh/common/nodenv.md.ipynb",
     "cellId": "325b6c75",
     "source": "nodenv which {{command}}"
-  },
-  {
-    "file": "pages.en-zh/common/nohup.md.ipynb",
-    "cellId": "c2b16437",
-    "source": "nohup {{command}} {{argument1 argument2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/nohup.md.ipynb",
-    "cellId": "07779824",
-    "source": "nohup {{command}} {{argument1 argument2 ...}} &"
-  },
-  {
-    "file": "pages.en-zh/common/nohup.md.ipynb",
-    "cellId": "08898485",
-    "source": "nohup {{path/to/script.sh}} &"
-  },
-  {
-    "file": "pages.en-zh/common/nohup.md.ipynb",
-    "cellId": "5c9e3d4e",
-    "source": "nohup {{command}} {{argument1 argument2 ...}} > {{path/to/output_file}} &"
   },
   {
     "file": "pages.en-zh/common/nokogiri.md.ipynb",
@@ -23376,23 +22561,8 @@
   },
   {
     "file": "pages.en-zh/common/pathchk.md.ipynb",
-    "cellId": "24ff8c7c",
-    "source": "pathchk {{path1 path2 …}}"
-  },
-  {
-    "file": "pages.en-zh/common/pathchk.md.ipynb",
-    "cellId": "c4db22c1",
-    "source": "pathchk -p {{path1 path2 …}}"
-  },
-  {
-    "file": "pages.en-zh/common/pathchk.md.ipynb",
     "cellId": "42062b44",
     "source": "pathchk --portability {{path1 path2 …}}"
-  },
-  {
-    "file": "pages.en-zh/common/pathchk.md.ipynb",
-    "cellId": "b25cb13d",
-    "source": "pathchk -P {{path1 path2 …}}"
   },
   {
     "file": "pages.en-zh/common/pdf-parser.md.ipynb",
@@ -23418,76 +22588,6 @@
     "file": "pages.en-zh/common/pdffonts.md.ipynb",
     "cellId": "0cc243ec",
     "source": "pdffonts -locPS {{path/to/file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "92c131c5",
-    "source": "pdfgrep {{pattern}} {{file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "6a755cf6",
-    "source": "pdfgrep {{关键词}} {{文件.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "6fb8b636",
-    "source": "pdfgrep --with-filename --page-number {{pattern}} {{file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "e96cb399",
-    "source": "pdfgrep --with-filename --page-number {{关键词}} {{文件.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "af318bd5",
-    "source": "pdfgrep --max-count {{3}} --ignore-case {{'^foo'}} {{file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "b2bb41bd",
-    "source": "pdfgrep --max-count {{3}} --ignore-case {{'^foo'}} {{文件.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "2f1facf2",
-    "source": "pdfgrep --recursive {{pattern}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "78913507",
-    "source": "pdfgrep --recursive {{关键词}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "4da5653b",
-    "source": "pdfgrep --recursive --include {{'*book.pdf'}} {{pattern}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfgrep.md.ipynb",
-    "cellId": "33114cdd",
-    "source": "pdfgrep --recursive --include {{'*book.pdf'}} {{关键词}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfimages.md.ipynb",
-    "cellId": "3cb12cf1",
-    "source": "pdfimages -png {{path/to/file.pdf}} {{filename_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfimages.md.ipynb",
-    "cellId": "8e4f3f6d",
-    "source": "pdfimages -f {{3}} -l {{5}} {{path/to/file.pdf}} {{filename_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfimages.md.ipynb",
-    "cellId": "68361abf",
-    "source": "pdfimages -p {{path/to/file.pdf}} {{filename_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfimages.md.ipynb",
-    "cellId": "675318c4",
-    "source": "pdfimages -list {{path/to/file.pdf}}"
   },
   {
     "file": "pages.en-zh/common/pdfjam.md.ipynb",
@@ -23565,21 +22665,6 @@
     "source": "pdfposter --scale 2 {{input_file.pdf}} {{output_file.pdf}}"
   },
   {
-    "file": "pages.en-zh/common/pdfseparate.md.ipynb",
-    "cellId": "a9c02471",
-    "source": "pdfseparate {{path/to/source_filename.pdf}} {{path/to/destination_filename-%d.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfseparate.md.ipynb",
-    "cellId": "48938e48",
-    "source": "pdfseparate -f {{3}} {{path/to/source_filename.pdf}} {{path/to/destination_filename-%d.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfseparate.md.ipynb",
-    "cellId": "c9f7263b",
-    "source": "pdfseparate -l {{10}} {{path/to/source_filename.pdf}} {{path/to/destination_filename-%d.pdf}}"
-  },
-  {
     "file": "pages.en-zh/common/pdftex.md.ipynb",
     "cellId": "3cbddd7c",
     "source": "pdftex {{source.tex}}"
@@ -23618,16 +22703,6 @@
     "file": "pages.en-zh/common/pdftk.md.ipynb",
     "cellId": "c8ccde5c",
     "source": "pdftk {{input.pdf}} cat {{1-2 3east 4-end}} output {{output.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfunite.md.ipynb",
-    "cellId": "8122612d",
-    "source": "pdfunite {{path/to/fileA.pdf}} {{path/to/fileB.pdf}} {{path/to/merged_output.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdfunite.md.ipynb",
-    "cellId": "382b280c",
-    "source": "pdfunite {{path/to/directory/*.pdf}} {{path/to/merged_output.pdf}}"
   },
   {
     "file": "pages.en-zh/common/peco.md.ipynb",
@@ -25035,16 +24110,6 @@
     "source": "pixterm -m {{000000}} -d 2 {{path/to/file}}"
   },
   {
-    "file": "pages.en-zh/common/pkg-config.md.ipynb",
-    "cellId": "cbc0a387",
-    "source": "pkg-config --libs {{library1 library2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/pkg-config.md.ipynb",
-    "cellId": "9521d245",
-    "source": "pkg-config --cflags --libs {{library1 library2 ...}}"
-  },
-  {
     "file": "pages.en-zh/common/pkill.md.ipynb",
     "cellId": "3101019c",
     "source": "pkill \"{{process_name}}\""
@@ -25168,36 +24233,6 @@
     "file": "pages.en-zh/common/pm2.md.ipynb",
     "cellId": "3cf19498",
     "source": "pm2 restart {{application_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "53a36345",
-    "source": "pngcheck {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "a822894b",
-    "source": "pngcheck -c {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "b8758999",
-    "source": "pngcheck -cvt {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "606835c1",
-    "source": "cat {{path/to/image.png}} | pngcheck -cvt"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "b3414847",
-    "source": "pngcheck -s {{image.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/pngcheck.md.ipynb",
-    "cellId": "06ded2c4",
-    "source": "pngcheck -x {{image.png}}"
   },
   {
     "file": "pages.en-zh/common/pngcrush.md.ipynb",
@@ -25765,26 +24800,6 @@
     "source": "pt --depth={{2}} -e '{{^ba[rz]*$}}'"
   },
   {
-    "file": "pages.en-zh/common/ptargrep.md.ipynb",
-    "cellId": "2a55aea0",
-    "source": "ptargrep \"{{search_pattern}}\" {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/ptargrep.md.ipynb",
-    "cellId": "f192bcab",
-    "source": "ptargrep \"{{search_pattern}}\" {{path/to/file1}} {{path/to/file2}} {{path/to/file3}}"
-  },
-  {
-    "file": "pages.en-zh/common/ptargrep.md.ipynb",
-    "cellId": "fd29bae5",
-    "source": "ptargrep --basename \"{{search_pattern}}\" {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/ptargrep.md.ipynb",
-    "cellId": "3070bf36",
-    "source": "ptargrep --ignore-case \"{{search_pattern}}\" {{path/to/file}}"
-  },
-  {
     "file": "pages.en-zh/common/ptpython.md.ipynb",
     "cellId": "a3e4c0ce",
     "source": "ptpython {{path/to/file.py}}"
@@ -26330,26 +25345,6 @@
     "source": "pyflakes iterSourceCode {{path/to/directory_1}} {{path/to/directory_2}}"
   },
   {
-    "file": "pages.en-zh/common/pygmentize.md.ipynb",
-    "cellId": "830fba95",
-    "source": "pygmentize {{file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pygmentize.md.ipynb",
-    "cellId": "0cbff949",
-    "source": "pygmentize -l {{javascript}} {{input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/pygmentize.md.ipynb",
-    "cellId": "4a1c8704",
-    "source": "pygmentize -f html -o {{output_file.html}} {{input_file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pygmentize.md.ipynb",
-    "cellId": "1d98a0cf",
-    "source": "pygmentize -f html -O \"full,linenos=True\" -o {{output_file.html}} {{input_file}}"
-  },
-  {
     "file": "pages.en-zh/common/pyinfra.md.ipynb",
     "cellId": "c1055d0f",
     "source": "pyinfra {{target_ip_address}} exec -- {{command_name_and_arguments}}"
@@ -26368,21 +25363,6 @@
     "file": "pages.en-zh/common/pyinfra.md.ipynb",
     "cellId": "0012ee6c",
     "source": "pyinfra @docker/{{container}} {{path/to/deploy.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pylint.md.ipynb",
-    "cellId": "4851516d",
-    "source": "pylint {{path/to/file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pylint.md.ipynb",
-    "cellId": "db37b3f4",
-    "source": "pylint --rcfile {{path/to/pylintrc}} {{path/to/file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pylint.md.ipynb",
-    "cellId": "78db129b",
-    "source": "pylint --disable {{C,W,no-error,design}} {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/pypy.md.ipynb",
@@ -26413,21 +25393,6 @@
     "file": "pages.en-zh/common/pypy.md.ipynb",
     "cellId": "cb7875ac",
     "source": "pypy -m pdb {{path/to/file.py}}"
-  },
-  {
-    "file": "pages.en-zh/common/pytest.md.ipynb",
-    "cellId": "8dd1d177",
-    "source": "pytest {{path/to/test_file1.py path/to/test_file2.py ...}}"
-  },
-  {
-    "file": "pages.en-zh/common/pytest.md.ipynb",
-    "cellId": "89bacce4",
-    "source": "pytest -k {{expression}}"
-  },
-  {
-    "file": "pages.en-zh/common/pytest.md.ipynb",
-    "cellId": "be89327c",
-    "source": "pytest -m {{marker_name1 and not marker_name2}}"
   },
   {
     "file": "pages.en-zh/common/python.md.ipynb",
@@ -26658,36 +25623,6 @@
     "file": "pages.en-zh/common/qpdf.md.ipynb",
     "cellId": "f12566e1",
     "source": "qpdf --password={{password}} --decrypt {{input.pdf}} {{output.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/qr.md.ipynb",
-    "cellId": "22f277ac",
-    "source": "echo \"{{data}}\" | qr"
-  },
-  {
-    "file": "pages.en-zh/common/qr.md.ipynb",
-    "cellId": "b8220d93",
-    "source": "echo \"{{data}}\" | qr --error-correction={{L|M|Q|H}}"
-  },
-  {
-    "file": "pages.en-zh/common/qrencode.md.ipynb",
-    "cellId": "07815760",
-    "source": "qrencode -o {{path/to/output_file.png}} {{string}}"
-  },
-  {
-    "file": "pages.en-zh/common/qrencode.md.ipynb",
-    "cellId": "739877fd",
-    "source": "qrencode -o {{path/to/output_file.png}} -r {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/qrencode.md.ipynb",
-    "cellId": "e30bf2e3",
-    "source": "qrencode -t ansiutf8 {{string}}"
-  },
-  {
-    "file": "pages.en-zh/common/qrencode.md.ipynb",
-    "cellId": "23b82c92",
-    "source": "echo {{string}} | qrencode -t ansiutf8"
   },
   {
     "file": "pages.en-zh/common/qtcreator.md.ipynb",
@@ -28580,26 +27515,6 @@
     "source": "script -q {{logfile.log}}"
   },
   {
-    "file": "pages.en-zh/common/sd.md.ipynb",
-    "cellId": "3c33e495",
-    "source": "{{echo 'lorem ipsum 23   '}} | sd '\\s+$' ''"
-  },
-  {
-    "file": "pages.en-zh/common/sd.md.ipynb",
-    "cellId": "3dea06a6",
-    "source": "{{echo 'cargo +nightly watch'}} | sd '(\\w+)\\s+\\+(\\w+)\\s+(\\w+)' 'cmd: $1, channel: $2, subcmd: $3'"
-  },
-  {
-    "file": "pages.en-zh/common/sd.md.ipynb",
-    "cellId": "19f31569",
-    "source": "sd -p {{'window.fetch'}} {{'fetch'}} {{path/to/file.js}}"
-  },
-  {
-    "file": "pages.en-zh/common/sd.md.ipynb",
-    "cellId": "c6f8be49",
-    "source": "sd {{'from \"react\"'}} {{'from \"preact\"'}} \"$(find . -type f)\""
-  },
-  {
     "file": "pages.en-zh/common/sdcv.md.ipynb",
     "cellId": "e6718ccd",
     "source": "sdcv --use-dict {{dictionary_name}} {{search_term}}"
@@ -28770,21 +27685,6 @@
     "source": "sequelize seed:generate --name {{seed_filename}}"
   },
   {
-    "file": "pages.en-zh/common/serialver.md.ipynb",
-    "cellId": "7b6c1d89",
-    "source": "serialver {{classnames}}"
-  },
-  {
-    "file": "pages.en-zh/common/serialver.md.ipynb",
-    "cellId": "d1586233",
-    "source": "serialver -classpath {{path/to/directory}} {{classname1:classname2:...}}"
-  },
-  {
-    "file": "pages.en-zh/common/serialver.md.ipynb",
-    "cellId": "636080d5",
-    "source": "serialver -Joption {{classnames}}"
-  },
-  {
     "file": "pages.en-zh/common/serve.md.ipynb",
     "cellId": "c6118d54",
     "source": "serve -p {{port}} {{path/to/directory}}"
@@ -28873,16 +27773,6 @@
     "file": "pages.en-zh/common/sftp.md.ipynb",
     "cellId": "7e038a30",
     "source": "get -R {{/path/remote_directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/sh.md.ipynb",
-    "cellId": "8c4821da",
-    "source": "sh -c \"{{command}}\""
-  },
-  {
-    "file": "pages.en-zh/common/sh.md.ipynb",
-    "cellId": "2a5cfcfc",
-    "source": "sh {{path/to/script.sh}}"
   },
   {
     "file": "pages.en-zh/common/shards.md.ipynb",
@@ -29530,16 +28420,6 @@
     "source": "spfquery -ip {{8.8.8.8}} -sender {{sender@example.com}} --debug"
   },
   {
-    "file": "pages.en-zh/common/sphinx-build.md.ipynb",
-    "cellId": "4b946185",
-    "source": "sphinx-build -b {{html|epub|text|latex|man|...}} {{path/to/source_dir}} {{path/to/build_dir}}"
-  },
-  {
-    "file": "pages.en-zh/common/sphinx-build.md.ipynb",
-    "cellId": "ade8c83a",
-    "source": "sphinx-build -b {{html}} {{path/to/docs_dir}} {{path/to/build_dir}}"
-  },
-  {
     "file": "pages.en-zh/common/spicetify.md.ipynb",
     "cellId": "f0a85943",
     "source": "spicetify config {{field}} {{value}}"
@@ -29548,16 +28428,6 @@
     "file": "pages.en-zh/common/spike.md.ipynb",
     "cellId": "334c8b8d",
     "source": "spike new {{project_name}}"
-  },
-  {
-    "file": "pages.en-zh/common/sponge.md.ipynb",
-    "cellId": "f9e29bd0",
-    "source": "cat {{path/to/file}} | sponge -a {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/sponge.md.ipynb",
-    "cellId": "45819899",
-    "source": "grep -v '^{{#}}' {{path/to/file}} | sponge {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/sqlite-utils.md.ipynb",
@@ -31630,26 +30500,6 @@
     "source": "todoist list --filter '(@{{label_name}} | {{today}}) & p{{1}}'"
   },
   {
-    "file": "pages.en-zh/common/tokei.md.ipynb",
-    "cellId": "4041dd0c",
-    "source": "tokei {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/tokei.md.ipynb",
-    "cellId": "c03d6c3d",
-    "source": "tokei {{path/to/directory}} -e {{*.min.js}}"
-  },
-  {
-    "file": "pages.en-zh/common/tokei.md.ipynb",
-    "cellId": "7adac6ba",
-    "source": "tokei {{path/to/directory}} --files"
-  },
-  {
-    "file": "pages.en-zh/common/tokei.md.ipynb",
-    "cellId": "ce9e5e5a",
-    "source": "tokei {{path/to/directory}} -t={{Rust}},{{Markdown}}"
-  },
-  {
     "file": "pages.en-zh/common/topgrade.md.ipynb",
     "cellId": "40ae10ed",
     "source": "topgrade --disable {{operation}}"
@@ -31703,26 +30553,6 @@
     "file": "pages.en-zh/common/tpp.md.ipynb",
     "cellId": "130a37ee",
     "source": "tpp -t {{type}} -o {{path/to/output}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/tput.md.ipynb",
-    "cellId": "fd5f8dcb",
-    "source": "tput cup {{row}} {{column}}"
-  },
-  {
-    "file": "pages.en-zh/common/tput.md.ipynb",
-    "cellId": "cc2b8470",
-    "source": "tput {{setaf|setab}} {{ansi_color_code}}"
-  },
-  {
-    "file": "pages.en-zh/common/tput.md.ipynb",
-    "cellId": "3b275b1e",
-    "source": "tput {{cols|lines|colors}}"
-  },
-  {
-    "file": "pages.en-zh/common/tput.md.ipynb",
-    "cellId": "8adc86aa",
-    "source": "tput {{smam|rmam}}"
   },
   {
     "file": "pages.en-zh/common/traceroute.md.ipynb",
@@ -32448,11 +31278,6 @@
     "file": "pages.en-zh/common/units.md.ipynb",
     "cellId": "327137ff",
     "source": "search {{string}}"
-  },
-  {
-    "file": "pages.en-zh/common/unlink.md.ipynb",
-    "cellId": "e56e7801",
-    "source": "unlink {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/common/unrar.md.ipynb",
@@ -34120,21 +32945,6 @@
     "source": "x_x --delimiter={{';'}} --quotechar={{'|'}} {{file.csv}}"
   },
   {
-    "file": "pages.en-zh/common/xar.md.ipynb",
-    "cellId": "d6b856be",
-    "source": "xar -cf {{archive.xar}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/common/xar.md.ipynb",
-    "cellId": "478540c0",
-    "source": "xar -tf {{archive.xar}}"
-  },
-  {
-    "file": "pages.en-zh/common/xar.md.ipynb",
-    "cellId": "52088b52",
-    "source": "xar -xf {{archive.xar}}"
-  },
-  {
     "file": "pages.en-zh/common/xcaddy.md.ipynb",
     "cellId": "c6f71700",
     "source": "xcaddy build {{version}}"
@@ -34180,31 +32990,6 @@
     "source": "xdelta -e -s {{path/to/old_file}} {{path/to/new_file}} {{path/to/output_file.xdelta}}"
   },
   {
-    "file": "pages.en-zh/common/xe.md.ipynb",
-    "cellId": "b6641a51",
-    "source": "{{arguments_source}} | xe {{command}}"
-  },
-  {
-    "file": "pages.en-zh/common/xe.md.ipynb",
-    "cellId": "a336a93c",
-    "source": "{{arguments_source}} | xe {{command}} {} {{optional_extra_arguments}}"
-  },
-  {
-    "file": "pages.en-zh/common/xe.md.ipynb",
-    "cellId": "f0edc868",
-    "source": "echo -e 'a\\nb' | xe -N{{2}} -s 'echo $2 $1'"
-  },
-  {
-    "file": "pages.en-zh/common/xe.md.ipynb",
-    "cellId": "805e2270",
-    "source": "find . -name {{'*.backup'}} | xe rm -v"
-  },
-  {
-    "file": "pages.en-zh/common/xe.md.ipynb",
-    "cellId": "9892f3fc",
-    "source": "{{arguments_source}} | xe -j {{max-jobs}} {{command}}"
-  },
-  {
     "file": "pages.en-zh/common/xephyr.md.ipynb",
     "cellId": "26e849e1",
     "source": "Xephyr -br -ac -noreset -screen {{800x600}} {{:2}}"
@@ -34238,26 +33023,6 @@
     "file": "pages.en-zh/common/xev.md.ipynb",
     "cellId": "396f02b5",
     "source": "xev -event {{event_category}}"
-  },
-  {
-    "file": "pages.en-zh/common/xgettext.md.ipynb",
-    "cellId": "dabeb4ba",
-    "source": "xgettext {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/xgettext.md.ipynb",
-    "cellId": "5494a323",
-    "source": "xgettext --output {{path/to/output_file}} {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/xgettext.md.ipynb",
-    "cellId": "ef0a2d20",
-    "source": "xgettext --join-existing --output {{path/to/output_file}} {{path/to/input_file}}"
-  },
-  {
-    "file": "pages.en-zh/common/xgettext.md.ipynb",
-    "cellId": "87d2ff44",
-    "source": "xgettext --omit-header {{path/to/input_file}}"
   },
   {
     "file": "pages.en-zh/common/xh.md.ipynb",
@@ -34465,36 +33230,6 @@
     "source": "xprop -id {{0x200007}}"
   },
   {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "a2366e9c",
-    "source": "xsv headers {{path/to/file.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "5ea8ee4f",
-    "source": "xsv count {{path/to/file.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "ba07e647",
-    "source": "xsv stats {{path/to/file.csv}} | xsv table"
-  },
-  {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "50aa1588",
-    "source": "xsv select {{column_a,column_b}} {{path/to/file.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "c32eb335",
-    "source": "xsv sample {{10}} {{path/to/file.csv}}"
-  },
-  {
-    "file": "pages.en-zh/common/xsv.md.ipynb",
-    "cellId": "b38acfd0",
-    "source": "xsv join --no-case {{column_a}} {{path/to/file/a.csv}} {{column_b}} {{path/to/file/b.csv}} | xsv table"
-  },
-  {
     "file": "pages.en-zh/common/xxh.md.ipynb",
     "cellId": "14f729ad",
     "source": "xxh \"{{host}}\""
@@ -34533,11 +33268,6 @@
     "file": "pages.en-zh/common/xxh.md.ipynb",
     "cellId": "56b03b17",
     "source": "xxh \"{{host}}\" ++env {{name}}={{value}}"
-  },
-  {
-    "file": "pages.en-zh/common/xzcmp.md.ipynb",
-    "cellId": "b5e4a8f5",
-    "source": "xzcmp {{path/to/file1}} {{path/to/file2}}"
   },
   {
     "file": "pages.en-zh/common/xzless.md.ipynb",
@@ -34611,18 +33341,8 @@
   },
   {
     "file": "pages.en-zh/common/yapf.md.ipynb",
-    "cellId": "0573d148",
-    "source": "yapf --diff {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/yapf.md.ipynb",
     "cellId": "350d0ccb",
     "source": "yapf --diff --in-place {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/common/yapf.md.ipynb",
-    "cellId": "2b6d8686",
-    "source": "yapf --recursive --in-place --style {{pep8}} --parallel {{path/to/directory}}"
   },
   {
     "file": "pages.en-zh/common/yarn-why.md.ipynb",
@@ -34788,46 +33508,6 @@
     "file": "pages.en-zh/common/youtube-viewer.md.ipynb",
     "cellId": "dac1023d",
     "source": "youtube-viewer -{{7}}"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "d149d835",
-    "source": "yq eval {{path/to/file.yaml}}"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "83e7d155",
-    "source": "yq read {{path/to/file.yaml}} --colors"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "f40419b8",
-    "source": "yq eval '.[0]' {{path/to/file.yaml}}"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "991b2b93",
-    "source": "yq read {{path/to/file.yaml}} '[0]'"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "fedb09c1",
-    "source": "yq eval '.{{key}} = \"{{value}}\"' --inplace {{path/to/file.yaml}}"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "70b04d41",
-    "source": "yq write --inplace {{path/to/file.yaml}} '{{key}}' '{{value}}'"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "6304cd19",
-    "source": "yq eval-all 'select(filename == \"{{path/to/file1.yaml}}\") * select(filename == \"{{path/to/file2.yaml}}\")' {{path/to/file1.yaml}} {{path/to/file2.yaml}}"
-  },
-  {
-    "file": "pages.en-zh/common/yq.md.ipynb",
-    "cellId": "ae2bcccd",
-    "source": "yq merge {{path/to/file1.yaml}} {{path/to/file2.yaml}} --colors"
   },
   {
     "file": "pages.en-zh/common/yt-dlp.md.ipynb",
@@ -35071,16 +33751,6 @@
   },
   {
     "file": "pages.en-zh/common/zipnote.md.ipynb",
-    "cellId": "c66b6d97",
-    "source": "zipnote {{path/to/file.zip}}"
-  },
-  {
-    "file": "pages.en-zh/common/zipnote.md.ipynb",
-    "cellId": "253cec8d",
-    "source": "zipnote {{path/to/file.zip}} > {{path/to/file.txt}}"
-  },
-  {
-    "file": "pages.en-zh/common/zipnote.md.ipynb",
     "cellId": "10b0895a",
     "source": "zipnote -w {{path/to/file.zip}} < {{path/to/file.txt}}"
   },
@@ -35133,16 +33803,6 @@
     "file": "pages.en-zh/common/zola.md.ipynb",
     "cellId": "41fdc6c5",
     "source": "zola build --output-dir {{path/to/output_directory/}}"
-  },
-  {
-    "file": "pages.en-zh/common/zopflipng.md.ipynb",
-    "cellId": "17ac4668",
-    "source": "zopflipng {{input.png}} {{output.png}}"
-  },
-  {
-    "file": "pages.en-zh/common/zopflipng.md.ipynb",
-    "cellId": "a37e9ad8",
-    "source": "zopflipng --prefix={{prefix}} {{image1.png}} {{image2.png}} {{image3.png}}"
   },
   {
     "file": "pages.en-zh/common/zoxide.md.ipynb",
@@ -38113,21 +36773,6 @@
     "file": "pages.en-zh/linux/collectd.md.ipynb",
     "cellId": "81e90995",
     "source": "collectd -P {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/colrm.md.ipynb",
-    "cellId": "5cdc9ae4",
-    "source": "colrm {{1 1}}"
-  },
-  {
-    "file": "pages.en-zh/linux/colrm.md.ipynb",
-    "cellId": "f344c0b6",
-    "source": "colrm {{3}}"
-  },
-  {
-    "file": "pages.en-zh/linux/colrm.md.ipynb",
-    "cellId": "9e561f2c",
-    "source": "colrm {{3 5}}"
   },
   {
     "file": "pages.en-zh/linux/compopt.md.ipynb",
@@ -47101,11 +45746,6 @@
   },
   {
     "file": "pages.en-zh/linux/size.md.ipynb",
-    "cellId": "bcf0ef63",
-    "source": "size {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/size.md.ipynb",
     "cellId": "953304f9",
     "source": "size {{-o|--radix=8}} {{path/to/file}}"
   },
@@ -47113,11 +45753,6 @@
     "file": "pages.en-zh/linux/size.md.ipynb",
     "cellId": "040d40cf",
     "source": "size {{-d|--radix=10}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/size.md.ipynb",
-    "cellId": "322405db",
-    "source": "size {{-x|--radix=16}} {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/linux/slapt-get.md.ipynb",
@@ -47611,16 +46246,6 @@
   },
   {
     "file": "pages.en-zh/linux/strip.md.ipynb",
-    "cellId": "01b4cedf",
-    "source": "strip {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/strip.md.ipynb",
-    "cellId": "b7931450",
-    "source": "strip {{path/to/input_file}} -o {{path/to/output_file}}"
-  },
-  {
-    "file": "pages.en-zh/linux/strip.md.ipynb",
     "cellId": "f06a4eea",
     "source": "strip --strip-debug {{path/to/file.o}}"
   },
@@ -47903,16 +46528,6 @@
     "file": "pages.en-zh/linux/telinit.md.ipynb",
     "cellId": "880f567e",
     "source": "telinit --no-wall {{value}}"
-  },
-  {
-    "file": "pages.en-zh/linux/tic.md.ipynb",
-    "cellId": "02db1db8",
-    "source": "tic -xe {{terminal}} {{path/to/terminal.info}}"
-  },
-  {
-    "file": "pages.en-zh/linux/tic.md.ipynb",
-    "cellId": "af91f92e",
-    "source": "tic -c {{path/to/terminal.info}}"
   },
   {
     "file": "pages.en-zh/linux/timedatectl.md.ipynb",
@@ -48353,26 +46968,6 @@
     "file": "pages.en-zh/linux/ufw.md.ipynb",
     "cellId": "3a5daeaf",
     "source": "ufw delete {{rule_number}}"
-  },
-  {
-    "file": "pages.en-zh/linux/ul.md.ipynb",
-    "cellId": "7ffaede3",
-    "source": "ul {{file.txt}}"
-  },
-  {
-    "file": "pages.en-zh/linux/ul.md.ipynb",
-    "cellId": "c38a2f00",
-    "source": "ul {{文件路径}}"
-  },
-  {
-    "file": "pages.en-zh/linux/ul.md.ipynb",
-    "cellId": "5de7eb9b",
-    "source": "ul -i {{file.txt}}"
-  },
-  {
-    "file": "pages.en-zh/linux/ul.md.ipynb",
-    "cellId": "b8d5a667",
-    "source": "ul -i {{文件路径}}"
   },
   {
     "file": "pages.en-zh/linux/unix2dos.md.ipynb",
@@ -49966,18 +48561,8 @@
   },
   {
     "file": "pages.en-zh/linux/zipsplit.md.ipynb",
-    "cellId": "f693e25c",
-    "source": "zipsplit -n {{size}} {{path/to/archive.zip}}"
-  },
-  {
-    "file": "pages.en-zh/linux/zipsplit.md.ipynb",
     "cellId": "f097085b",
     "source": "zipsplit -p -n {{size}} {{path/to/archive.zip}}"
-  },
-  {
-    "file": "pages.en-zh/linux/zipsplit.md.ipynb",
-    "cellId": "dcffa759",
-    "source": "zipsplit -b {{archive}} -n {{size}} {{path/to/archive.zip}}"
   },
   {
     "file": "pages.en-zh/linux/zramctl.md.ipynb",
@@ -50170,66 +48755,6 @@
     "source": "cat -u {{/dev/tty12}} > {{/dev/tty13}}"
   },
   {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "306c6ae9",
-    "source": "chflags {{hidden}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "793d6b9e",
-    "source": "chflags {{hidden}} {{文件路径}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "ae9db4a3",
-    "source": "chflags {{nohidden}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "549e5565",
-    "source": "chflags {{hidden}} {{文件路径}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "8466030c",
-    "source": "chflags -R {{uchg}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "3fd35461",
-    "source": "chflags -R {{uchg}} {{文件夹路径}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "7e56fb70",
-    "source": "chflags -R {{nouchg}} {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/chflags.md.ipynb",
-    "cellId": "e1c0ca8a",
-    "source": "chflags -R {{nouchg}} {{文件夹路径}}"
-  },
-  {
-    "file": "pages.en-zh/osx/codesign.md.ipynb",
-    "cellId": "ce748409",
-    "source": "codesign --sign \"{{My Company Name}}\" {{path/to/App.app}}"
-  },
-  {
-    "file": "pages.en-zh/osx/codesign.md.ipynb",
-    "cellId": "7132d10e",
-    "source": "codesign -s \"{{公司名称}}\" {{路径 / 应用名.app}}"
-  },
-  {
-    "file": "pages.en-zh/osx/codesign.md.ipynb",
-    "cellId": "312b1f50",
-    "source": "codesign --verify {{path/to/App.app}}"
-  },
-  {
-    "file": "pages.en-zh/osx/codesign.md.ipynb",
-    "cellId": "c8176a98",
-    "source": "codesign -v {{路径 / 应用名.app}}"
-  },
-  {
     "file": "pages.en-zh/osx/cot.md.ipynb",
     "cellId": "b11516b2",
     "source": "cot {{path/to/file1 path/to/file2 ...}}"
@@ -50330,36 +48855,6 @@
     "source": "diskutil eject {{/dev/ 光驱文件名}}"
   },
   {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "75cf1bf5",
-    "source": "dot_clean {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "369aec87",
-    "source": "dot_clean -f {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "29c6ea94",
-    "source": "dot_clean -m {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "fe37e3e1",
-    "source": "dot_clean -n {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "dbbafb92",
-    "source": "dot_clean -s {{path/to/directory}}"
-  },
-  {
-    "file": "pages.en-zh/osx/dot_clean.md.ipynb",
-    "cellId": "21ccd96b",
-    "source": "dot_clean -v {{path/to/directory}}"
-  },
-  {
     "file": "pages.en-zh/osx/duti.md.ipynb",
     "cellId": "bc7c2347",
     "source": "duti -s {{com.apple.Safari}} {{public.html}} all"
@@ -50388,36 +48883,6 @@
     "file": "pages.en-zh/osx/duti.md.ipynb",
     "cellId": "c4a845fb",
     "source": "duti -s {{com.apple.Finder}} {{ftp}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "d4ae7ae5",
-    "source": "duti -x {{ext}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "5d04e6eb",
-    "source": "duti -x {{ext}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "4c8fffcc",
-    "source": "duti -d {{uti}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "417cf6a2",
-    "source": "duti -d {{uti}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "d3460a08",
-    "source": "duti -l {{uti}}"
-  },
-  {
-    "file": "pages.en-zh/osx/duti.md.ipynb",
-    "cellId": "e5b22d61",
-    "source": "duti -l {{uti}}"
   },
   {
     "file": "pages.en-zh/osx/emond.md.ipynb",
@@ -50625,26 +49090,6 @@
     "source": "launchctl stop {{我的脚本}}"
   },
   {
-    "file": "pages.en-zh/osx/lipo.md.ipynb",
-    "cellId": "58f16e06",
-    "source": "lipo {{path/to/binary.x86_64}} {{path/to/binary.arm64e}} -create -output {{path/to/binary}}"
-  },
-  {
-    "file": "pages.en-zh/osx/lipo.md.ipynb",
-    "cellId": "01841f4e",
-    "source": "lipo {{path/to/binary}} -archs"
-  },
-  {
-    "file": "pages.en-zh/osx/lipo.md.ipynb",
-    "cellId": "5b219d82",
-    "source": "lipo {{path/to/binary}} -detailed_info"
-  },
-  {
-    "file": "pages.en-zh/osx/lipo.md.ipynb",
-    "cellId": "a533b8cc",
-    "source": "lipo {{path/to/binary}} -thin {{arm64e}} -output {{path/to/binary.arm64e}}"
-  },
-  {
     "file": "pages.en-zh/osx/lldb.md.ipynb",
     "cellId": "d9c46b4c",
     "source": "lldb \"{{executable}}\""
@@ -50711,23 +49156,8 @@
   },
   {
     "file": "pages.en-zh/osx/look.md.ipynb",
-    "cellId": "71dce7fe",
-    "source": "look {{prefix}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/look.md.ipynb",
-    "cellId": "2798f94b",
-    "source": "look {{前缀}} {{文件}}"
-  },
-  {
-    "file": "pages.en-zh/osx/look.md.ipynb",
     "cellId": "9fc03418",
     "source": "look --ignore-case {{prefix}} {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/look.md.ipynb",
-    "cellId": "6cbed02f",
-    "source": "look -f {{前缀}} {{文件}}"
   },
   {
     "file": "pages.en-zh/osx/mas.md.ipynb",
@@ -50808,16 +49238,6 @@
     "file": "pages.en-zh/osx/mdfind.md.ipynb",
     "cellId": "3736a895",
     "source": "mdfind -onlyin {{目录}} {{字符串}}"
-  },
-  {
-    "file": "pages.en-zh/osx/mdls.md.ipynb",
-    "cellId": "b80e01cd",
-    "source": "mdls {{path/to/file}}"
-  },
-  {
-    "file": "pages.en-zh/osx/mdls.md.ipynb",
-    "cellId": "1b6f3e1f",
-    "source": "mdls -name {{attribute}} {{path/to/file}}"
   },
   {
     "file": "pages.en-zh/osx/mdutil.md.ipynb",
@@ -51013,66 +49433,6 @@
     "file": "pages.en-zh/osx/opensnoop.md.ipynb",
     "cellId": "4779cdaf",
     "source": "sudo opensnoop -f {{路径 / 文件}}"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "05b5fe44",
-    "source": "osascript -e \"{{say 'Hello world'}}\""
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "a0e2c0d2",
-    "source": "osascript -e '{{say \"你好世界\"}}'"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "6e60da6a",
-    "source": "osascript -e \"{{say 'Hello'}}\" -e \"{{say 'world'}}\""
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "827c6fd9",
-    "source": "osascript -e '{{say \"你好\"}}' -e '{{say \"世界\"}}'"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "a36604f0",
-    "source": "osascript {{path/to/apple.scpt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "15fbb3b9",
-    "source": "osascript {{目录 / 脚本文件.scpt}}"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "625e96ad",
-    "source": "osascript -e 'id of app \"{{Application}}\"'"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "404b804a",
-    "source": "osascript -e 'id of app \"{{应用程序名}}\"'"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "2cb43080",
-    "source": "osascript -l JavaScript -e \"{{console.log('Hello world');}}\""
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "b8dc3143",
-    "source": "osascript -l JavaScript -e '{{console.log(\"你好世界！\");}}'"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "35726ce8",
-    "source": "osascript -l JavaScript {{path/to/script.js}}"
-  },
-  {
-    "file": "pages.en-zh/osx/osascript.md.ipynb",
-    "cellId": "440abffb",
-    "source": "osascript -l JavaScript {{路径 / 文件名.js}}"
   },
   {
     "file": "pages.en-zh/osx/pbcopy.md.ipynb",
@@ -51430,21 +49790,6 @@
     "source": "security remove-trusted-cert {{path/to/ca-cert.pem}}"
   },
   {
-    "file": "pages.en-zh/osx/setfile.md.ipynb",
-    "cellId": "521243fa",
-    "source": "setfile -d \"{{MM/DD/YYYY HH:MM:SS}}\" {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/osx/setfile.md.ipynb",
-    "cellId": "e2383fc6",
-    "source": "setfile -m \"{{MM/DD/YYYY HH:MM:SS}}\" {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
-    "file": "pages.en-zh/osx/setfile.md.ipynb",
-    "cellId": "081412bb",
-    "source": "setfile -P -m \"{{MM/DD/YYYY HH:MM:SS}}\" {{path/to/file1 path/to/file2 ...}}"
-  },
-  {
     "file": "pages.en-zh/osx/shortcuts.md.ipynb",
     "cellId": "e5e78223",
     "source": "shortcuts run \"{{Count holidays}}\""
@@ -51620,11 +49965,6 @@
     "source": "top -user {{用户名}}"
   },
   {
-    "file": "pages.en-zh/osx/vm_stat.md.ipynb",
-    "cellId": "ca712ea5",
-    "source": "vm_stat -c {{5}} {{2}}"
-  },
-  {
     "file": "pages.en-zh/osx/vpnd.md.ipynb",
     "cellId": "8a8d6270",
     "source": "vpnd -i {{server_id}}"
@@ -51725,26 +50065,6 @@
     "source": "xcodebuild -target {{目标名}} -configuration {{配置名}} clean build SYMROOT={{SYMROOT_路径}}"
   },
   {
-    "file": "pages.en-zh/osx/xcrun.md.ipynb",
-    "cellId": "fe894a3e",
-    "source": "xcrun {{tool}} {{arguments}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xcrun.md.ipynb",
-    "cellId": "1110491e",
-    "source": "xcrun {{tool}} {{arguments}} --verbose"
-  },
-  {
-    "file": "pages.en-zh/osx/xcrun.md.ipynb",
-    "cellId": "13a8fac9",
-    "source": "xcrun --sdk {{sdk_name}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xcrun.md.ipynb",
-    "cellId": "ab6f7a44",
-    "source": "xcrun --toolchain {{name}}"
-  },
-  {
     "file": "pages.en-zh/osx/xctool.md.ipynb",
     "cellId": "95da4f5f",
     "source": "xctool -project {{YourProject.xcodeproj}} -scheme {{YourScheme}} build"
@@ -51808,71 +50128,6 @@
     "file": "pages.en-zh/osx/xip.md.ipynb",
     "cellId": "ebeb2a79",
     "source": "xip --expand {{path/to/file.xip}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xml2man.md.ipynb",
-    "cellId": "8e1e8de2",
-    "source": "xml2man {{path/to/command.mxml}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xml2man.md.ipynb",
-    "cellId": "dda6bb02",
-    "source": "xml2man {{path/to/service.mxml}} {{path/to/service.7}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xml2man.md.ipynb",
-    "cellId": "4ea30ee1",
-    "source": "xml2man -f {{path/to/function.mxml}} {{path/to/function.3}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xsltproc.md.ipynb",
-    "cellId": "0363dd85",
-    "source": "xsltproc --output {{output.html}} {{stylesheet.xslt}} {{xmlfile.xml}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xsltproc.md.ipynb",
-    "cellId": "69457e50",
-    "source": "xsltproc --output {{输出.html}} {{样式表.xslt}} {{xml 文件.xml}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xsltproc.md.ipynb",
-    "cellId": "088b206b",
-    "source": "xsltproc --output {{output.html}} --stringparam \"{{name}}\" \"{{value}}\" {{stylesheet.xslt}} {{xmlfile.xml}}"
-  },
-  {
-    "file": "pages.en-zh/osx/xsltproc.md.ipynb",
-    "cellId": "dadae553",
-    "source": "xsltproc --output {{输出.html}} --stringparam {{键名}} {{值}} {{样式表.xslt}} {{xml 文件.xml}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "7cbc3901",
-    "source": "yaa archive -d {{path/to/directory}} -o {{path/to/output.yaa}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "b2121756",
-    "source": "yaa archive -i {{path/to/file}} -o {{path/to/output.yaa}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "8f66bc10",
-    "source": "yaa extract -i {{path/to/archive.yaa}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "69e35234",
-    "source": "yaa list -i {{path/to/archive.yaa}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "1b92dde2",
-    "source": "yaa archive -a {{algorithm}} -d {{path/to/directory}} -o {{path/to/output.yaa}}"
-  },
-  {
-    "file": "pages.en-zh/osx/yaa.md.ipynb",
-    "cellId": "4d1c5b14",
-    "source": "yaa archive -b {{8m}} -d {{path/to/directory}} -o {{path/to/output.yaa}}"
   },
   {
     "file": "pages.en-zh/osx/yabai.md.ipynb",
