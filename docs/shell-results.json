@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。",
  "counts": {
-  "ok": 2968,
-  "skipped": 3339,
-  "fail": 12664,
+  "ok": 3002,
+  "skipped": 3335,
+  "fail": 12634,
   "timeout": 179
  },
  "retry": {
@@ -14156,42 +14156,42 @@
   {
    "file": "pages.en-zh/common/cheat.md.ipynb",
    "id": "558a054d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4fccd6e9bb4df551d255067da29b1e0e158f94a45ad7f83ec13dcac6111e230f"
   },
   {
    "file": "pages.en-zh/common/cheat.md.ipynb",
    "id": "4af6fdbe",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "cheat -e 会打开交互编辑器"
   },
   {
    "file": "pages.en-zh/common/cheat.md.ipynb",
    "id": "9440fd97",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "15657078d61215f424cfca25ecefe5380e24790c042c1199bb205a32c4256783"
   },
   {
    "file": "pages.en-zh/common/cheat.md.ipynb",
    "id": "5df655d5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a9afa8cc5010caa956b0c28ec383478d64e5ec8ee83e50d2908222d9e8c2d888"
   },
   {
    "file": "pages.en-zh/common/cheat.md.ipynb",
    "id": "c90ce991",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dfa52a0e1096364ffd56419ab97710170e7e19d4fb5998a8f92e8d7180f497cb"
   },
   {
    "file": "pages.en-zh/common/chezmoi.md.ipynb",
@@ -15514,34 +15514,34 @@
   {
    "file": "pages.en-zh/common/cmark.md.ipynb",
    "id": "f4789317",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4098854bd09d14729e6353ffdca1f97ade8cc51dcfe91099e153288acdeb74a7"
   },
   {
    "file": "pages.en-zh/common/cmark.md.ipynb",
    "id": "db4eb790",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机 cmark 是 Python CommonMark 实现，不支持 --to latex"
   },
   {
    "file": "pages.en-zh/common/cmark.md.ipynb",
    "id": "17a503f3",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机 cmark 是 Python CommonMark 实现，不支持 --smart/--to 参数"
   },
   {
    "file": "pages.en-zh/common/cmark.md.ipynb",
    "id": "d0984014",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机 cmark 是 Python CommonMark 实现，不支持 --validate-utf8"
   },
   {
    "file": "pages.en-zh/common/cmatrix.md.ipynb",
@@ -22203,40 +22203,42 @@
   {
    "file": "pages.en-zh/common/docsify.md.ipynb",
    "id": "95a26bdd",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4e26f7ebf8b3741f74da474c7f3cc5174a06260db3dc97821b60968e061bfc32"
   },
   {
    "file": "pages.en-zh/common/docsify.md.ipynb",
    "id": "de2f93b8",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a5d803ce09d714754358e70a43a2a55ccacd844714aaf96e69872f603e4d3c6f"
   },
   {
    "file": "pages.en-zh/common/docsify.md.ipynb",
    "id": "f0300b20",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "docsify serve 是长驻服务，不适合逐条退出执行"
   },
   {
    "file": "pages.en-zh/common/docsify.md.ipynb",
    "id": "4821ef3f",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "docsify serve 是长驻服务且 80 端口需要权限"
   },
   {
    "file": "pages.en-zh/common/docsify.md.ipynb",
    "id": "caa61a75",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7c5630583d4d1e26fcb68a2f6ef8a48ec669aced0eb09b855228e58e2274c7ae"
   },
   {
    "file": "pages.en-zh/common/doctl-account.md.ipynb",
@@ -25608,10 +25610,10 @@
   {
    "file": "pages.en-zh/common/eslint.md.ipynb",
    "id": "af04adf4",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "eslint --init 需要交互输入"
   },
   {
    "file": "pages.en-zh/common/eslint.md.ipynb",
@@ -37809,58 +37811,58 @@
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "9d79f608",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --commit 需要交互输入"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "a05288ed",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --init 会修改 Git 钩子并需要交互确认"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "14b33d9c",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --remove 需要已初始化的钩子并需要交互确认"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "2c5dd183",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --list 需要联网获取 emoji 数据"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "461a92e3",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --search 需要联网获取 emoji 数据"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "d47e418d",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --update 需要联网更新 emoji 数据"
   },
   {
    "file": "pages.en-zh/common/gitmoji.md.ipynb",
    "id": "42750397",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "gitmoji --config 需要交互输入"
   },
   {
    "file": "pages.en-zh/common/gitsome.md.ipynb",
@@ -41010,58 +41012,58 @@
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "48ab6d12",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "1dc1f4e6",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "c4fce3a9",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "17f97276",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "5589b074",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "ec9e34d4",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "grunt-cli 已安装，但示例目录没有本地 grunt 包和 Gruntfile"
   },
   {
    "file": "pages.en-zh/common/grunt.md.ipynb",
    "id": "077f2715",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bee68d69da2d411ba00ee31a793bf2160499d3fc0c0f5c1362326355ce0c2976"
   },
   {
    "file": "pages.en-zh/common/gsutil.md.ipynb",
@@ -47788,34 +47790,34 @@
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "6a0b9b8d",
-   "round": 1,
+   "round": 11,
    "status": "timeout",
    "rc": null,
-   "reason": "超时"
+   "reason": "本机未安装 jupyter-notebook 子命令，且该命令是长驻服务"
   },
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "32e57278",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 1,
-   "reason": "文件或路径不存在"
+   "reason": "本机未安装 jupyter-notebook 子命令，且该命令是长驻服务"
   },
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "02e9b80b",
-   "round": 1,
+   "round": 11,
    "status": "timeout",
    "rc": null,
-   "reason": "超时"
+   "reason": "本机未安装 jupyter-nbconvert 子命令"
   },
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "bd7c55c2",
-   "round": 1,
+   "round": 11,
    "status": "timeout",
    "rc": null,
-   "reason": "超时"
+   "reason": "本机未安装 jupyter-notebook 子命令，且该命令是长驻服务"
   },
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
@@ -47827,18 +47829,18 @@
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "69035020",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "reason": "本机未安装 jupyter-notebook 子命令，且没有可停止的服务器"
   },
   {
    "file": "pages.en-zh/common/jupyter.md.ipynb",
    "id": "bd953c7b",
-   "round": 1,
+   "round": 11,
    "status": "timeout",
    "rc": null,
-   "reason": "超时"
+   "reason": "本机未安装 jupyter-lab 子命令，且该命令是长驻服务"
   },
   {
    "file": "pages.en-zh/common/jupytext.md.ipynb",
@@ -67150,50 +67152,50 @@
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "5c9d1054",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "pipx run 需要联网下载未安装的软件包"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "a4f08bea",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "pipx install 需要联网下载软件包"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "ecbbf63a",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6123ad385b11f7bdfe01e652e580a5ede8339474711a0344cd2a4a1e82ca2006"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "311c7087",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "pipx run --spec 需要联网下载软件包并访问目标站点"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "ad537f4e",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "pipx inject 需要联网下载依赖"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
    "id": "805755db",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "pipx install 需要联网下载软件包"
   },
   {
    "file": "pages.en-zh/common/pixiecore.md.ipynb",
@@ -68008,57 +68010,57 @@
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "96812cd0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a4be4c74889bc92d0721e94c91f6a79a8e43fa5c744b1ef5a223911c78aac16c"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "771ca7c5",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "poetry add 需要访问包索引网络"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "eab14d79",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "poetry add 需要访问包索引网络"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "08f5f014",
-   "round": 1,
+   "round": 11,
    "status": "skipped",
-   "reason": "unsafe:init"
+   "reason": "poetry init 默认需要交互输入"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "f8de8f38",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "poetry update 需要访问包索引网络"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "3802a6f0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9a7a11e1d7cc7b11dc61e9dd3cd7206c7633b94ac802ad8e3ec04c53a57b1088"
   },
   {
    "file": "pages.en-zh/common/poetry.md.ipynb",
    "id": "52c52257",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "26b4465603be7352ad62b1eaed47c39041f75f75e1bfc3a709cad594061eb70b"
   },
   {
    "file": "pages.en-zh/common/popd.md.ipynb",
@@ -68339,34 +68341,34 @@
   {
    "file": "pages.en-zh/common/pre-commit.md.ipynb",
    "id": "c1348d90",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6405fd5a81740a130972b045f6edd4a3b576b8044e0116e195bb167a5e7b346b"
   },
   {
    "file": "pages.en-zh/common/pre-commit.md.ipynb",
    "id": "dec1e070",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "1c70e20dcad1fbb125ec06f766f476c8ecdbd68af78b6b8b3e6cdf3376d0d91a"
   },
   {
    "file": "pages.en-zh/common/pre-commit.md.ipynb",
    "id": "66dbce7e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "07f3d46a359c3915296364a058e1912cd3d6debd71a8643d5d876a86feeb9327"
   },
   {
    "file": "pages.en-zh/common/pre-commit.md.ipynb",
    "id": "b8c35b40",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e93c59e5840540db55329cb99fa4ba3772a58102b720fcde92f6f64adfd7e930"
   },
   {
    "file": "pages.en-zh/common/prettier.md.ipynb",
@@ -79928,18 +79930,18 @@
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "36644fb2",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机未安装 standard 的 react 插件"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "57035eee",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机没有名为 parser 的解析器包"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
@@ -83225,18 +83227,18 @@
   {
    "file": "pages.en-zh/common/tldr.md.ipynb",
    "id": "69fd4b41",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "tldr -u 需要联网更新缓存"
   },
   {
    "file": "pages.en-zh/common/tldr.md.ipynb",
    "id": "b68ada58",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "tldr -u 需要联网更新缓存"
   },
   {
    "file": "pages.en-zh/common/tldrl.md.ipynb",
@@ -84537,42 +84539,42 @@
   {
    "file": "pages.en-zh/common/tox.md.ipynb",
    "id": "f454941c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c336cd0c6335e22a8c9155aaac5f83abebdbe91ae80e99ee9cf3af7b952e9692"
   },
   {
    "file": "pages.en-zh/common/tox.md.ipynb",
    "id": "6912d0d2",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "tox-quickstart 需要交互输入"
   },
   {
    "file": "pages.en-zh/common/tox.md.ipynb",
    "id": "fedfc6e3",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fd3d7850a66e8fffecf26becf05886ddd20fa77c3247b5da307a530ebd929bf9"
   },
   {
    "file": "pages.en-zh/common/tox.md.ipynb",
    "id": "62b368a9",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机没有 Python 3.6，无法创建 py36 环境"
   },
   {
    "file": "pages.en-zh/common/tox.md.ipynb",
    "id": "582479f8",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "本机没有 Python 2.7，无法创建 py27 环境"
   },
   {
    "file": "pages.en-zh/common/tpp.md.ipynb",
@@ -85625,50 +85627,50 @@
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "38804578",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3c1ef0747d794bfa963c9086ea8fa699c57b6024332901e03e9e3343d0e9d977"
   },
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "4673dc4c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "eba8532abf9472443f40b9359293fa1d02824ff89066ba7816bc386685faecdd"
   },
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "fe493a4c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dbc2821fbdc485d43295c50337e6538ba38a4683bffba3f63bc3f263c1b07dc0"
   },
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "0b5c6c80",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0d995084d6a1253f4eb7269389071618263a0d7d804c4d8bb5b35dad9a57a089"
   },
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "aceb2c3b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0f7be2a5642de384d91d24aed4c6a70dd4fb03b05c5226e9387904e511b8f155"
   },
   {
    "file": "pages.en-zh/common/ts-node.md.ipynb",
    "id": "ee85e059",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b641971aa45d6e92961a83878192c3ee006f792117fe8eeadb7980a514223afb"
   },
   {
    "file": "pages.en-zh/common/ts.md.ipynb",
@@ -86010,66 +86012,66 @@
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "ad293c37",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "7b091948",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "56f58443",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库和真实凭据"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "1ad3bcd2",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端仓库"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "bd38e810",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e1fae3afa04222d02a76526284f83b229c9339ebdb433e36c9d59f51f2b6a52f"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "9333633d",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "fb95d028",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库"
   },
   {
    "file": "pages.en-zh/common/twine.md.ipynb",
    "id": "52833cc2",
-   "round": 1,
+   "round": 11,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "twine upload 需要访问远端包仓库"
   },
   {
    "file": "pages.en-zh/common/twm.md.ipynb",
@@ -93115,64 +93117,66 @@
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "d149d835",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3857432d04d359246eecffe7e66d6a228eb5aefaee7712a2675243df437f0629"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "83e7d155",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3857432d04d359246eecffe7e66d6a228eb5aefaee7712a2675243df437f0629"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "f40419b8",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "选项不支持"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0aeeaece4854aba204cee3d31745c655864564e04dfc3f6a868bd504d8519a46"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "991b2b93",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "选项不支持"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e7b8ff7f43af1a623b052bb99463923c6df4d4a481b740db35b96aafe6fe3f94"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "fedb09c1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "02c6003bc05c855f9f23266abca9b5bcc7c305c6144e109d6fdcd860383a290a"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "70b04d41",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "02c6003bc05c855f9f23266abca9b5bcc7c305c6144e109d6fdcd860383a290a"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "6304cd19",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:port"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8b9956fd0898142fb4ec749b9c743717b7fc93093d3464175f1ab9de253fe2f1"
   },
   {
    "file": "pages.en-zh/common/yq.md.ipynb",
    "id": "ae2bcccd",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:port"
+   "round": 11,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8b9956fd0898142fb4ec749b9c743717b7fc93093d3464175f1ab9de253fe2f1"
   },
   {
    "file": "pages.en-zh/common/yt-dlp.md.ipynb",
@@ -147549,5 +147553,11 @@
   "fail": 0,
   "reasons": 22,
   "edits": 95
+ },
+ "round11": {
+  "ok": 34,
+  "fail": 0,
+  "reasons": 49,
+  "edits": 30
  }
 }
