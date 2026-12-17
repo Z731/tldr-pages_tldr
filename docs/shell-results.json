@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。",
  "counts": {
-  "skipped": 3345,
-  "fail": 13213,
-  "ok": 2406,
+  "ok": 2508,
+  "skipped": 3344,
+  "fail": 13112,
   "timeout": 186
  },
  "retry": {
@@ -15,8 +15,10 @@
   {
    "file": "kernel_bash.ipynb",
    "id": "4fe5715d",
-   "status": "skipped",
-   "reason": "不在原双语页面执行范围内"
+   "status": "ok",
+   "round": 5,
+   "rc": 0,
+   "sha256": "f25297859cf0a70af5c053a5464a5fa647a35ceee1d91397331903846d79ffc1"
   },
   {
    "file": "kernel_bash.ipynb",
@@ -9191,50 +9193,50 @@
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "4c8dce48",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "250852a333b0114b6149f27260cafe631fc7d015301c3371d416e57007455368"
   },
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "65566f9c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "98542ca1ebdd1c2d4ea1d9a88505018000b97c3b6dd42674dafbe2f7e49706bf"
   },
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "55dc6208",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ed61bd85a97083ccdf69683af2539c42d0f97638a23250ccc4c819a0aaee53d0"
   },
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "13e8f811",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2733f43c7e8adfca7835608fdbeb580863ada20dda1db5f5260d5346361312c5"
   },
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "4bf86588",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d1d86c066110b89c66a4b9ba99b487dede558d167ffa0910f8f50d804413be9e"
   },
   {
    "file": "pages.en-zh/common/b2sum.md.ipynb",
    "id": "411197cd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "eaff19ddf8f4905cdba4e4b4c5391e3b9a3b2700fb356d8f2a01676f5ed7b853"
   },
   {
    "file": "pages.en-zh/common/babel.md.ipynb",
@@ -9531,66 +9533,66 @@
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "fcd0c396",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f492c72c20ea9a4c2856760cafded62fd6143037545f55144bb9c3d81ceeccf6"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "37b88fa7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f492c72c20ea9a4c2856760cafded62fd6143037545f55144bb9c3d81ceeccf6"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "e97a003e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4b4fcf6c988bb0df92bc4034261fed21dc3a0c30507dd1541ca5bb12f7a8897f"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "f7dd6086",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4b4fcf6c988bb0df92bc4034261fed21dc3a0c30507dd1541ca5bb12f7a8897f"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "6fd91c17",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "28ea6851fc08e68cc200bbab2a3ca9303ce8813d23a92d1180a6cbfd80af1633"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "80dd7979",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "684c3edf5d73e0a874a762f2d2bc9c8e52df56b0cea0ff5015d7453f9f7cdce7"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "3b6e3840",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "624ebcb3cac351cfba2b49235f9418c26843897f1ed879ac9de73afb3bd8d1d7"
   },
   {
    "file": "pages.en-zh/common/base32.md.ipynb",
    "id": "0e21e9a8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "624ebcb3cac351cfba2b49235f9418c26843897f1ed879ac9de73afb3bd8d1d7"
   },
   {
    "file": "pages.en-zh/common/base64.md.ipynb",
@@ -20427,42 +20429,42 @@
   {
    "file": "pages.en-zh/common/dircolors.md.ipynb",
    "id": "6ac5d2d7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "93f55244db79eb10450292c6bd431cd56deb377a5656b43df0f0b80244924c74"
   },
   {
    "file": "pages.en-zh/common/dircolors.md.ipynb",
    "id": "bd999b8d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "be51acd456b58c5e59872450c1dc5bd99fc4c54e82320ea6a06a8ce3732b227f"
   },
   {
    "file": "pages.en-zh/common/dircolors.md.ipynb",
    "id": "672c7714",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d298878a26f54527872f637bd6eb82c3f78b4994cd61d9b9887c3025c0dbfe1f"
   },
   {
    "file": "pages.en-zh/common/dircolors.md.ipynb",
    "id": "71ed6118",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7e4b32a33f804d7648fe9ccf6cede56bb79fb32687ffd1aca005c98e683903a8"
   },
   {
    "file": "pages.en-zh/common/dircolors.md.ipynb",
    "id": "5635cb34",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "90c2caace747dcf17a310d50fe4806d9af8fb7b791813f103b1c0a5354ed6d7a"
   },
   {
    "file": "pages.en-zh/common/direnv.md.ipynb",
@@ -23584,10 +23586,10 @@
   {
    "file": "pages.en-zh/common/du.md.ipynb",
    "id": "7ccf66bc",
-   "round": 1,
-   "status": "fail",
-   "rc": 64,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a58b3c76dbaf78911797679ac9aea78b6be071363e9ce72a3ad7be5d2c97fffd"
   },
   {
    "file": "pages.en-zh/common/du.md.ipynb",
@@ -23613,18 +23615,18 @@
   {
    "file": "pages.en-zh/common/du.md.ipynb",
    "id": "33262cfe",
-   "round": 1,
-   "status": "fail",
-   "rc": 64,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9f54076ddc0c5125e1780c39b223eb856bd2d88e2bbe9a0198a14b3e2a43dc0e"
   },
   {
    "file": "pages.en-zh/common/du.md.ipynb",
    "id": "9c279029",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c87ba83efc20862f39e3909d989a214d7f37a5cb87888683f92484b24f49287a"
   },
   {
    "file": "pages.en-zh/common/dua.md.ipynb",
@@ -26652,18 +26654,18 @@
   {
    "file": "pages.en-zh/common/factor.md.ipynb",
    "id": "1feb6528",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b9efd09edb8cec1fafef371b9c0b36204229c6671683d9057765c47eb8e1a2d4"
   },
   {
    "file": "pages.en-zh/common/factor.md.ipynb",
    "id": "e624ea94",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "85cd476074b5c9080201caa3c54c0950ddad0cc3f021b46ef72bba740217abb4"
   },
   {
    "file": "pages.en-zh/common/fakedata.md.ipynb",
@@ -28811,10 +28813,10 @@
   {
    "file": "pages.en-zh/common/fmt.md.ipynb",
    "id": "20c15c7c",
-   "round": 1,
-   "status": "fail",
-   "rc": 64,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e1b874917f5db8c6c4cd0177eda2ec0d08ceea51d46085515407b55d64351735"
   },
   {
    "file": "pages.en-zh/common/fnm.md.ipynb",
@@ -45119,10 +45121,10 @@
   {
    "file": "pages.en-zh/common/in2csv.md.ipynb",
    "id": "a64af6ec",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "736716a508e0761e796613cd3bcf5fa348c084d7a05d6caf6238c102d484c030"
   },
   {
    "file": "pages.en-zh/common/indent.md.ipynb",
@@ -46613,58 +46615,58 @@
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "9c366d1b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e3850ba3e604b96a744228e311ae2c2345e8f0a1151f4ab98a9c9fde47010cfc"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "e4a13734",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8334d868f201b1d028d047acd4e410e0173bb874b15ba303a8d6995f0febe3ad"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "9f570ad0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "52efbaa043c816b5591f0d249ce484c7e22e3805a72d7da143fe89f0c5473b3c"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "b14ee81f",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f152cd0a8f4640e83f98b164f921d4ee9930eb0632ac1a15474a1d149dfba936"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "17acf538",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e2be0fb1238d839f85e39a53715a90e38cf32dbb7ef5c095b397e06870a71fea"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "aac6c6de",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "65e6a1c516b2496951528534f7ec2afc0e96d3e1185e1b5791fa39c91274bce0"
   },
   {
    "file": "pages.en-zh/common/jello.md.ipynb",
    "id": "cee01051",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8183c768b618934aba05c80b4c65cbebf97b2d4128af84b0b9cc7dc7d7e9ad35"
   },
   {
    "file": "pages.en-zh/common/jenv.md.ipynb",
@@ -47620,10 +47622,10 @@
   {
    "file": "pages.en-zh/common/json5.md.ipynb",
    "id": "ca4decaf",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "43c8b08f8872f1eb55cd30b491790726edb22e5d166ecd7f00410e61d0db0ac3"
   },
   {
    "file": "pages.en-zh/common/json5.md.ipynb",
@@ -47652,18 +47654,18 @@
   {
    "file": "pages.en-zh/common/json5.md.ipynb",
    "id": "f3df84c7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9d79196151779a828f795f9a10a0669a3608f753d343b1bdc35335850555aebe"
   },
   {
    "file": "pages.en-zh/common/json5.md.ipynb",
    "id": "2d4dbce7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c9e64d5e3e22f7753d177341f682af536258d0150f01008fa8efa78f20c7de48"
   },
   {
    "file": "pages.en-zh/common/jstack.md.ipynb",
@@ -59205,18 +59207,18 @@
   {
    "file": "pages.en-zh/common/nl.md.ipynb",
    "id": "55702fc8",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9d205312a4813421f2a7c39df81168c615478fecb11e9a2bfc7e150cf8cc7c79"
   },
   {
    "file": "pages.en-zh/common/nl.md.ipynb",
    "id": "c5c67714",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c73e0ee038094f2b13a4459534893d332c1343896148327327699a9d724299c2"
   },
   {
    "file": "pages.en-zh/common/nl.md.ipynb",
@@ -60126,26 +60128,26 @@
   {
    "file": "pages.en-zh/common/nproc.md.ipynb",
    "id": "fd28df8e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "edfdf7c499579fef4cdd86d39553f1b313b4987a6748b9d889d05d19612c8afc"
   },
   {
    "file": "pages.en-zh/common/nproc.md.ipynb",
    "id": "4c44ad29",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "04ae77f1207fc29b7bd0030fd80f3339231430794c8f520d82bc34185ad3738a"
   },
   {
    "file": "pages.en-zh/common/nproc.md.ipynb",
    "id": "6629ecaf",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d37620fe36db9c376706aa1706ee9aa88184048c0b5c0c9823d78d625dc8a0eb"
   },
   {
    "file": "pages.en-zh/common/npx.md.ipynb",
@@ -60423,26 +60425,26 @@
   {
    "file": "pages.en-zh/common/numfmt.md.ipynb",
    "id": "7b0d99ad",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4f1fcec897b08718e8fe93c2790779e17e51bbb427d79dcf0e581ccd5bb0c854"
   },
   {
    "file": "pages.en-zh/common/numfmt.md.ipynb",
    "id": "e07cbdcd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f3024eec3e5b9039808ce2dfa8234fee2c1ef3e77609d63d9b0c99b48fa29268"
   },
   {
    "file": "pages.en-zh/common/numfmt.md.ipynb",
    "id": "bb7ea93d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "521e397b44d88b924a88257c33ddbe9b51d91d1a8628f542a84f0082ac49b399"
   },
   {
    "file": "pages.en-zh/common/nvidia-smi.md.ipynb",
@@ -61073,34 +61075,34 @@
   {
    "file": "pages.en-zh/common/od.md.ipynb",
    "id": "16efdcc7",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "18f3df2826455cd72b37b3270694d8057860ee698091e8f9ff43db6503768bea"
   },
   {
    "file": "pages.en-zh/common/od.md.ipynb",
    "id": "74dce05b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ba459ea35f7ebb5909f271508a6ed3e182f80bc8fea3816c987daeebd8fc0319"
   },
   {
    "file": "pages.en-zh/common/od.md.ipynb",
    "id": "24086804",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ee3fd6efe7072cd4653b1704ff4a3f91ba78bce40963543d704c9403e74cc79c"
   },
   {
    "file": "pages.en-zh/common/od.md.ipynb",
    "id": "d8850e9a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c81089019bb5e1c39732fceff20da7987e8694fd4bc805d37eaa53d248e83404"
   },
   {
    "file": "pages.en-zh/common/odps-auth.md.ipynb",
@@ -63480,10 +63482,10 @@
   {
    "file": "pages.en-zh/common/pathchk.md.ipynb",
    "id": "42062b44",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7195adaa129c23aa03e11e30a975cef0d8590b90bbbf44045131a244895f30e2"
   },
   {
    "file": "pages.en-zh/common/pathchk.md.ipynb",
@@ -68447,10 +68449,10 @@
   {
    "file": "pages.en-zh/common/printenv.md.ipynb",
    "id": "7c9e5625",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dd62f918fc5d8fe02fcdfd4524024d158234c5af92ccdd2f96c95d5773886f34"
   },
   {
    "file": "pages.en-zh/common/printf.md.ipynb",
@@ -72607,10 +72609,10 @@
   {
    "file": "pages.en-zh/common/readlink.md.ipynb",
    "id": "41c14bc2",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c1b4b93ac739b19fea00d512408bd83526470a927f8793945bdb6c06fd87c75e"
   },
   {
    "file": "pages.en-zh/common/readlink.md.ipynb",
@@ -72629,34 +72631,34 @@
   {
    "file": "pages.en-zh/common/realpath.md.ipynb",
    "id": "17161728",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "89d7b894b2b76bc4cc4b5f8e48d2eb1559fde74440ff786c6ae5eb10d7c9ce0a"
   },
   {
    "file": "pages.en-zh/common/realpath.md.ipynb",
    "id": "772cfe6a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b419b23da0ea0532c88fee13b82428196343634b407162e38d56ce6a5fdf8b22"
   },
   {
    "file": "pages.en-zh/common/realpath.md.ipynb",
    "id": "dfbec969",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5a70b08f54621889c9fd68e835f10b22bc02050373fcbd6b5a63f2aff3051a7d"
   },
   {
    "file": "pages.en-zh/common/realpath.md.ipynb",
    "id": "80a9ffe7",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0585361f7fb898eb713ac7c9b81e1a2f24ba930e53f51836e092d398ac4da3a5"
   },
   {
    "file": "pages.en-zh/common/recsel.md.ipynb",
@@ -77371,34 +77373,34 @@
   {
    "file": "pages.en-zh/common/shuf.md.ipynb",
    "id": "2ab5bad0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "77d0b2967a4854e22b005b5409b778e7022f0928a2ab72b3e38730c41573612f"
   },
   {
    "file": "pages.en-zh/common/shuf.md.ipynb",
    "id": "1073173e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e90694e093102b1af0facdfa3700df51115e5e4334403f4ff3eec6fb1c20baf4"
   },
   {
    "file": "pages.en-zh/common/shuf.md.ipynb",
    "id": "2038b162",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e869e4f144cb531ffe91a320f370c56063f4c2b718c946497bf707b955aead28"
   },
   {
    "file": "pages.en-zh/common/shuf.md.ipynb",
    "id": "62126dc2",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0ee7b88ce8f39fdc25b167016242d124ee152cd2f352f134cd9ddc97b88dd21f"
   },
   {
    "file": "pages.en-zh/common/siege.md.ipynb",
@@ -80039,42 +80041,42 @@
   {
    "file": "pages.en-zh/common/stat.md.ipynb",
    "id": "c4a5def4",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d0b92b31582946161f134cb49f58ee05961239acb1d713c57f58a94df383d77b"
   },
   {
    "file": "pages.en-zh/common/stat.md.ipynb",
    "id": "f90398ec",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "79adc0d8f4dabc6e01869cd4af49f5423e4d4f07a1bbd752599c9ee48f64dcaf"
   },
   {
    "file": "pages.en-zh/common/stat.md.ipynb",
    "id": "f24291f2",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "61bb699f2835b3ff0f149f29d3073929055cec82d654f976c86d444d94f93d3c"
   },
   {
    "file": "pages.en-zh/common/stat.md.ipynb",
    "id": "56185aec",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4abe9af5d8e58484d1c26114d9fddf9e23b724c4f3462afec9d515b53d3cf059"
   },
   {
    "file": "pages.en-zh/common/stat.md.ipynb",
    "id": "4edee1b1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fbbba01679c18ed1c93d7ec68b6740bd90fe9e5e7ed610505ee84703dd1b07d5"
   },
   {
    "file": "pages.en-zh/common/stdbuf.md.ipynb",
@@ -80437,10 +80439,10 @@
   {
    "file": "pages.en-zh/common/strings.md.ipynb",
    "id": "e6f8f399",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "71d017a9b48f0f5b7bde9cb5fa5dad7f8aa0e1d3a52c697025a2d8e9fee6d73f"
   },
   {
    "file": "pages.en-zh/common/strings.md.ipynb",
@@ -81620,10 +81622,10 @@
   {
    "file": "pages.en-zh/common/tac.md.ipynb",
    "id": "acfd34d8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "145285b6ea23733ed069d6f7eb655350abc17a7079b712470b409f3100c0e9c8"
   },
   {
    "file": "pages.en-zh/common/tac.md.ipynb",
@@ -81635,26 +81637,26 @@
   {
    "file": "pages.en-zh/common/tac.md.ipynb",
    "id": "23e12abd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9d8357032d24e9a673271d4a4b503350cea349a68630ec5b412b45914a6b8883"
   },
   {
    "file": "pages.en-zh/common/tac.md.ipynb",
    "id": "c3652623",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6c10075514a079c28e763584501b6a79584b6e5d6eee659d3d3de539167934a2"
   },
   {
    "file": "pages.en-zh/common/tac.md.ipynb",
    "id": "2d56d6ff",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9229b16cbcfafd1950ab587b02ea6ed6d72faf5619709e54fdcce14a1be0eac8"
   },
   {
    "file": "pages.en-zh/common/tail.md.ipynb",
@@ -86785,10 +86787,10 @@
   {
    "file": "pages.en-zh/common/unexpand.md.ipynb",
    "id": "1220b507",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4bb534b94e67ea38239d4e4c6bac6fbddaff4608dd52ef08dde3d56636d6636b"
   },
   {
    "file": "pages.en-zh/common/unexpand.md.ipynb",
@@ -87717,58 +87719,58 @@
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "69c4cd31",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "68fa4c43d26c0a97c5edbe0ce9dce7617d3a85fa24422a1389bff85cfaa49709"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "bdb7a3b9",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e09b5c3121020ca460f83d31858352433ea521fdba14b1112ca598e7f964325c"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "a7d84ee1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dae4b5852d35fc2830b21754b63f9eb4d94e9b77f677f29f946f27a9a6b12e6d"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "f077720b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f997814fcd14e1fa1a2a6d53519afd231c55080cf1247cc18bf4f402aac01235"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "ef6098cc",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d35bd85c4a2548c04d863e2c213d2ef911445c16a1190d43e8bf6311e3c571c9"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "9d3fba3e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0d1685d0e20b08b8e053ceb81a3c34e1709873638e04b368a982dc983c40585a"
   },
   {
    "file": "pages.en-zh/common/vdir.md.ipynb",
    "id": "beab15c5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "36258cd634b4df813310aa85f97e6ca33265cc526e56e5eb145b29460d315a74"
   },
   {
    "file": "pages.en-zh/common/vectorize-pixelart.md.ipynb",
@@ -103449,42 +103451,42 @@
   {
    "file": "pages.en-zh/linux/dir.md.ipynb",
    "id": "3c6bee5e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4eae91259653213b7f3549b6b271e3efbcae97110855f82a55f9ebb2f5ac9324"
   },
   {
    "file": "pages.en-zh/linux/dir.md.ipynb",
    "id": "ce26fd45",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "98b27f22ea24726f4435a8a040c3be9036eeeb2b1c10ff4893d892730f585f92"
   },
   {
    "file": "pages.en-zh/linux/dir.md.ipynb",
    "id": "e3f611d7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5041ccd252059194dcae0e9b13dcd407b8ce7dd1a41cd3309359ab0f37fc9ffd"
   },
   {
    "file": "pages.en-zh/linux/dir.md.ipynb",
    "id": "b82c86b6",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c01a64d8f2d4d0b0575aea61898078cf38f89c61db4f5396f227d8bd51d1ded6"
   },
   {
    "file": "pages.en-zh/linux/dir.md.ipynb",
    "id": "e7366c97",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b6288996054bf674a3b994fc3c1232ed1825816f1c6d3b39c88ecce13f316143"
   },
   {
    "file": "pages.en-zh/linux/dirb.md.ipynb",
@@ -119343,42 +119345,42 @@
   {
    "file": "pages.en-zh/linux/ptx.md.ipynb",
    "id": "01c57e47",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "afbb4bdd54b1ba01d1381855fea8a76d75f7f053db407e99eb647faad2891284"
   },
   {
    "file": "pages.en-zh/linux/ptx.md.ipynb",
    "id": "b3ef9017",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c9cc8cd191cb2f8325c93f120504fbb5ed9137b8d209ac2a697e6c807d30a502"
   },
   {
    "file": "pages.en-zh/linux/ptx.md.ipynb",
    "id": "119ef501",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e787196f72065b2b75c09510325d6c456c9f69e6010c83dbe9379a896296861e"
   },
   {
    "file": "pages.en-zh/linux/ptx.md.ipynb",
    "id": "da8e4991",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "68e1715dd71038d426fdff3362896e18b6a687169d340cc736003a0a5660091c"
   },
   {
    "file": "pages.en-zh/linux/ptx.md.ipynb",
    "id": "d7cc98e4",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "de407667e870f84999e429f3be7ec0969e564fab891a3066668e659d16d35127"
   },
   {
    "file": "pages.en-zh/linux/pulseaudio.md.ipynb",
@@ -125094,10 +125096,10 @@
   {
    "file": "pages.en-zh/linux/tac.md.ipynb",
    "id": "8622a8a0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "145285b6ea23733ed069d6f7eb655350abc17a7079b712470b409f3100c0e9c8"
   },
   {
    "file": "pages.en-zh/linux/tac.md.ipynb",
@@ -125109,26 +125111,26 @@
   {
    "file": "pages.en-zh/linux/tac.md.ipynb",
    "id": "e446cd7e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8e3b19caf55008ea613eba134f7e1b123580ccbb4b827680cbc76249d4eccdb0"
   },
   {
    "file": "pages.en-zh/linux/tac.md.ipynb",
    "id": "46603915",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ca48fad78d8a0b8bcea5813a677a8ca4c60dbe20cd62e2ece1540ebf1abf15c4"
   },
   {
    "file": "pages.en-zh/linux/tac.md.ipynb",
    "id": "bd6efca7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f7385c7d9427aa5254178de565ab4542d646efee2e17db2bfeca1d519347cbf2"
   },
   {
    "file": "pages.en-zh/linux/taskset.md.ipynb",
@@ -132766,10 +132768,10 @@
   {
    "file": "pages.en-zh/osx/du.md.ipynb",
    "id": "ecb6c2b7",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c87ba83efc20862f39e3909d989a214d7f37a5cb87888683f92484b24f49287a"
   },
   {
    "file": "pages.en-zh/osx/du.md.ipynb",
@@ -137116,10 +137118,10 @@
   {
    "file": "pages.en-zh/osx/readlink.md.ipynb",
    "id": "86766d49",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c1b4b93ac739b19fea00d512408bd83526470a927f8793945bdb6c06fd87c75e"
   },
   {
    "file": "pages.en-zh/osx/reboot.md.ipynb",
@@ -137698,66 +137700,66 @@
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "8f454afa",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "77d0b2967a4854e22b005b5409b778e7022f0928a2ab72b3e38730c41573612f"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "4a914908",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "77d0b2967a4854e22b005b5409b778e7022f0928a2ab72b3e38730c41573612f"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "4108810e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "769dfe0c97e66f5fd5639049045e21a66295ef53d89b68f7aa6cd088c6bdc79c"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "21d9e22b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a3e7888e2b10f8642d81f029acbc05e9f24f78ab493fba825b388e07caf6961a"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "5548a8af",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e90694e093102b1af0facdfa3700df51115e5e4334403f4ff3eec6fb1c20baf4"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "139908e7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "1bed55f7e72c062df5e4466a40aa106318c70888c04cbd9323d2fd035d3ef550"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "38964d2d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e869e4f144cb531ffe91a320f370c56063f4c2b718c946497bf707b955aead28"
   },
   {
    "file": "pages.en-zh/osx/shuf.md.ipynb",
    "id": "8939a2c5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 5,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3a911f9040ccb5c3edca20e30a71e69a8e56630837e9e26f98b41b8142ec6bb5"
   },
   {
    "file": "pages.en-zh/osx/shutdown.md.ipynb",
@@ -147502,5 +147504,11 @@
   "tldr_ok": 261,
   "tldr_fail": 22,
   "base64_ok": 3
+ },
+ "round5": {
+  "ok": 102,
+  "fail": 0,
+  "timeout": 0,
+  "edits": 18
  }
 }
