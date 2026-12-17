@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。",
  "counts": {
-  "ok": 3002,
-  "skipped": 3335,
-  "fail": 12634,
+  "ok": 3032,
+  "skipped": 3336,
+  "fail": 12603,
   "timeout": 179
  },
  "retry": {
@@ -11256,112 +11256,112 @@
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "674b7413",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "069e0509d9eb24b12453922f2e46aed99bf666552c9926a2592cc06d39981103"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "369e1617",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "069e0509d9eb24b12453922f2e46aed99bf666552c9926a2592cc06d39981103"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "77c7cb30",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "54fb9e3c13ba137848cb64c7b571721fde7b805e687e22597b9ea9b5c76094bb"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "243eb929",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "54fb9e3c13ba137848cb64c7b571721fde7b805e687e22597b9ea9b5c76094bb"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "0fcdda4d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "23e96deb646c24df3edb15be2386ac389db47250b9960d46b85592a68b9bb670"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "29077119",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "23e96deb646c24df3edb15be2386ac389db47250b9960d46b85592a68b9bb670"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "b74a2d41",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a1c4e9cb891c912b8b9d299a9f9e2edc5b4c7e84cfa7b9e113c6433916cba2f2"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "ffcc4192",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a1c4e9cb891c912b8b9d299a9f9e2edc5b4c7e84cfa7b9e113c6433916cba2f2"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "8e88fba8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "de97b8d136158f35aedf0e6666fc69bcf0f5a92b269dc7e62899ecc31ccb722d"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "487f16b6",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "de97b8d136158f35aedf0e6666fc69bcf0f5a92b269dc7e62899ecc31ccb722d"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "ea283a5e",
-   "round": 1,
+   "round": 12,
    "status": "skipped",
-   "reason": "unsafe:init"
+   "reason": "bower init 要求交互式 TTY；离线脚本不能可靠回答"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "9506f7ea",
-   "round": 1,
+   "round": 12,
    "status": "skipped",
-   "reason": "unsafe:init"
+   "reason": "bower init 要求交互式 TTY；离线脚本不能可靠回答"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "8336f100",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fa0cf2e110a370e8b8cb7b66e81164aa5ff893b41750af62ff5df6a4d9481fb1"
   },
   {
    "file": "pages.en-zh/common/bower.md.ipynb",
    "id": "d7de3c8f",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fa0cf2e110a370e8b8cb7b66e81164aa5ff893b41750af62ff5df6a4d9481fb1"
   },
   {
    "file": "pages.en-zh/common/box.md.ipynb",
@@ -18506,18 +18506,18 @@
   {
    "file": "pages.en-zh/common/csvpy.md.ipynb",
    "id": "6fd01b23",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "966a5078c53acb5d5b717c55057d07d74bcf9bc1f739bbd863b14144337ba48d"
   },
   {
    "file": "pages.en-zh/common/csvpy.md.ipynb",
    "id": "5b973079",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "601111f6272dd5f18126cdf224854859c75aa19919abc253dbbd0dff11e9b465"
   },
   {
    "file": "pages.en-zh/common/csvsort.md.ipynb",
@@ -28402,26 +28402,26 @@
   {
    "file": "pages.en-zh/common/flask.md.ipynb",
    "id": "70cffd4a",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "非零退出，原因待核实"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "55eeff4a6402df8cfe8f5a99234d945254020e6c5ec9ca9da937132766478e8c"
   },
   {
    "file": "pages.en-zh/common/flask.md.ipynb",
    "id": "94142f50",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "非零退出，原因待核实"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "875f0a2538357e1b6138adc3c30d6fa6b68a87a341a065d3d2725b348e3815d6"
   },
   {
    "file": "pages.en-zh/common/flask.md.ipynb",
    "id": "7af37147",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "非零退出，原因待核实"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e7ef18b914ff1f33684c311e52ebf715e07e9f3e740b269dac0fc3b3b6cb14dd"
   },
   {
    "file": "pages.en-zh/common/flex.md.ipynb",
@@ -67088,66 +67088,65 @@
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "c1869926",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "62ebe7254e5bb76513a9e1ee6f8c9f1b9bc2f93425e9876716ea1b3f47e8881a"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "2cb28e36",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c079f85e29c673c3f72a7adc7f8269ef8b072af21b0f4785b852cfdd47412b2e"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "c1f3c17d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "004125a2c89366cdd307822bfe27aeb58bc7839b83ed6116baad6004fce92535"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "d69ff2b3",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "10199999adb715cceb7c38d6c4e92c6cafaa3d2a7669d6383593fba733a87026"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "e2aeb9cf",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c4a99e4dc23956c4c83afd249709284ece9e471e643f4795cddd86121b7c6814"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "d19c6dcb",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "52b6b256a0f2b556ed433d3cb0e7ff9261ec9cd95901cce795a360be7e0dee3a"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "a4862a8e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "skipped",
+   "reason": "pipenv shell 需要真实 TTY；非交互探针不会伪造 shell 成功"
   },
   {
    "file": "pages.en-zh/common/pipenv.md.ipynb",
    "id": "88afb420",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "610bdf49c851351b8205776888f9d0905533226b430c494e3df1c68384c3d288"
   },
   {
    "file": "pages.en-zh/common/pipx.md.ipynb",
@@ -73421,18 +73420,18 @@
   {
    "file": "pages.en-zh/common/rich.md.ipynb",
    "id": "d1143a1f",
-   "round": 1,
+   "round": 12,
    "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "rc": 1,
+   "reason": "rich --pager 因本机 rich-cli 调用已移除的 textual.widgets.ScrollView 而失败"
   },
   {
    "file": "pages.en-zh/common/rich.md.ipynb",
    "id": "2db86b6d",
-   "round": 1,
+   "round": 12,
    "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "rc": 1,
+   "reason": "rich --pager 因本机 rich-cli 调用已移除的 textual.widgets.ScrollView 而失败"
   },
   {
    "file": "pages.en-zh/common/rich.md.ipynb",
@@ -92147,50 +92146,50 @@
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "53ffc762",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "478a694e2cf87ee1f0d9b1af732a8e96e96655e387c9dde5a43fea7e7e2ca0e5"
   },
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "74fc2fb1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "98f7c454361398f44118362e10a15246b52a8fb4addf7130d079bba2c782dd35"
   },
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "1768107e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "cf2ed6ff746671db1d64bbda556215542a7d15d16ae90258e304f0b2ff252bbd"
   },
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "1baecbe1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "de1e5adc28372ab25e8776e01d59e18021715d7afd13eaa81a9b27c59c2d2dcc"
   },
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "d92cec30",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bb6911dae707c8d489c7b88681687773f6643cf095ee46e9af9faa9114696c45"
   },
   {
    "file": "pages.en-zh/common/xonsh.md.ipynb",
    "id": "44cdcd64",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 12,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a90455cc4dfad0330c2a38f1bdfbc1a5a9c0012d016ece7ac4e90edbbf07e4e9"
   },
   {
    "file": "pages.en-zh/common/xpdf.md.ipynb",
@@ -147558,6 +147557,12 @@
   "ok": 34,
   "fail": 0,
   "reasons": 49,
+  "edits": 30
+ },
+ "round12": {
+  "ok": 30,
+  "fail": 2,
+  "reasons": 3,
   "edits": 30
  }
 }
