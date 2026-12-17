@@ -11,15 +11,15 @@
 
 - EN (no matching Chinese example): Print PDF file fonts information:
 
-`pdffonts {{path/to/file.pdf}}`
+`pdffonts input.pdf`
 
 - EN (no matching Chinese example): Specify user password for PDF file to bypass security restrictions:
 
-`pdffonts -upw {{password}} {{path/to/file.pdf}}`
+`pdffonts -upw example-password input.pdf`
 
 - EN (no matching Chinese example): Specify owner password for PDF file to bypass security restrictions:
 
-`pdffonts -opw {{password}} {{path/to/file.pdf}}`
+`pdffonts -opw example-password input.pdf`
 
 - EN (no matching Chinese example): Print additional information on location of the font that will be used when the PDF file is rasterized:
 

@@ -24056,21 +24056,6 @@
   },
   {
     "file": "pages.en-zh/common/pdffonts.md.ipynb",
-    "cellId": "a89295e3",
-    "source": "pdffonts {{path/to/file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdffonts.md.ipynb",
-    "cellId": "81a49aa4",
-    "source": "pdffonts -upw {{password}} {{path/to/file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdffonts.md.ipynb",
-    "cellId": "0c964bc2",
-    "source": "pdffonts -opw {{password}} {{path/to/file.pdf}}"
-  },
-  {
-    "file": "pages.en-zh/common/pdffonts.md.ipynb",
     "cellId": "4bdde289",
     "source": "pdffonts -loc {{path/to/file.pdf}}"
   },
@@ -42710,41 +42695,6 @@
     "source": "journalctl {{path/to/executable}}"
   },
   {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "b821aba0",
-    "source": "jpegtran -flip {{horizontal|vertical}} {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "15cf4dd4",
-    "source": "jpegtran -rotate {{90|180|270}} {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "488ff97a",
-    "source": "jpegtran -transpose {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "68e4b20f",
-    "source": "jpegtran -transverse {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "94de596c",
-    "source": "jpegtran -grayscale {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "6843754c",
-    "source": "jpegtran -crop {{W}}x{{H}} -outfile {{path/to/output.jpg}} {{path/to/image.jpg}}"
-  },
-  {
-    "file": "pages.en-zh/linux/jpegtran.md.ipynb",
-    "cellId": "edc00ae2",
-    "source": "jpegtran -crop {{W}}x{{H}}+{{X}}+{{Y}} {{path/to/image.jpg}} > {{path/to/output.jpg}}"
-  },
-  {
     "file": "pages.en-zh/linux/just-js.md.ipynb",
     "cellId": "8f5b8e0f",
     "source": "just {{path/to/file.js}}"
@@ -45688,31 +45638,6 @@
     "file": "pages.en-zh/linux/pdbedit.md.ipynb",
     "cellId": "69d5a58f",
     "source": "sudo pdbedit --user {{username}} --bad-password-count-reset"
-  },
-  {
-    "file": "pages.en-zh/linux/pdftoppm.md.ipynb",
-    "cellId": "0b5c6e51",
-    "source": "pdftoppm -f {{N}} -l {{M}} {{path/to/file.pdf}} {{image_name_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/linux/pdftoppm.md.ipynb",
-    "cellId": "f9ac2bfa",
-    "source": "pdftoppm -singlefile {{path/to/file.pdf}} {{image_name_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/linux/pdftoppm.md.ipynb",
-    "cellId": "61e462df",
-    "source": "pdftoppm -mono {{path/to/file.pdf}} {{image_name_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/linux/pdftoppm.md.ipynb",
-    "cellId": "5237dece",
-    "source": "pdftoppm -gray {{path/to/file.pdf}} {{image_name_prefix}}"
-  },
-  {
-    "file": "pages.en-zh/linux/pdftoppm.md.ipynb",
-    "cellId": "e3d68927",
-    "source": "pdftoppm -png {{path/to/file.pdf}} {{image_name_prefix}}"
   },
   {
     "file": "pages.en-zh/linux/pdfxup.md.ipynb",
