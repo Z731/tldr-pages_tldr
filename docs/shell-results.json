@@ -1,10 +1,10 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。",
  "counts": {
-  "ok": 2684,
-  "skipped": 3344,
-  "fail": 12936,
-  "timeout": 186
+  "ok": 2869,
+  "skipped": 3343,
+  "fail": 12754,
+  "timeout": 184
  },
  "retry": {
   "ok": 236,
@@ -3444,10 +3444,10 @@
   {
    "file": "pages.en-zh/common/alex.md.ipynb",
    "id": "700cfeee",
-   "round": 2,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "087e6ea37fb8306dc6e66d5da85652207dc95c315dd44a063bc913359c2f56bc"
   },
   {
    "file": "pages.en-zh/common/alex.md.ipynb",
@@ -3469,7 +3469,7 @@
    "round": 2,
    "status": "fail",
    "rc": 1,
-   "reason": "文件或路径不存在"
+   "reason": "新版 alex (unified-engine) 不再支持命令行 !file.md 反选参数，将其视为字面路径报错"
   },
   {
    "file": "pages.en-zh/common/alias.md.ipynb",
@@ -6046,26 +6046,26 @@
   {
    "file": "pages.en-zh/common/autoconf.md.ipynb",
    "id": "323bb3f5",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4d62c14dc12b15ecaf832695dfb7d2a9ce4570fe20dad10cde46df56e5f1ab55"
   },
   {
    "file": "pages.en-zh/common/autoconf.md.ipynb",
    "id": "00209ab7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5e9f89e68337ef608cb3ac4ada97c6f300cbad4072a7247aad3913c2c8f87ce5"
   },
   {
    "file": "pages.en-zh/common/autoconf.md.ipynb",
    "id": "91467f05",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "706fd60ce0e739290f33deb2959cb9f387a4984c1d39115ba2ed4544d11ff2b5"
   },
   {
    "file": "pages.en-zh/common/autoflake.md.ipynb",
@@ -10732,10 +10732,10 @@
   {
    "file": "pages.en-zh/common/bison.md.ipynb",
    "id": "5c1ec091",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4eca1c4ab69f9ad3e4851fe5c0b57982a9a407476779bdceaa49fd6d9a8aab1d"
   },
   {
    "file": "pages.en-zh/common/bitcoin-cli.md.ipynb",
@@ -12478,10 +12478,10 @@
   {
    "file": "pages.en-zh/common/bzegrep.md.ipynb",
    "id": "1b2249a8",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c042079f6a41a9884d726bcb0105e30d3681bb65c88dab6009491acd18535b39"
   },
   {
    "file": "pages.en-zh/common/bzfgrep.md.ipynb",
@@ -12521,10 +12521,10 @@
   {
    "file": "pages.en-zh/common/bzfgrep.md.ipynb",
    "id": "5434ca2b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b337008b90b5f7c4ae6d22601fe0b9184c50a5e11a3e300368025907a7a8fb8a"
   },
   {
    "file": "pages.en-zh/common/bzgrep.md.ipynb",
@@ -12564,10 +12564,10 @@
   {
    "file": "pages.en-zh/common/bzgrep.md.ipynb",
    "id": "1a8b086c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fde21bff142ef3429ac8a8be8e57d9ae652d196a53c6528706d147e6b3915c08"
   },
   {
    "file": "pages.en-zh/common/bzgrep.md.ipynb",
@@ -13894,18 +13894,18 @@
   {
    "file": "pages.en-zh/common/cd.md.ipynb",
    "id": "f4cad353",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c4bea2b1aaebbdb348afbd4e7611acf12755b468e2cc9b2fcb79ad302c59fc65"
   },
   {
    "file": "pages.en-zh/common/cd.md.ipynb",
    "id": "4c583a93",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c4bea2b1aaebbdb348afbd4e7611acf12755b468e2cc9b2fcb79ad302c59fc65"
   },
   {
    "file": "pages.en-zh/common/cd.md.ipynb",
@@ -16063,18 +16063,18 @@
   {
    "file": "pages.en-zh/common/command.md.ipynb",
    "id": "581bf48b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a8913bbe0fad0c5ad93e0f689bc79f328ea68b6923016d3bee13260f5648f260"
   },
   {
    "file": "pages.en-zh/common/command.md.ipynb",
    "id": "56fbacb2",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a8913bbe0fad0c5ad93e0f689bc79f328ea68b6923016d3bee13260f5648f260"
   },
   {
    "file": "pages.en-zh/common/command.md.ipynb",
@@ -16086,10 +16086,10 @@
   {
    "file": "pages.en-zh/common/command.md.ipynb",
    "id": "474e82c5",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d8d0de12bcd15659e320c5a877c175eae77e6f1d478d56e29fb9fe17c67cf3c3"
   },
   {
    "file": "pages.en-zh/common/compare.md.ipynb",
@@ -17065,10 +17065,10 @@
   {
    "file": "pages.en-zh/common/cp.md.ipynb",
    "id": "dd40a8ad",
-   "round": 1,
-   "status": "fail",
-   "rc": 64,
-   "reason": "选项不支持"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "dc6eb406264d8da80fad9036f1b43c6cb1de2d283560149655604e6803f808ed"
   },
   {
    "file": "pages.en-zh/common/cpdf.md.ipynb",
@@ -20233,18 +20233,18 @@
   {
    "file": "pages.en-zh/common/diff.md.ipynb",
    "id": "19b9cf22",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2c2143b6214f22edbc4cb4c892ecc105ae2829db14a4dea44293efdd8afcdd61"
   },
   {
    "file": "pages.en-zh/common/diff.md.ipynb",
    "id": "8ce4431e",
-   "round": 1,
-   "status": "timeout",
-   "rc": null,
-   "reason": "超时"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "71eca3b3df286b83c805a91f952921d41313a2b8188e96840905f9eab9f35c01"
   },
   {
    "file": "pages.en-zh/common/diff.md.ipynb",
@@ -20696,34 +20696,34 @@
   {
    "file": "pages.en-zh/common/django-admin.md.ipynb",
    "id": "3c390493",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9a4ccec9d4517a4bb367301e330d8130cae8cb264ce14356c1243c03176dafdc"
   },
   {
    "file": "pages.en-zh/common/django-admin.md.ipynb",
    "id": "fee6b051",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "78e2a38fb5b2593e6e1ce4f2ceaa00ae018798982f7bf3b17c527b7af7be9cc8"
   },
   {
    "file": "pages.en-zh/common/django-admin.md.ipynb",
    "id": "0372cd24",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "efe95cba15e5a519adccc3514ab44b35e978cb524e578ec8ce3048353be0d4ff"
   },
   {
    "file": "pages.en-zh/common/django-admin.md.ipynb",
    "id": "c20d76c0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "514023c56656ed4d36528412c59568f4560dbb13283b606622fc717c0e7dfa91"
   },
   {
    "file": "pages.en-zh/common/dlv.md.ipynb",
@@ -24571,18 +24571,18 @@
   {
    "file": "pages.en-zh/common/ed.md.ipynb",
    "id": "afbd9570",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "权限或隔离限制"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0e4abe7326882d4673926f279f8ad12951a914a11a1a80e8b992934c6cf5c69d"
   },
   {
    "file": "pages.en-zh/common/ed.md.ipynb",
    "id": "820b9c26",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "权限或隔离限制"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2f8690d5502af0b3d52e5d381ef1ac8f205299275cd6a4224850d552550adf73"
   },
   {
    "file": "pages.en-zh/common/edgepaint.md.ipynb",
@@ -24703,10 +24703,10 @@
   {
    "file": "pages.en-zh/common/egrep.md.ipynb",
    "id": "1fd5f56c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8ed21bb9b529d5fa98b6f5796388b7b5dd565a80446c3cf7fa194a9f901549d9"
   },
   {
    "file": "pages.en-zh/common/egrep.md.ipynb",
@@ -25614,26 +25614,26 @@
   {
    "file": "pages.en-zh/common/eslint.md.ipynb",
    "id": "66526b5e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c6096585e0a48b1a8b39b1fb169ac5007647855ec08985ec186e5bb692ef7f4c"
   },
   {
    "file": "pages.en-zh/common/eslint.md.ipynb",
    "id": "089c4142",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0cc00b5332b2950d1a9449fc432ca84f6f8530d8fb5c502b17e48158e4779c51"
   },
   {
    "file": "pages.en-zh/common/eslint.md.ipynb",
    "id": "68029c3e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5d85293d2eb1616e55a3e09f98ec020ad6e06e87ca64a29b6ef6baca23739146"
   },
   {
    "file": "pages.en-zh/common/espanso.md.ipynb",
@@ -27688,10 +27688,10 @@
   {
    "file": "pages.en-zh/common/fgrep.md.ipynb",
    "id": "8ee0cfad",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0503154603a6e678b64882e2da81e28a3c0b99ba3468fafb5508fae170a6d411"
   },
   {
    "file": "pages.en-zh/common/fgrep.md.ipynb",
@@ -27874,10 +27874,10 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "ae048ced",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e8fc69b71ccd5303e27090e8dcc8888dae5510d52f059dd027186c3e36f60fc6"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27889,10 +27889,10 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "198fc13e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a399f1dcb3ab7b68994e1e47258ed7bf5c60a5a4b251b078abe5c5afe3174d24"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27904,10 +27904,10 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "c15f954b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9adecd55af554361d6c78e3db6f50eb128f3cee0bacd4ef458077a72c3dc5c1d"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27919,10 +27919,10 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "b382758a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "989c63da79e7aac6afb52c5c97dffd56d5b1f1a632d6fdff67869abd8d782558"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27934,10 +27934,10 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "cf05df30",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "文件或路径不存在"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e810fbb84f168b7f3b7f51d8b815457aca9b380024dc468fa8d38f52b92cd0ed"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27949,18 +27949,18 @@
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "3f8df476",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "66894ebf41f0300b41401ad685361d821e25bd935029fea6259224214b98ba8b"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "03c91372",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "66894ebf41f0300b41401ad685361d821e25bd935029fea6259224214b98ba8b"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27968,7 +27968,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "reason": "macOS BSD find 不支持 GNU find 的 -daystart 选项"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
@@ -27976,23 +27976,23 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "reason": "macOS BSD find 不支持 GNU find 的 -daystart 选项"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "62ea1a8e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8f3993067e78ad54ddd9e4e3b5d06023b5a8ed137b6797ba9a8d3fd2272015cb"
   },
   {
    "file": "pages.en-zh/common/find.md.ipynb",
    "id": "af03210a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8f3993067e78ad54ddd9e4e3b5d06023b5a8ed137b6797ba9a8d3fd2272015cb"
   },
   {
    "file": "pages.en-zh/common/finger.md.ipynb",
@@ -32352,7 +32352,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-abort 脚本使用了 Bash 4+ 大小写展开语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-add.md.ipynb",
@@ -32406,26 +32406,26 @@
   {
    "file": "pages.en-zh/common/git-alias.md.ipynb",
    "id": "73975f86",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3eaea10371c69228e457c5af7141a58a07e95793a8adc20a6f0ee3cb874d1f3f"
   },
   {
    "file": "pages.en-zh/common/git-alias.md.ipynb",
    "id": "0053ea16",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "43bdb568e5ce28e79511d24762d90f2c5cf55df3fcc259a311f617c2e7a1022f"
   },
   {
    "file": "pages.en-zh/common/git-alias.md.ipynb",
    "id": "b93ccb9d",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "240ba06fa540d52f0ae57970dd8c1ab0722c742558a454a678d235770ac8b6dc"
   },
   {
    "file": "pages.en-zh/common/git-am.md.ipynb",
@@ -32555,10 +32555,10 @@
   {
    "file": "pages.en-zh/common/git-archive-file.md.ipynb",
    "id": "97c38f6b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "61724af64a87aa6fae57da89b853385860769c0248fa7d0d93b1f746bebcc3cb"
   },
   {
    "file": "pages.en-zh/common/git-archive.md.ipynb",
@@ -32605,26 +32605,26 @@
   {
    "file": "pages.en-zh/common/git-authors.md.ipynb",
    "id": "dfaa15ce",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f863fc5836791e95edb247a84fae48f405898e456d50ee7f001f69324262c55a"
   },
   {
    "file": "pages.en-zh/common/git-authors.md.ipynb",
    "id": "87368706",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7c6f998a098abef63c1e4c4f682844f281aeb39c363f508ae34b623591fccf2a"
   },
   {
    "file": "pages.en-zh/common/git-authors.md.ipynb",
    "id": "d1f086fe",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "90ed9ab61165891fd2207b6e8e4dfa90adc347d1ea7f9237616573d2d557e2a4"
   },
   {
    "file": "pages.en-zh/common/git-bisect.md.ipynb",
@@ -32793,7 +32793,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-brv 依赖 Bash 4.2+，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-bug.md.ipynb",
@@ -32875,18 +32875,18 @@
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "89bb8c84",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d326b37ac00265a9630c6acd378065114aad1f01be8f0cb52dbc0355cc8b54ff"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "5bfb255b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b8252bcf8a5f0afe975972ada7507bfdf6a5d12f27cc6301bd1fae5a3a8e49cc"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
@@ -32899,18 +32899,18 @@
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "5895b09a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ba7d37f08c2546eb53085b94d5b42d187c1abeec2a5344139705f4d3cfea410b"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "0f07a6e3",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d326b37ac00265a9630c6acd378065114aad1f01be8f0cb52dbc0355cc8b54ff"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
@@ -32918,23 +32918,23 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-bulk 遍历工作区子目录时依赖 Bash 4+ 语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "0d269392",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "919aa284a4e039c69aa52192842d1832bcf093d51b6bc18f482d4a270cb1e228"
   },
   {
    "file": "pages.en-zh/common/git-bulk.md.ipynb",
    "id": "97f18b01",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9ac393349bb3e9e5b83d4fc2580af0fcdfbfb24049737ba8c948871bea26d7e8"
   },
   {
    "file": "pages.en-zh/common/git-bundle.md.ipynb",
@@ -33009,58 +33009,58 @@
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "96da4b7d",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "312232568326d4f299f7b62d3908014e417838b0c7839443564dffcef9c5cbee"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "313de345",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0369fd0f7353addefcc354328994879f0798b74a5ecede054ee3332acc26dd92"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "58efcf2a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "77633775adaaf98e38cd226fd2e3acca4188a572762cc483c99d7b3c1fb744c5"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "82b97eac",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fcfe5afc182bc2ff683efabbcb5581b7f5b622b9c8fd4c0baf6b9fbc82df8dc9"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "4900849e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9dcd7e17c1f3cea8b1677f35445642713be3f423092e36e94231499c15cad3db"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "5bd0edef",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7838bf22a84468e8564abc7ce6f61bf4513626d802a0b4f4cbe9eb911ccfc8c1"
   },
   {
    "file": "pages.en-zh/common/git-changelog.md.ipynb",
    "id": "22141a9e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "10d90ede73ff559154399dedbee1ec4a7cc8a3b45dbb3c1081b7c94543b34bed"
   },
   {
    "file": "pages.en-zh/common/git-check-attr.md.ipynb",
@@ -33336,18 +33336,18 @@
   {
    "file": "pages.en-zh/common/git-clear-soft.md.ipynb",
    "id": "802d5c8e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e49a087dc4d63241af6e155457c02c8ba48de8af2d38177d5b24e93cbd69059f"
   },
   {
    "file": "pages.en-zh/common/git-clear.md.ipynb",
    "id": "4b8f8174",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "effa19063580abd6eb083f17c5c1566f1e85402fcc09690da0ebebbfaad1a641"
   },
   {
    "file": "pages.en-zh/common/git-clone.md.ipynb",
@@ -33466,10 +33466,10 @@
   {
    "file": "pages.en-zh/common/git-coauthor.md.ipynb",
    "id": "8cbdb23c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4cdee9ed05b739cc76866133c2eba45f0f2f99279ade53f4a16966fccdd1c99c"
   },
   {
    "file": "pages.en-zh/common/git-cola.md.ipynb",
@@ -33634,34 +33634,34 @@
   {
    "file": "pages.en-zh/common/git-commits-since.md.ipynb",
    "id": "4bf6cb40",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "518554426f8cb4b133f3770547abbf546013e089ba83fea3855283327472442c"
   },
   {
    "file": "pages.en-zh/common/git-commits-since.md.ipynb",
    "id": "7461163a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "473808123b4d12f6fcf96311feb29592b5232a34b7bdb174456feb44a0af038e"
   },
   {
    "file": "pages.en-zh/common/git-commits-since.md.ipynb",
    "id": "87453f4a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "549bab070c4690409160d421d67498318ee932fe420b45a765140fcca9af252a"
   },
   {
    "file": "pages.en-zh/common/git-commits-since.md.ipynb",
    "id": "73428395",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8753d2798f88cade8b5ca9cd3ed2a78255156bc4e0ea5a24f20d60c181f03922"
   },
   {
    "file": "pages.en-zh/common/git-config.md.ipynb",
@@ -33792,7 +33792,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-contrib 内部调用无修订参数的 git shortlog，在非交互标准输入下为空输出"
   },
   {
    "file": "pages.en-zh/common/git-count-objects.md.ipynb",
@@ -33825,10 +33825,10 @@
   {
    "file": "pages.en-zh/common/git-count.md.ipynb",
    "id": "7b4e5836",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7a573282f77582564c98ea7668fa0c98a44ed656d8cb5cf6d7c4e8b018e4fad4"
   },
   {
    "file": "pages.en-zh/common/git-count.md.ipynb",
@@ -33836,47 +33836,47 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-count --all 内部调用无修订参数的 git shortlog，在非交互标准输入下缺少作者明细"
   },
   {
    "file": "pages.en-zh/common/git-cp.md.ipynb",
    "id": "e2b6be23",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8b455fe439955994073bd05c3dfe2ab197966411ed605d3f45b34dc81e737253"
   },
   {
    "file": "pages.en-zh/common/git-cp.md.ipynb",
    "id": "5d4ef1ef",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "979e3de51fb63c0c8b0aa2e30e3f77afc7732260572ee4ddad584c17074e3a7a"
   },
   {
    "file": "pages.en-zh/common/git-create-branch.md.ipynb",
    "id": "4d212b88",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3e92dd062b6a09dae0d4510eeb893b4cf975e8085bf1d22424f9051595ca7ca7"
   },
   {
    "file": "pages.en-zh/common/git-create-branch.md.ipynb",
    "id": "adf67490",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4babe2c56e2c72ed5679c761cffa011cbd6392f57a59cad45250977942e2d778"
   },
   {
    "file": "pages.en-zh/common/git-create-branch.md.ipynb",
    "id": "5cbaa7fb",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "44f2ec431f10634d665459edbc91cbee6c02fde5db69cc694ea771f5346891c6"
   },
   {
    "file": "pages.en-zh/common/git-credential-store.md.ipynb",
@@ -33941,50 +33941,50 @@
   {
    "file": "pages.en-zh/common/git-delete-branch.md.ipynb",
    "id": "629b12f3",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c413f574ce5255a3afcac135ba4f8addc0df7367e0c075716a3e6ef3744d3d5c"
   },
   {
    "file": "pages.en-zh/common/git-delete-branch.md.ipynb",
    "id": "dd965334",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f09d40a76443f4dbdecad8c4c0ba275a65844a20ff20d55df7c17e705732cd42"
   },
   {
    "file": "pages.en-zh/common/git-delete-merged-branches.md.ipynb",
    "id": "8dcbf77c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3398fcb520abe3c3ce518946c0116a16592b502583243606ceae17ef3c77fc1a"
   },
   {
    "file": "pages.en-zh/common/git-delete-submodule.md.ipynb",
    "id": "4058dbd5",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e9a800a17a2baf7c1a7d18b353f80f2b7c70f44c3767ea2b9a596cedb7f2a256"
   },
   {
    "file": "pages.en-zh/common/git-delete-tag.md.ipynb",
    "id": "fe98d9f5",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "19fabe458dd1173e41e0ad506bbee94c2f8dae2cd6df5dab2da2ae325ab72fe5"
   },
   {
    "file": "pages.en-zh/common/git-delta.md.ipynb",
    "id": "44458133",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "1a7ba861fee0fc39af025f28b5d044b549a81545d02f4d055cfe6d2f826ce4d4"
   },
   {
    "file": "pages.en-zh/common/git-delta.md.ipynb",
@@ -33992,7 +33992,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-extras 7.5.0 的 git-delta 第二个参数改为 --diff-filter 而非第二分支名"
   },
   {
    "file": "pages.en-zh/common/git-describe.md.ipynb",
@@ -34150,7 +34150,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-effort.md.ipynb",
@@ -34158,7 +34158,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-effort.md.ipynb",
@@ -34166,7 +34166,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-effort.md.ipynb",
@@ -34174,7 +34174,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-effort.md.ipynb",
@@ -34182,7 +34182,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-effort.md.ipynb",
@@ -34190,7 +34190,7 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-effort 使用了 Bash 4.4+ 参数变换语法，macOS 系统 /bin/bash 3.2 不兼容"
   },
   {
    "file": "pages.en-zh/common/git-extras.md.ipynb",
@@ -34206,15 +34206,15 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git extras --help 调用系统 man 渲染 mdoc 手册，本机环境未定位到 git-extras man 目录"
   },
   {
    "file": "pages.en-zh/common/git-extras.md.ipynb",
    "id": "ce57137c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ba1a36e1beec3e27106c9b34cc43c82791a4b215331794492c623cdbc41707ab"
   },
   {
    "file": "pages.en-zh/common/git-fame.md.ipynb",
@@ -34283,34 +34283,34 @@
   {
    "file": "pages.en-zh/common/git-feature.md.ipynb",
    "id": "75a1428b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e83e58a6b61ecc21bf3339eea873943ac9500b88e0389e9fa0b849bf64ab7ffa"
   },
   {
    "file": "pages.en-zh/common/git-feature.md.ipynb",
    "id": "570b20af",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "46f1e61d0b4a6889bf76606f030023d1c489ba8ea019286357e0a900374996fe"
   },
   {
    "file": "pages.en-zh/common/git-feature.md.ipynb",
    "id": "3fd817d9",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "81b7058f3c0ecef01e0a27a845048f45e193c302605dfc8f717b3510d9712fdf"
   },
   {
    "file": "pages.en-zh/common/git-feature.md.ipynb",
    "id": "92c58749",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a6f3b08196be86374d266447b9803ea7b15757822ee4269b3f6a7f2ca58ce382"
   },
   {
    "file": "pages.en-zh/common/git-fetch.md.ipynb",
@@ -34560,10 +34560,10 @@
   {
    "file": "pages.en-zh/common/git-graft.md.ipynb",
    "id": "5e0f3e7c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "99ce10f3efd9271563279640fece67304729b3ce564d0e623f820fcb576484fa"
   },
   {
    "file": "pages.en-zh/common/git-grep.md.ipynb",
@@ -34683,34 +34683,34 @@
   {
    "file": "pages.en-zh/common/git-ignore.md.ipynb",
    "id": "2ab6cf73",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "81dc0f7a34c1e9f376ba084755b0e6a76ba186135c87fbed9a4616c7965c3708"
   },
   {
    "file": "pages.en-zh/common/git-ignore.md.ipynb",
    "id": "eb880c4d",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a2456df1cab131203741a5c43a0b82473d6ab36f640a3b28ee33d7421fa41247"
   },
   {
    "file": "pages.en-zh/common/git-ignore.md.ipynb",
    "id": "df81bf34",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e8114617ad3f1be8d101d39f0167e39dab1dcf5e0721979b2ae6f3d65df75067"
   },
   {
    "file": "pages.en-zh/common/git-ignore.md.ipynb",
    "id": "d51ce8f0",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "36ad2201a827a0db020f08a3d2ad39b3d6c6791c08ee02b701bcaf3e9dfb4da4"
   },
   {
    "file": "pages.en-zh/common/git-imerge.md.ipynb",
@@ -34763,18 +34763,18 @@
   {
    "file": "pages.en-zh/common/git-info.md.ipynb",
    "id": "70bc580c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5868077965e5d9e2e5ffd869c26a301d92bcf333f147661a94abf2b968ac36f9"
   },
   {
    "file": "pages.en-zh/common/git-info.md.ipynb",
    "id": "c674acdf",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "85720b61889bfe78cb9c981d6eaea9c7521b80b5446b73fc01638e8ad0f0d050"
   },
   {
    "file": "pages.en-zh/common/git-init.md.ipynb",
@@ -34921,26 +34921,26 @@
   {
    "file": "pages.en-zh/common/git-local-commits.md.ipynb",
    "id": "eb29ae47",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "93ef0951e3040cf9d59c6fadb6b8765f02fe9d4a8f43bc89d4b8d3571e07b260"
   },
   {
    "file": "pages.en-zh/common/git-lock.md.ipynb",
    "id": "05061c3e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "821985e2a969fe6f940d39030d3b620fe842b46da925af0ec7be200b8332c3ae"
   },
   {
    "file": "pages.en-zh/common/git-locked.md.ipynb",
    "id": "373afaa9",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "821985e2a969fe6f940d39030d3b620fe842b46da925af0ec7be200b8332c3ae"
   },
   {
    "file": "pages.en-zh/common/git-log.md.ipynb",
@@ -35224,34 +35224,34 @@
   {
    "file": "pages.en-zh/common/git-merge-into.md.ipynb",
    "id": "7e7c8863",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "316f14730a9089fb674bc0c86b5432033b25a2ca31b665f0a472de022b984e54"
   },
   {
    "file": "pages.en-zh/common/git-merge-into.md.ipynb",
    "id": "f38c224c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "04a864be72ac154174c5cfd4e130eb287a85907919ffde10d889a16b2fd41141"
   },
   {
    "file": "pages.en-zh/common/git-merge-repo.md.ipynb",
    "id": "3c62e14e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d641c0f9088adeb5bb9284cd97d479945a88c3b9a47b45f9276b93c2c28b7b1b"
   },
   {
    "file": "pages.en-zh/common/git-merge-repo.md.ipynb",
    "id": "25bee804",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "38eeda67ecebc582d43c99fb5faad119c2d7a558f49dc06a7840ad900aeefa26"
   },
   {
    "file": "pages.en-zh/common/git-merge.md.ipynb",
@@ -35327,18 +35327,18 @@
   {
    "file": "pages.en-zh/common/git-missing.md.ipynb",
    "id": "50ba2188",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3e2940f3cb99cbac2be396ba1e92e53761a74837d28aa73fc9ffcbf3ea6732af"
   },
   {
    "file": "pages.en-zh/common/git-missing.md.ipynb",
    "id": "f97f70b6",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b3e9adb4996b69bcea6908692699f54705596ef47eff319fa50f7021ccca1341"
   },
   {
    "file": "pages.en-zh/common/git-mr.md.ipynb",
@@ -35452,18 +35452,18 @@
   {
    "file": "pages.en-zh/common/git-obliterate.md.ipynb",
    "id": "694c46d9",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6750e84d058aaca09eaad056292103dfa4ee8818e0c1dda24077d4debedfa391"
   },
   {
    "file": "pages.en-zh/common/git-obliterate.md.ipynb",
    "id": "546c5ac0",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8cb944ac9284586f237a94962378b089b9b345120f3ee0ee82fbdcebd5882a9d"
   },
   {
    "file": "pages.en-zh/common/git-pr.md.ipynb",
@@ -35646,26 +35646,26 @@
   {
    "file": "pages.en-zh/common/git-reauthor.md.ipynb",
    "id": "480ae2bd",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "cef28461e23f40602fddd4002fbc7e550592e22d28f924537faf68df86c2bda2"
   },
   {
    "file": "pages.en-zh/common/git-reauthor.md.ipynb",
    "id": "a4f81ba4",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f1c5a45039164dcc03b035946a7c39fb1bf5a6ff5b89c1390f8d80ebba0834a7"
   },
   {
    "file": "pages.en-zh/common/git-reauthor.md.ipynb",
    "id": "d45a996c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "be67993992ca502f194503d17da22f7424366b0242c040e2a3345766c23d4ea2"
   },
   {
    "file": "pages.en-zh/common/git-rebase.md.ipynb",
@@ -35924,34 +35924,34 @@
   {
    "file": "pages.en-zh/common/git-rename-branch.md.ipynb",
    "id": "315d225c",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "35c3c91a7b3b3e62e8e77f73e2072c50b04d8728ec0e9ebc52cb327fc5a1e038"
   },
   {
    "file": "pages.en-zh/common/git-rename-branch.md.ipynb",
    "id": "c62b19c8",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "35c3c91a7b3b3e62e8e77f73e2072c50b04d8728ec0e9ebc52cb327fc5a1e038"
   },
   {
    "file": "pages.en-zh/common/git-rename-branch.md.ipynb",
    "id": "363dae31",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fffdb16943ddf5516647d9b4089592da984569b1b1b31766b492da03214e149e"
   },
   {
    "file": "pages.en-zh/common/git-rename-branch.md.ipynb",
    "id": "0c2a3f3d",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fffdb16943ddf5516647d9b4089592da984569b1b1b31766b492da03214e149e"
   },
   {
    "file": "pages.en-zh/common/git-rename-remote.md.ipynb",
@@ -35959,15 +35959,15 @@
    "round": 1,
    "status": "fail",
    "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "reason": "git-extras 7.5.0 的 git-rename-remote 将两个远端名合并为单个参数传给 git remote rename（上游缺陷）"
   },
   {
    "file": "pages.en-zh/common/git-rename-tag.md.ipynb",
    "id": "941d4add",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bb515d97918dac1c52b2da2c0b2e4389315d26481b1a0667cd15869beca61a64"
   },
   {
    "file": "pages.en-zh/common/git-repack.md.ipynb",
@@ -36053,18 +36053,18 @@
   {
    "file": "pages.en-zh/common/git-reset-file.md.ipynb",
    "id": "fd0a36ba",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5c895246d27ef88185e9971f5b02955b8cf03cf9754002884883d1a756826dfa"
   },
   {
    "file": "pages.en-zh/common/git-reset-file.md.ipynb",
    "id": "51575313",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "771c691d80e0f0e22fbd8328ecb1538794298a954d361c24bd909c24ecabd0de"
   },
   {
    "file": "pages.en-zh/common/git-reset.md.ipynb",
@@ -36274,18 +36274,18 @@
   {
    "file": "pages.en-zh/common/git-root.md.ipynb",
    "id": "c713bff7",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "29ba7bed60f30629d32ffb2e91f09afcfd2419030a54afcccad1ff848a7af2f9"
   },
   {
    "file": "pages.en-zh/common/git-root.md.ipynb",
    "id": "6d7cea34",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8b4dedca321951651ea86c334a3013ab7ea4e75d27b6997fe156afd63609f616"
   },
   {
    "file": "pages.en-zh/common/git-scp.md.ipynb",
@@ -36393,34 +36393,34 @@
   {
    "file": "pages.en-zh/common/git-sed.md.ipynb",
    "id": "5c06001b",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d094c810481b877745cfd983f12fc9af3d29b6ca8e332cf3978fd0e0b320a722"
   },
   {
    "file": "pages.en-zh/common/git-sed.md.ipynb",
    "id": "d1e49953",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "40c73c8410eebc726ab88c9c7a4666c2ee4c123bc73823c5573d1fa8302ef296"
   },
   {
    "file": "pages.en-zh/common/git-sed.md.ipynb",
    "id": "cee5a7d1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bd64a3ba3fcd50a4d835c40d06578dcf2783495dca0908e85cc7f0bbbd4b9a67"
   },
   {
    "file": "pages.en-zh/common/git-sed.md.ipynb",
    "id": "b5422f2f",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7d3565c7bc729e668d1e6ea31c2dfb2271ebad943066f2eaa85af643b072272f"
   },
   {
    "file": "pages.en-zh/common/git-send-email.md.ipynb",
@@ -36465,18 +36465,18 @@
   {
    "file": "pages.en-zh/common/git-setup.md.ipynb",
    "id": "877df256",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "97ef2370ad91ab3cb4a17bab8f414e53fb0f0ec44ac399fa58fc928e4a21bdc1"
   },
   {
    "file": "pages.en-zh/common/git-setup.md.ipynb",
    "id": "8793d509",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "658e8c4b9035548ee72051b4d8064930014d20b7d0c4d3daea4ec5b1420b1a32"
   },
   {
    "file": "pages.en-zh/common/git-shortlog.md.ipynb",
@@ -36593,10 +36593,10 @@
   {
    "file": "pages.en-zh/common/git-show-merged-branches.md.ipynb",
    "id": "3c92b4fd",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d3d1df89190bf61bd6d9c9864d3ba64cf468cae9c597d3e2d7579e72654de547"
   },
   {
    "file": "pages.en-zh/common/git-show-ref.md.ipynb",
@@ -36629,18 +36629,18 @@
   {
    "file": "pages.en-zh/common/git-show-tree.md.ipynb",
    "id": "5d0a0c34",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4153db5ced34ea7d88ed854a380070d651c11c95041300e7b2c4ce89782db79b"
   },
   {
    "file": "pages.en-zh/common/git-show-unmerged-branches.md.ipynb",
    "id": "d1f5f9c6",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fa7a097f5114ca5da975a69088d89807ebbaa65e72a49dd064aa0a887c3181bd"
   },
   {
    "file": "pages.en-zh/common/git-show.md.ipynb",
@@ -36725,34 +36725,34 @@
   {
    "file": "pages.en-zh/common/git-squash.md.ipynb",
    "id": "7d066d47",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8180f02b2d7bca91edcc75d0328fd070c5a7f5660d93cdd0733e603c5123e176"
   },
   {
    "file": "pages.en-zh/common/git-squash.md.ipynb",
    "id": "4b51d96f",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f2e0cca089524e026f0d08d6431e034aaf1ab9c446ad87985115484fd1bd8028"
   },
   {
    "file": "pages.en-zh/common/git-squash.md.ipynb",
    "id": "770029aa",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0b26958ad6d6d2aa18677a967890db9d0a5f7ea1915f5579135e776c02b5b6a7"
   },
   {
    "file": "pages.en-zh/common/git-squash.md.ipynb",
    "id": "769a22c2",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "1fcf09cc342dacb1c7b3fe605bf127628982f6568741eb37deb9e8d27d6b45fe"
   },
   {
    "file": "pages.en-zh/common/git-stage.md.ipynb",
@@ -36806,58 +36806,58 @@
   {
    "file": "pages.en-zh/common/git-stamp.md.ipynb",
    "id": "30fa30b3",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "90209952531ade3a068b474433cc8e420f252dc3bf99118394950042b29561e3"
   },
   {
    "file": "pages.en-zh/common/git-stamp.md.ipynb",
    "id": "d848dcd1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e27bdf6f0e8ff03258fe1901a7cd4c2bf7b929df72a5e4579dbc06c9d245964d"
   },
   {
    "file": "pages.en-zh/common/git-stamp.md.ipynb",
    "id": "b5f412f0",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "463e325c4bd7afd89aa0fe06bcf36379a4fc74584b02f4adbae9109a6d143c1b"
   },
   {
    "file": "pages.en-zh/common/git-standup.md.ipynb",
    "id": "036af0a1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6e293ef336508ebc6e5fb3d08522445f535b30619edecebcf95fc68c962438b2"
   },
   {
    "file": "pages.en-zh/common/git-standup.md.ipynb",
    "id": "ad84190a",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e711fc24c836489d493c7f75ccac91dc143a5d609a3e289f819aac9cfd5fa2a4"
   },
   {
    "file": "pages.en-zh/common/git-standup.md.ipynb",
    "id": "bf36d4dd",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ccc1f476cdff150c7191bb4c460c3afd649ef00ffc9f2b23e78b698419832310"
   },
   {
    "file": "pages.en-zh/common/git-standup.md.ipynb",
    "id": "69ff1c86",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "14bb186354fbe25bf67505f45270d82d7845dff595acfa064e1cc568cccb9db0"
   },
   {
    "file": "pages.en-zh/common/git-stash.md.ipynb",
@@ -37030,34 +37030,34 @@
   {
    "file": "pages.en-zh/common/git-summary.md.ipynb",
    "id": "fa8904f6",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b307f08b306c52b09bbd9af3714e4bca61a04a6ed1e1a6aa4d0be98b858afcc5"
   },
   {
    "file": "pages.en-zh/common/git-summary.md.ipynb",
    "id": "9fa72215",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "48363a71b9f9180edd3e522240d3892a13065e982c9830ff005b58ed83e89bed"
   },
   {
    "file": "pages.en-zh/common/git-summary.md.ipynb",
    "id": "73536183",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bd3e60e7ed8485afe8f4110afa6557689d261cb4815bde88cdb205f5dad75fa4"
   },
   {
    "file": "pages.en-zh/common/git-summary.md.ipynb",
    "id": "1844c7d7",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "86bf21a83f7a19eb95cd72508dceec9276022d9cfdf7a41e55a16532bed4d305"
   },
   {
    "file": "pages.en-zh/common/git-svn.md.ipynb",
@@ -37223,26 +37223,26 @@
   {
    "file": "pages.en-zh/common/git-sync.md.ipynb",
    "id": "62bd4a26",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "439c17f1cb9f0635d79ca820eb2a79202d26114360af3a81ec7cc38e2b7af30d"
   },
   {
    "file": "pages.en-zh/common/git-sync.md.ipynb",
    "id": "6e7b58c0",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c6b36f7b7845a168da30e508dfb972cfa716ab312d12f0eb2a23b82084b58fb8"
   },
   {
    "file": "pages.en-zh/common/git-sync.md.ipynb",
    "id": "d6b6c42d",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e58962741c6013a42079af891eef2afe5071b16a1ea010b55dc31aa3f81bb94c"
   },
   {
    "file": "pages.en-zh/common/git-tag.md.ipynb",
@@ -37296,34 +37296,34 @@
   {
    "file": "pages.en-zh/common/git-touch.md.ipynb",
    "id": "8178dc18",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "903b630ecd1f72cb778110160191c9b54553b5a194efbb93e067fc7653765c0d"
   },
   {
    "file": "pages.en-zh/common/git-undo.md.ipynb",
    "id": "d90dc459",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7ac90587a2e5169d400697506e7f946a71633f65c2a5e95ac99d5f5ec1b14db1"
   },
   {
    "file": "pages.en-zh/common/git-undo.md.ipynb",
    "id": "c9dc6133",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "8c83ad1deb5095ec5517773ae466411503b4a0299cc7a8c9d5e300722d17bbd0"
   },
   {
    "file": "pages.en-zh/common/git-unlock.md.ipynb",
    "id": "3ef349d4",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0716a65a0d48281b70f0020f3c17e27248062bf1c2f0b68e5145b23987bf21c5"
   },
   {
    "file": "pages.en-zh/common/git-unpack-file.md.ipynb",
@@ -37356,18 +37356,18 @@
   {
    "file": "pages.en-zh/common/git-utimes.md.ipynb",
    "id": "0c2a3acf",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "4a1ea2d40230c7df587a02dbe58a782ad8d21116121479d2d4669b47d103d69d"
   },
   {
    "file": "pages.en-zh/common/git-utimes.md.ipynb",
    "id": "397cb804",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "缺少 Git 子命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "98160703b514eab4d6171bdc9bf401d6523e065ee963d278319da4125c5c9365"
   },
   {
    "file": "pages.en-zh/common/git-var.md.ipynb",
@@ -40774,10 +40774,10 @@
   {
    "file": "pages.en-zh/common/grep.md.ipynb",
    "id": "a389f470",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ffe1b4881ded06e780ab067f5922a2b465bd2137e6b1215a117fc15e562b5c2b"
   },
   {
    "file": "pages.en-zh/common/grep.md.ipynb",
@@ -44692,10 +44692,10 @@
   {
    "file": "pages.en-zh/common/id.md.ipynb",
    "id": "357ca842",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "ecc9bfb145a4112488a824d63fb13a1986a66801c20cb0a8f00a9a9f20382385"
   },
   {
    "file": "pages.en-zh/common/id3tag.md.ipynb",
@@ -46769,50 +46769,50 @@
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "374be770",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f440803578d5e87c4febb414f59b4f846a0a216b4d7104d4ac30e660a171616c"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "502fee7b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "676f3723b19755bbe24646d1d4fb60fb4eeb7fd89496844c52c2f159393c1ee9"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "d8c95788",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a73c3cc456adfe35f3e71014e9a8d68b2e1a75b284edffb3f5af23ab6c349ca6"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "02a3df88",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a4b25d809db17f504b179a3671127ddeee2b68d4e3fa8129454b7bb2d7254da3"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "50e1c1fe",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e2c25a6d42c1f3d57844da237fd2c0527b5e2e5662f8d5c06704491a4cee1370"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "c1dab63b",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f73f880f3276807a68462db62a1ea4dc48c6d40e4330d4fef5d5da0006fbd6a7"
   },
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
@@ -46825,10 +46825,10 @@
   {
    "file": "pages.en-zh/common/jest.md.ipynb",
    "id": "4de6c193",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9f156c23333b07f9820e6a92a58a1d96b998c3bba5b0f29543b24c7a35b7ad4c"
   },
   {
    "file": "pages.en-zh/common/jetifier.md.ipynb",
@@ -52887,18 +52887,18 @@
   {
    "file": "pages.en-zh/common/make.md.ipynb",
    "id": "6d0c7fd3",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f5bb991cb35288005beeadb281fd9cf9326018360370f84dcb2a282fd49433c8"
   },
   {
    "file": "pages.en-zh/common/make.md.ipynb",
    "id": "4e0821d6",
-   "round": 1,
-   "status": "fail",
-   "rc": 2,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f5bb991cb35288005beeadb281fd9cf9326018360370f84dcb2a282fd49433c8"
   },
   {
    "file": "pages.en-zh/common/make.md.ipynb",
@@ -54861,26 +54861,26 @@
   {
    "file": "pages.en-zh/common/mocha.md.ipynb",
    "id": "891e0179",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "11aeacf7fe4463fa2b7c56e348b138fc046c3ae78a11ea452683d8190bf8a05f"
   },
   {
    "file": "pages.en-zh/common/mocha.md.ipynb",
    "id": "e5c521c4",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "59f51c9074c2ef98b97fc17e810cdccd4fdf1b13d1f20da1f1fb5329061370c4"
   },
   {
    "file": "pages.en-zh/common/mocha.md.ipynb",
    "id": "5e0094db",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7a02c3e82500a9ca8b6afc8960bc379b2f3671ce1bdcda476bc2f180049796ab"
   },
   {
    "file": "pages.en-zh/common/mocha.md.ipynb",
@@ -54893,10 +54893,10 @@
   {
    "file": "pages.en-zh/common/mocha.md.ipynb",
    "id": "f4fc8919",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e3974dab16d62a196fb7908ab9040858baff17064a5d15c64b3ec246b7f0485b"
   },
   {
    "file": "pages.en-zh/common/moe.md.ipynb",
@@ -59290,10 +59290,10 @@
   {
    "file": "pages.en-zh/common/nm.md.ipynb",
    "id": "9f943a44",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b8d9e50e9269f1689cef6ab5c10cbf570a5c2ff9faa978ccff6547b3fcc71cbc"
   },
   {
    "file": "pages.en-zh/common/nmap.md.ipynb",
@@ -65817,50 +65817,50 @@
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "2297f235",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e1bec087e777e94ae726031ad4c17efc14911bbe08d6a3d75c2e33215f50e41c"
   },
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "26cfe0df",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "fb9eb3004907328239ad85fecf11e362daca2486d30864439de185c025042a89"
   },
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "280c1ef1",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "859886da1ad7da47ac1714cac12e7448f98d9d23536bd926ea1c06fc923f73e7"
   },
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "d4fb63b4",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6a6d78ccf7f5e906ce557527f917bd6f7fb87fbd748c9671add56a3d59276fd9"
   },
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "73b381f8",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "18da117d2820fc11fda8099d03b59fad09f74035fdc350a50f6c93bce8b5e060"
   },
   {
    "file": "pages.en-zh/common/pinky.md.ipynb",
    "id": "13555286",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "56fbeb6bf6a5c7e7e9ad822541a582306148bf2bfe778598f8697e5d239cf997"
   },
   {
    "file": "pages.en-zh/common/pint.md.ipynb",
@@ -70678,10 +70678,10 @@
   {
    "file": "pages.en-zh/common/pytest.md.ipynb",
    "id": "fbce1301",
-   "round": 1,
-   "status": "fail",
-   "rc": 5,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "cd680ba4110ef038c68cad27060c725b5eff9485574fab83220ae41856e5cbb3"
   },
   {
    "file": "pages.en-zh/common/pytest.md.ipynb",
@@ -70693,18 +70693,18 @@
   {
    "file": "pages.en-zh/common/pytest.md.ipynb",
    "id": "0cd47e8c",
-   "round": 1,
-   "status": "fail",
-   "rc": 5,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "545318b4ac1d0066ec8269dd4ef4992d5e763df693cf110572fc6260f0c5a43d"
   },
   {
    "file": "pages.en-zh/common/pytest.md.ipynb",
    "id": "76c70206",
-   "round": 1,
-   "status": "fail",
-   "rc": 5,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "202d6e677e30fde5ab33e92501d87fab1bc6823b68de475f797b534be7284d75"
   },
   {
    "file": "pages.en-zh/common/python.md.ipynb",
@@ -77345,34 +77345,34 @@
   {
    "file": "pages.en-zh/common/shred.md.ipynb",
    "id": "adaaad78",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b3c614e000972b9dfbac462145eeee7e79a016d6fe2956bda012c9449de90fd2"
   },
   {
    "file": "pages.en-zh/common/shred.md.ipynb",
    "id": "d58849ec",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b11747aff1134b524137497f7a9455e39463c28ac81540c5b076485b87396b22"
   },
   {
    "file": "pages.en-zh/common/shred.md.ipynb",
    "id": "1ac3392e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "add80b9177aeeeea36ab34200ef50931535060a71f38ce03e954f4afcf29cb54"
   },
   {
    "file": "pages.en-zh/common/shred.md.ipynb",
    "id": "153409bc",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6808e447da54f767a71c6ab3e381ead6658e4936d5cc6c006fe2f55cf84c5e58"
   },
   {
    "file": "pages.en-zh/common/shuf.md.ipynb",
@@ -78977,9 +78977,10 @@
   {
    "file": "pages.en-zh/common/split.md.ipynb",
    "id": "e1baf4e4",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:dd"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b71f24ad6d4240e3c4aeacd6477b7a132339656311b50dae38648cc5b065b891"
   },
   {
    "file": "pages.en-zh/common/sponge.md.ipynb",
@@ -79891,34 +79892,34 @@
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "340014b0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "e383a98abb1746689c53e13bb4944e74bf9bc528d25bd52228d5c66073b0d205"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "3e854f6d",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "0f6a51a8937bd022c2a081bf7e0f14f8e39c6997b2ba7e1f8b5b0642810a5824"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "43f30042",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "c41d23822e8e155a46995779564dffe69e920c21bdc3b1da8bedfb51555c223e"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "8a696711",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5e1977a4794ec37093f554c169e97e7ffec6a0643bbed2846458c1ca200ae033"
   },
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
@@ -79939,10 +79940,10 @@
   {
    "file": "pages.en-zh/common/standard.md.ipynb",
    "id": "c4248fe7",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3646194e413fca693ab48a6cdecfe723b3dc9811188c6bc8dd248e9c21e31968"
   },
   {
    "file": "pages.en-zh/common/starship-init.md.ipynb",
@@ -80085,26 +80086,26 @@
   {
    "file": "pages.en-zh/common/stdbuf.md.ipynb",
    "id": "1ff1927a",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "5b4d829d3707e76e72c36e48489ce53c3bf389d93c8301fc0229438dad32748e"
   },
   {
    "file": "pages.en-zh/common/stdbuf.md.ipynb",
    "id": "f16fe631",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9ce8bb770601f7cf2897a5c0581a6ffa7a92c53605aec94f53bb62d67c6d6d09"
   },
   {
    "file": "pages.en-zh/common/stdbuf.md.ipynb",
    "id": "845cf7e2",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "选项不支持"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7ad81f704bee986d4ddc9d29ee83642f9aea80b8b53c5d12f91d01c7e18a3445"
   },
   {
    "file": "pages.en-zh/common/steam.md.ipynb",
@@ -90018,7 +90019,7 @@
    "round": 1,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "weasyprint 缺少本机 Pango/GObject 原生共享库"
   },
   {
    "file": "pages.en-zh/common/weasyprint.md.ipynb",
@@ -90026,7 +90027,7 @@
    "round": 1,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "weasyprint 缺少本机 Pango/GObject 原生共享库"
   },
   {
    "file": "pages.en-zh/common/weasyprint.md.ipynb",
@@ -90034,7 +90035,7 @@
    "round": 1,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "weasyprint 缺少本机 Pango/GObject 原生共享库"
   },
   {
    "file": "pages.en-zh/common/weasyprint.md.ipynb",
@@ -90042,7 +90043,7 @@
    "round": 1,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "weasyprint 缺少本机 Pango/GObject 原生共享库"
   },
   {
    "file": "pages.en-zh/common/weasyprint.md.ipynb",
@@ -90050,7 +90051,7 @@
    "round": 1,
    "status": "fail",
    "rc": 127,
-   "reason": "未找到命令"
+   "reason": "weasyprint 缺少本机 Pango/GObject 原生共享库"
   },
   {
    "file": "pages.en-zh/common/web-ext.md.ipynb",
@@ -90489,34 +90490,34 @@
   {
    "file": "pages.en-zh/common/which.md.ipynb",
    "id": "57bbff59",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "68b3c5aac23738592b2cd53a1af243a0062956229734790ea0f5b9c6bc4f1272"
   },
   {
    "file": "pages.en-zh/common/which.md.ipynb",
    "id": "ff33e137",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "68b3c5aac23738592b2cd53a1af243a0062956229734790ea0f5b9c6bc4f1272"
   },
   {
    "file": "pages.en-zh/common/which.md.ipynb",
    "id": "23a754e1",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d47d50ca0555f7bb80cd2581330d776ca3820c80533bbf18cab28e1a3dc3f1eb"
   },
   {
    "file": "pages.en-zh/common/which.md.ipynb",
    "id": "97ceccfa",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 9,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d47d50ca0555f7bb80cd2581330d776ca3820c80533bbf18cab28e1a3dc3f1eb"
   },
   {
    "file": "pages.en-zh/common/while.md.ipynb",
@@ -93403,7 +93404,7 @@
    "round": 1,
    "status": "fail",
    "rc": 2,
-   "reason": "权限或隔离限制"
+   "reason": "macOS zdiff 内部管道句柄在 sandbox-exec 文件写限制下触发 diff Operation not permitted"
   },
   {
    "file": "pages.en-zh/common/zdiff.md.ipynb",
@@ -93411,7 +93412,7 @@
    "round": 1,
    "status": "fail",
    "rc": 2,
-   "reason": "权限或隔离限制"
+   "reason": "macOS zdiff 内部管道句柄在 sandbox-exec 文件写限制下触发 diff Operation not permitted"
   },
   {
    "file": "pages.en-zh/common/zeek.md.ipynb",
@@ -147532,5 +147533,11 @@
   "ok": 39,
   "fail": 0,
   "edits": 0
+ },
+ "round9": {
+  "ok": 185,
+  "fail": 0,
+  "timeout": 0,
+  "edits": 171
  }
 }
