@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。 第13轮：禁网临时目录验证 Gunicorn、Uvicorn 和 Waitress，本地 HTTP 响应断言，仅退出码 0 后写回。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。 第13轮：禁网临时目录验证 Gunicorn、Uvicorn 和 Waitress，本地 HTTP 响应断言，仅退出码 0 后写回。 第14轮：禁网沙箱逐条验证 hashid 标准输入和自定义 Ansible 清单，检查输出及源码摘要。",
  "counts": {
-  "ok": 3055,
+  "ok": 3057,
   "skipped": 3336,
-  "fail": 12580,
+  "fail": 12578,
   "timeout": 179
  },
  "retry": {
@@ -4046,10 +4046,10 @@
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
    "id": "f0cd2192",
-   "round": 10,
-   "status": "fail",
-   "rc": 127,
-   "reason": "页面命令拼写为 ansbile-inventory，不是可执行程序"
+   "round": 14,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f16089c0212ff67504ccdd9b8f8f5b083f04e2dcfae257a2dccf73cf1f23cc52"
   },
   {
    "file": "pages.en-zh/common/ansible-inventory.md.ipynb",
@@ -41888,10 +41888,10 @@
   {
    "file": "pages.en-zh/common/hashid.md.ipynb",
    "id": "e8c013fa",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 14,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9ff052bed9c0e5c22d31192820ece12f50972e03460f39ad215799fef1d65fa4"
   },
   {
    "file": "pages.en-zh/common/hashid.md.ipynb",
@@ -147568,5 +147568,9 @@
  "round13": {
   "ok": 23,
   "edits": 23
+ },
+ "round14": {
+  "ok": 2,
+  "edits": 2
  }
 }
