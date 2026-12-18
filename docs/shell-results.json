@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。 第13轮：禁网临时目录验证 Gunicorn、Uvicorn 和 Waitress，本地 HTTP 响应断言，仅退出码 0 后写回。 第14轮：禁网沙箱逐条验证 hashid 标准输入和自定义 Ansible 清单，检查输出及源码摘要。 第16轮：禁网沙箱逐条验证 go fmt 当前目录、子目录、空跑和执行跟踪，核对改写文件名或 gofmt 命令输出。 第17轮：禁网沙箱逐条验证 go test 基准测试及 go vet 当前包、检查器帮助和并发参数，核对测试输出、帮助文本及无诊断结果。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。 第13轮：禁网临时目录验证 Gunicorn、Uvicorn 和 Waitress，本地 HTTP 响应断言，仅退出码 0 后写回。 第14轮：禁网沙箱逐条验证 hashid 标准输入和自定义 Ansible 清单，检查输出及源码摘要。 第16轮：禁网沙箱逐条验证 go fmt 当前目录、子目录、空跑和执行跟踪，核对改写文件名或 gofmt 命令输出。 第17轮：禁网沙箱逐条验证 go test 基准测试及 go vet 当前包、检查器帮助和并发参数，核对测试输出、帮助文本及无诊断结果。 第18轮：禁网沙箱逐条验证 go doc 当前包、标准库文档、源码和指定符号，检查输出及源码摘要。",
  "counts": {
-  "ok": 3070,
-  "skipped": 3330,
-  "fail": 12571,
+  "ok": 3080,
+  "skipped": 3322,
+  "fail": 12569,
   "timeout": 179
  },
  "retry": {
@@ -39016,74 +39016,82 @@
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "55976cfb",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "558acf64ae29003c7e10217a6d5541e6545927a9b93532b957055d464a4b09fd"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "a81c221e",
-   "round": 1,
-   "status": "fail",
-   "rc": 1,
-   "reason": "非零退出，原因待核实"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "558acf64ae29003c7e10217a6d5541e6545927a9b93532b957055d464a4b09fd"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "46ee3caf",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "42e1b49dabb065ba3ee1cfe6e588dce18fab11b5ae9bc838e108173ae6851edf"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "f0fb0b7f",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "42e1b49dabb065ba3ee1cfe6e588dce18fab11b5ae9bc838e108173ae6851edf"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "78e63ce3",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7fd2482e905c6210604c790a2dd60344c58c9dc766a362ed5a6dea3972a2be65"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "7e73f600",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "7fd2482e905c6210604c790a2dd60344c58c9dc766a362ed5a6dea3972a2be65"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "aebbf5ef",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6cce29b407d141ba027f7c9883453a66e70fbdb3ddc0021d6403ebcccc78fc8b"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "7cb3efad",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "6cce29b407d141ba027f7c9883453a66e70fbdb3ddc0021d6403ebcccc78fc8b"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "6287d2d6",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "832fc9963a9c45fe1400b2863f095eda8ab14a61d4447656000d167723ca3c61"
   },
   {
    "file": "pages.en-zh/common/go-doc.md.ipynb",
    "id": "66440f8e",
-   "round": 1,
-   "status": "skipped",
-   "reason": "unsafe:init"
+   "round": 18,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "832fc9963a9c45fe1400b2863f095eda8ab14a61d4447656000d167723ca3c61"
   },
   {
    "file": "pages.en-zh/common/go-env.md.ipynb",
@@ -147593,5 +147601,10 @@
   "ok": 4,
   "edits": 0,
   "note": "仅复测并更正四条既有夹具的报告状态，Notebook 源码未修改。"
+ },
+ "round18": {
+  "ok": 10,
+  "edits": 2,
+  "note": "两条当前包示例添加离线夹具，八条既有夹具验证后更新状态。"
  }
 }
