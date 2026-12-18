@@ -13,4 +13,4 @@
 
 - Decrypt a `.zip` or `.gz` archive and print the content:
 
-`funzip -password {{password}} {{path/to/archive}}`
+`funzip -{{password}} {{path/to/archive}}`
