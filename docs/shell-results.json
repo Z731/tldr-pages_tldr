@@ -1,9 +1,9 @@
 {
- "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。",
+ "note": "按文件和单元 ID 取最近记录。第 1、2 轮是原执行器结果，ok 仅表示退出码 0，不保证管道各步和输出正确。第 3 轮为单进程本地复测，使用 GNU coreutils、隔离 venv 和仓库页面离线缓存。skipped 为未执行，unsafe 是原过滤器匹配词。 第4轮：macOS 原生 base64 往返或明文比对、csvsql 行内容比对、tldr 本地缓存查询检查退出码与非空输出。retry 和 edits 仅指第3轮。 第5轮：macOS 下使用 GNU coreutils 和本地工具，禁网、临时目录及样例输入，启用 pipefail，检查退出码和基本输出。sha256 为该轮单元源码摘要。 第6轮：macOS 临时目录内禁网串行执行，启用 pipefail，检查退出状态，部分示例另核对输出或生成文件。 第7轮：macOS 禁网临时目录，使用 GNU coreutils，检查退出码和输出；Pyflakes 和静默校验预期无标准输出。 第8轮：使用隔离 venv 工具并在禁网临时目录运行，核对退出码、输出或生成文件；timeout 示例改为 sleep 1 以保证正常返回 0。 第9轮：在禁网临时目录和本地裸仓库夹具中逐条验证 git-extras、测试框架及常用构建/文本工具，核对退出码与输出。 第10轮：隔离目录、禁网、串行验证 Git/Ansible/virtualenv/topydo/watson/in2csv；仅在退出码 0 后写回。 第11轮：隔离目录串行验证 yq/cmark/cheat/standard/eslint/pre-commit/tox/poetry/docsify/twine/ts-node，仅在退出码 0 后写回。 第12轮：禁网隔离目录验证 Rich 本地 pager、csvpy、Xonsh、Flask、Pipenv 本地 wheel 夹具及 Bower 本地依赖夹具；仅退出码 0 后写回。 第13轮：禁网临时目录验证 Gunicorn、Uvicorn 和 Waitress，本地 HTTP 响应断言，仅退出码 0 后写回。",
  "counts": {
-  "ok": 3032,
+  "ok": 3055,
   "skipped": 3336,
-  "fail": 12603,
+  "fail": 12580,
   "timeout": 179
  },
  "retry": {
@@ -41355,98 +41355,98 @@
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "9e3242fe",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9c9f81aaa73d312d4e0e241e6107fe368e7e34870a031a4e17dfea24d0bffd07"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "a3c23012",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9c9f81aaa73d312d4e0e241e6107fe368e7e34870a031a4e17dfea24d0bffd07"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "902d8e12",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9c9f81aaa73d312d4e0e241e6107fe368e7e34870a031a4e17dfea24d0bffd07"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "e09404f2",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9c9f81aaa73d312d4e0e241e6107fe368e7e34870a031a4e17dfea24d0bffd07"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "184820bd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a4b9f37c101c3851f94a789d8a62db5ac40ffad465f7c9e9823a88fddbea3660"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "2d192f97",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "a4b9f37c101c3851f94a789d8a62db5ac40ffad465f7c9e9823a88fddbea3660"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "6ce5cd58",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2f3756e1c683b1d6c2b335f398e6e401cf185b252d8771b5fd635d08b5356b55"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "a50e466a",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2f3756e1c683b1d6c2b335f398e6e401cf185b252d8771b5fd635d08b5356b55"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "88502eeb",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b92650fe89782248f49749bed077f71592859d732bf0283df6e51ec089647aa6"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "5e3c60dd",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "b92650fe89782248f49749bed077f71592859d732bf0283df6e51ec089647aa6"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "53fd5994",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3d267592faed96e4bee81335070d6fb57a3e3cb021e1685614a5b49d771b594b"
   },
   {
    "file": "pages.en-zh/common/gunicorn.md.ipynb",
    "id": "f0057c3a",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "3d267592faed96e4bee81335070d6fb57a3e3cb021e1685614a5b49d771b594b"
   },
   {
    "file": "pages.en-zh/common/gunzip.md.ipynb",
@@ -87281,42 +87281,42 @@
   {
    "file": "pages.en-zh/common/uvicorn.md.ipynb",
    "id": "7f08fab0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bfea63760b9a0b4f85556591aa4c5dfc17a25f65feb4b23bb1629fda6278d9df"
   },
   {
    "file": "pages.en-zh/common/uvicorn.md.ipynb",
    "id": "374eb62e",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "bfea63760b9a0b4f85556591aa4c5dfc17a25f65feb4b23bb1629fda6278d9df"
   },
   {
    "file": "pages.en-zh/common/uvicorn.md.ipynb",
    "id": "8e341d66",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "f92727a6aab9dd8482acbedc329a05418e53ce9c939ab60b8360121db5a07fe5"
   },
   {
    "file": "pages.en-zh/common/uvicorn.md.ipynb",
    "id": "2f6a3d5c",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2450366b5c1f3c0d518f384e2bc8997f2d0f0d978188a5332b0ce15b5cc9bbdb"
   },
   {
    "file": "pages.en-zh/common/uvicorn.md.ipynb",
    "id": "c3e12bed",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "614840a9e962e82242176ef9766437de0799978d390a1763746ea74643c5010d"
   },
   {
    "file": "pages.en-zh/common/vagrant.md.ipynb",
@@ -89473,50 +89473,50 @@
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "bef1b274",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9d4b96c7e805dd8c7b443b1181708c4c7001000e441a8ebe8f445254f7f6b099"
   },
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "484827b3",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "9d4b96c7e805dd8c7b443b1181708c4c7001000e441a8ebe8f445254f7f6b099"
   },
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "06e58898",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "d13805c5a40c3c9dd2348af13da1d8a5109ec4afc1cff3b44d5192f3c3294a74"
   },
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "7ea8e6b0",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2525111216b3d375161ddab096c2c93bf2981d8808faea09517c6beb4e2fd6e2"
   },
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "8ea4dcdb",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "09fcbef834d59423564a260fb605ed9c0c7b58bf762d858917cb01d250d82067"
   },
   {
    "file": "pages.en-zh/common/waitress-serve.md.ipynb",
    "id": "defd2937",
-   "round": 1,
-   "status": "fail",
-   "rc": 127,
-   "reason": "未找到命令"
+   "round": 13,
+   "status": "ok",
+   "rc": 0,
+   "sha256": "2e8bb77556280de976c62e1ba5f1647f81c96c6cb01bf4a6eb211893efed207f"
   },
   {
    "file": "pages.en-zh/common/wal.md.ipynb",
@@ -147564,5 +147564,9 @@
   "fail": 2,
   "reasons": 3,
   "edits": 30
+ },
+ "round13": {
+  "ok": 23,
+  "edits": 23
  }
 }
